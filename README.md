@@ -88,3 +88,13 @@ The conformance corpus separates implemented profiles, pending capabilities,
 and controller/oracle tests. A written scenario or a passing controller is not
 evidence that an unimplemented backend works. See `docs/PROTOCOL.md` and
 `docs/VALIDATION.md` for the implemented scope and recorded validation.
+
+## Next phase: tests before implementation
+
+The next phase adds independent component contracts and hostile stress tests for
+long-lived sessions, module/keyword calls, proxies, arrays, embedded dispatch,
+shared memory and the README scientific workflow. No new production capability
+is implemented in this phase. The new scenarios remain PENDING; controller
+mutation passes do not establish functionality or benchmark superiority.
+See [the test-first plan](docs/TEST-FIRST.md) for boundaries, commands, coverage
+and the predeclared acceptance gate.

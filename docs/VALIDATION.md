@@ -24,3 +24,14 @@ The publishable source directory itself passed the combined 111-test run in
 7.185 seconds, with exit code 0, using Python 3.9.25 and SBCL 2.2.9.
 Two independent Lisp/Python pairs are tested separately from routing or shared
 multi-producer queue claims.
+
+Test-first expansion validation passed 145 unittest methods with exit code 0:
+the prior 111-test selection, 8 existing component-controller tests, 25 new
+controller/data-validation methods and 1 real regression rejecting the new
+malformed frames in the existing Python codec. The latter does not establish
+new session, proxy, array, embedded or SHM behavior. Existing Python and Common
+Lisp implementation files were verified byte-for-byte unchanged.
+
+Every new case/profile plan remains PENDING, with zero new product conformance
+passes. No long-run new-subject stress test or production benchmark was run.
+See `TEST-FIRST.md` for the test-first scope and acceptance requirements.
