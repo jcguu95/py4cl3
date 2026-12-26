@@ -1,0 +1,15 @@
+;;; A test-owned caller with a nonresponding peer; never replays its request.
+(load (merge-pathnames "py4c.lisp" *load-truename*))
+(let* ((path (second sb-ext:*posix-argv*))
+       (peer (py4c:connect-peer path "timeout-cl"))
+       (id (py4c:submit-call peer "unanswered" '(42))))
+  (handler-case
+      (progn (py4c:wait-call peer id 0.1) (error "unexpected reply"))
+    (py4c:peer-error (e)
+      (assert (equal (py4c:error-code e) "UNKNOWN"))
+      (assert (= (hash-table-count (py4c:peer-roots peer)) 1))
+      (assert (= (hash-table-count (py4c:peer-requests peer)) 1))
+      (handler-case (progn (py4c:close-peer peer) (error "unexpected successful close"))
+        (py4c:peer-error (closed)
+          (assert (equal (py4c:error-code closed) "UnresolvedWork"))))
+      (format t "UNKNOWN ROOTS=1 REQUESTS=1 NO-REPLAY~%"))))

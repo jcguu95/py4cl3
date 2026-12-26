@@ -1,0 +1,26 @@
+;;; Test/example service. Protocol messages never evaluate code.
+(load (merge-pathnames "py4c.lisp" *load-truename*))
+(require :sb-posix)
+(let* ((args (cdr sb-ext:*posix-argv*))
+       (peer (py4c:connect-peer (first args) (second args)))
+       (probe nil))
+  (py4c:register-callable peer "identity" #'identity)
+  (py4c:register-callable peer "add" #'+)
+  (py4c:register-callable peer "double" (lambda (x) (* 2 x)))
+  (py4c:register-callable peer "pid" (lambda () (sb-posix:getpid)))
+  (py4c:register-callable peer "raise_marker" (lambda () (error "marker")))
+  (py4c:register-callable peer "nested" (lambda (x) (py4c:call-peer peer "py_callback" (list x))))
+  (py4c:register-callable peer "install_probe"
+    (lambda ()
+      (let* ((data (list 21)) (f (lambda (x) (+ (car data) x))))
+        (setf probe (sb-ext:make-weak-pointer f))
+        (py4c:register-callable peer "retained" f)) t))
+  (py4c:register-callable peer "gc_probe"
+    (lambda () (sb-ext:gc :full t) (if (sb-ext:weak-pointer-value probe) t py4c:+false+)))
+  (py4c:register-callable peer "release_probe"
+    (lambda () (py4c:unregister-callable peer "retained") (sb-ext:gc :full t)
+      (if (sb-ext:weak-pointer-value probe) t py4c:+false+)))
+  (py4c:register-callable peer "roots" (lambda () (hash-table-count (py4c:peer-roots peer))))
+  (loop (handler-case (py4c:serve-once peer 30)
+          (py4c:peer-error (e)
+            (if (equal (py4c:error-code e) "UNKNOWN") (return) (error e))))))

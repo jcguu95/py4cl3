@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.fasl
+conformance/results/
+test-results/
+*.sock
