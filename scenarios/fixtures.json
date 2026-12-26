@@ -1,0 +1,33 @@
+{
+  "version": "py4cl3-scenario-fixtures-v1",
+  "status": "fixture plans only; no services, engines or model inference started",
+  "sales.parquet": {
+    "producer": "authorized test fixture using an already available parquet writer",
+    "columns": {"category": "string", "amount": "int64"},
+    "rows": [["books", 10], ["books", 20], ["tech", 5], ["books", 0]]
+  },
+  "classification.parquet": {
+    "producer": "authorized test fixture using an already available parquet writer",
+    "columns": {"x1": "float64", "x2": "float64", "label": "int64"},
+    "rows": [[0,0,0],[0,1,0],[0,2,0],[1,0,0],[1,1,0],[1,2,0],[4,0,1],[4,1,1],[4,2,1],[5,0,1],[5,1,1],[5,2,1]]
+  },
+  "two-pages.pdf": {"producer": "local deterministic test document", "page_text": ["Page one", "Page two"]},
+  "chart.png": {"producer": "scenario output", "format": "png"},
+  "katago": {"producer": "pre-provisioned authorized executable", "source_version_sha256": "PENDING; must be supplied before execution"},
+  "katago-model": {"producer": "pre-provisioned authorized model", "source_version_sha256": "PENDING; must be supplied before execution"},
+  "katago-analysis.cfg": {"producer": "local analysis configuration", "requirements": ["JSON analysis protocol", "9x9 board support", "bounded request deadline"]},
+  "embedding-model": {"producer": "pre-provisioned sentence-transformers/all-MiniLM-L6-v2 model", "source_version_sha256": "PENDING; must be supplied before execution", "local_files_only": true},
+  "matrix-local-server": {
+    "producer": "owned loopback-only HTTP fixture; never a live homeserver",
+    "values": {"matrix-url": "ephemeral loopback URL supplied by the fixture", "matrix-token": "scenario-test-token", "matrix-room": "!room:fixture.invalid"},
+    "sync_response": {"next_batch": "s0", "rooms": {}},
+    "messages_response": {
+      "start": "s0", "end": "s1",
+      "chunk": [
+        {"event_id": "$newer", "type": "m.room.message", "sender": "@bob:fixture.invalid", "origin_server_ts": 2000, "content": {"msgtype": "m.text", "body": "newer"}},
+        {"event_id": "$older", "type": "m.room.message", "sender": "@alice:fixture.invalid", "origin_server_ts": 1000, "content": {"msgtype": "m.text", "body": "older"}}
+      ]
+    },
+    "allowed_methods": ["GET"], "external_connections": false
+  }
+}

@@ -104,3 +104,8 @@ The proposed public CL API now has a versioned
 shared acceptance corpus for socket, embedded and every SHM wait policy.
 These tests remain PENDING until the real public API passes; the superiority
 judge also requires the complete public case/mode matrix.
+
+Proposed CL-native application entrypoints are now available as
+[one syntax test per scenario](scenarios/README.md), including Pandas, embedding,
+Qt WebEngine, KataGo, databases and Matrix. These files are for syntax review;
+no application frontend or live service is implemented by those tests.

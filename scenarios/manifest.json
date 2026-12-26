@@ -1,0 +1,731 @@
+{
+  "version": "py4cl3-scenario-syntax-v1",
+  "status": "PENDING; syntax review tests, no frontend implementation",
+  "scenarios": [
+    {
+      "id": "duckdb-parquet-query",
+      "file": "duckdb-parquet-query.lisp",
+      "summary": "Query a Parquet file with SQL and copy only the requested rows.",
+      "requires": [
+        "duckdb",
+        "pyarrow"
+      ],
+      "fixtures": [
+        "sales.parquet"
+      ],
+      "form": "(db:with-connection (connection :duckdb :memory) (db:rows (db:query connection \"SELECT category, SUM(amount) AS revenue FROM read_parquet(?) GROUP BY category ORDER BY category\" :params (list (fixture-path \"sales.parquet\")))))",
+      "checks": [
+        {
+          "path": [
+            "result"
+          ],
+          "op": "equal",
+          "value": [
+            [
+              "books",
+              30
+            ],
+            [
+              "tech",
+              5
+            ]
+          ]
+        },
+        {
+          "path": [
+            "observations",
+            "parameters_bound"
+          ],
+          "op": "equal",
+          "value": true
+        },
+        {
+          "path": [
+            "observations",
+            "connection_closed"
+          ],
+          "op": "equal",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "embedding-nearest",
+      "file": "embedding-nearest.lisp",
+      "summary": "Keep an encoder and document embeddings, returning only small matches.",
+      "requires": [
+        "sentence-transformers",
+        "authorized-local-embedding-model"
+      ],
+      "fixtures": [
+        "embedding-model"
+      ],
+      "form": "(let* ((encoder (emb:load-model (fixture-path \"embedding-model\") :local-files-only t)) (documents (emb:encode encoder (quote (\"Common Lisp supports live development.\" \"Python has many useful libraries.\"))))) (emb:nearest encoder \"Python has many useful libraries.\" documents :limit 1))",
+      "checks": [
+        {
+          "path": [
+            "result",
+            0,
+            "index"
+          ],
+          "op": "equal",
+          "value": 1
+        },
+        {
+          "path": [
+            "result",
+            0,
+            "score"
+          ],
+          "op": "finite-range",
+          "minimum": -1,
+          "maximum": 1
+        },
+        {
+          "path": [
+            "result"
+          ],
+          "op": "length-range",
+          "minimum": 1,
+          "maximum": 1
+        },
+        {
+          "path": [
+            "observations",
+            "model_loads"
+          ],
+          "op": "equal",
+          "value": 1
+        },
+        {
+          "path": [
+            "observations",
+            "implicit_embedding_copies"
+          ],
+          "op": "equal",
+          "value": 0
+        },
+        {
+          "path": [
+            "observations",
+            "network_downloads"
+          ],
+          "op": "equal",
+          "value": 0
+        },
+        {
+          "path": [
+            "observations",
+            "matches_are_native_records"
+          ],
+          "op": "equal",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "katago-position-analysis",
+      "file": "katago-position-analysis.lisp",
+      "summary": "Ask KataGo for candidate moves from a native CL position description.",
+      "requires": [
+        "authorized-katago-engine"
+      ],
+      "fixtures": [
+        "katago",
+        "katago-model",
+        "katago-analysis.cfg"
+      ],
+      "form": "(go:with-engine (engine :executable (fixture-path \"katago\") :model (fixture-path \"katago-model\") :config (fixture-path \"katago-analysis.cfg\")) (go:analyze engine (go:position :size 9 :komi 6.5d0 :moves (quote ((:black \"D4\") (:white \"E4\")))) :visits 32))",
+      "checks": [
+        {
+          "path": [
+            "result",
+            "candidates"
+          ],
+          "op": "length-range",
+          "minimum": 1,
+          "maximum": 80
+        },
+        {
+          "path": [
+            "result",
+            "winrate"
+          ],
+          "op": "finite-range",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "path": [
+            "observations",
+            "moves_legal"
+          ],
+          "op": "equal",
+          "value": true
+        },
+        {
+          "path": [
+            "observations",
+            "automatic_replays"
+          ],
+          "op": "equal",
+          "value": 0
+        },
+        {
+          "path": [
+            "observations",
+            "owned_engine_stopped"
+          ],
+          "op": "equal",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "matrix-room-history",
+      "file": "matrix-room-history.lisp",
+      "summary": "Read Matrix room history as native CL message objects.",
+      "requires": [
+        "matrix-python-sdk"
+      ],
+      "fixtures": [
+        "matrix-local-server"
+      ],
+      "form": "(mx:with-client (client :homeserver (fixture-value \"matrix-url\") :token (fixture-value \"matrix-token\")) (mx:recent-messages client (fixture-value \"matrix-room\") :limit 2 :order :chronological))",
+      "checks": [
+        {
+          "path": [
+            "result",
+            0,
+            "body"
+          ],
+          "op": "equal",
+          "value": "older"
+        },
+        {
+          "path": [
+            "result",
+            1,
+            "body"
+          ],
+          "op": "equal",
+          "value": "newer"
+        },
+        {
+          "path": [
+            "result"
+          ],
+          "op": "length-range",
+          "minimum": 2,
+          "maximum": 2
+        },
+        {
+          "path": [
+            "observations",
+            "message_sends"
+          ],
+          "op": "equal",
+          "value": 0
+        },
+        {
+          "path": [
+            "observations",
+            "external_connections"
+          ],
+          "op": "equal",
+          "value": 0
+        },
+        {
+          "path": [
+            "observations",
+            "client_closed"
+          ],
+          "op": "equal",
+          "value": true
+        },
+        {
+          "path": [
+            "observations",
+            "messages_are_native_records"
+          ],
+          "op": "equal",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "ml-experiment-spec",
+      "file": "ml-experiment-spec.lisp",
+      "summary": "One reusable CL specification expands into six recorded experiments.",
+      "requires": [
+        "scikit-learn",
+        "pandas",
+        "pyarrow"
+      ],
+      "fixtures": [
+        "classification.parquet"
+      ],
+      "form": "(progn (ml:defexperiment classifier-comparison (:data :features (quote (\"x1\" \"x2\")) :target \"label\") (:models :logistic-regression :random-forest) (:seeds 0 1 2) (:split :stratified :test-size 0.25d0) (:metrics :f1 :roc-auc) (:schedule :jobs-per-batch 4)) (ml:run-experiment (quote classifier-comparison) :data (fixture-path \"classification.parquet\")))",
+      "checks": [
+        {
+          "path": [
+            "result",
+            "runs"
+          ],
+          "op": "length-range",
+          "minimum": 6,
+          "maximum": 6
+        },
+        {
+          "path": [
+            "result",
+            "runs"
+          ],
+          "op": "all-finite-range",
+          "field": "f1",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "path": [
+            "result",
+            "runs"
+          ],
+          "op": "all-finite-range",
+          "field": "roc_auc",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "path": [
+            "observations",
+            "model_seed_pairs"
+          ],
+          "op": "set-equal",
+          "value": [
+            [
+              "logistic-regression",
+              0
+            ],
+            [
+              "logistic-regression",
+              1
+            ],
+            [
+              "logistic-regression",
+              2
+            ],
+            [
+              "random-forest",
+              0
+            ],
+            [
+              "random-forest",
+              1
+            ],
+            [
+              "random-forest",
+              2
+            ]
+          ]
+        },
+        {
+          "path": [
+            "observations",
+            "max_active_jobs"
+          ],
+          "op": "at-most",
+          "value": 4
+        },
+        {
+          "path": [
+            "observations",
+            "batch_sizes"
+          ],
+          "op": "equal",
+          "value": [
+            4,
+            2
+          ]
+        },
+        {
+          "path": [
+            "observations",
+            "report_is_native_cl_object"
+          ],
+          "op": "equal",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "ml-fit-predict",
+      "file": "ml-fit-predict.lisp",
+      "summary": "Fit an existing Python classifier through a small native CL API.",
+      "requires": [
+        "scikit-learn"
+      ],
+      "fixtures": [],
+      "form": "(let ((model (ml:make-classifier :random-forest :random-state 0))) (ml:fit model #2A((0 0) (0 1) (1 0) (1 1)) #(0 0 1 1)) (ml:to-array (ml:predict model #2A((1 1)))))",
+      "checks": [
+        {
+          "path": [
+            "result"
+          ],
+          "op": "equal",
+          "value": [
+            1
+          ]
+        },
+        {
+          "path": [
+            "observations",
+            "model_instances"
+          ],
+          "op": "equal",
+          "value": 1
+        },
+        {
+          "path": [
+            "observations",
+            "fit_calls"
+          ],
+          "op": "equal",
+          "value": 1
+        },
+        {
+          "path": [
+            "observations",
+            "predict_calls"
+          ],
+          "op": "equal",
+          "value": 1
+        },
+        {
+          "path": [
+            "observations",
+            "labels_are_cl_array"
+          ],
+          "op": "equal",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "numpy-linear-solve",
+      "file": "numpy-linear-solve.lisp",
+      "summary": "Solve a linear system and explicitly copy the small result to CL.",
+      "requires": [
+        "numpy"
+      ],
+      "fixtures": [],
+      "form": "(np:to-array (np:solve #2A((3.0d0 1.0d0) (1.0d0 2.0d0)) #(9.0d0 8.0d0)))",
+      "checks": [
+        {
+          "path": [
+            "result"
+          ],
+          "op": "near",
+          "value": [
+            2.0,
+            3.0
+          ],
+          "tolerance": 1e-12
+        },
+        {
+          "path": [
+            "observations",
+            "result_is_cl_array"
+          ],
+          "op": "equal",
+          "value": true
+        },
+        {
+          "path": [
+            "observations",
+            "implicit_result_copies"
+          ],
+          "op": "equal",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "pandas-query",
+      "file": "pandas-query.lisp",
+      "summary": "Express a reusable, vectorized dataframe query in CL.",
+      "requires": [
+        "pandas",
+        "pyarrow"
+      ],
+      "fixtures": [
+        "sales.parquet"
+      ],
+      "form": "(let ((sales (pd:read-parquet (fixture-path \"sales.parquet\")))) (pd:to-records (pd:query sales (:where (> :amount 0)) (:group-by :category) (:summarize (:revenue (sum :amount)) (:orders (row-count))) (:order-by :revenue :descending) (:limit 10))))",
+      "checks": [
+        {
+          "path": [
+            "result"
+          ],
+          "op": "equal",
+          "value": [
+            {
+              "category": "books",
+              "revenue": 30,
+              "orders": 2
+            },
+            {
+              "category": "tech",
+              "revenue": 5,
+              "orders": 1
+            }
+          ]
+        },
+        {
+          "path": [
+            "observations",
+            "source_unchanged"
+          ],
+          "op": "equal",
+          "value": true
+        },
+        {
+          "path": [
+            "observations",
+            "row_callbacks"
+          ],
+          "op": "equal",
+          "value": 0
+        },
+        {
+          "path": [
+            "observations",
+            "records_are_cl_plists"
+          ],
+          "op": "equal",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "pdf-page-text",
+      "file": "pdf-page-text.lisp",
+      "summary": "Read a PDF page with scoped document lifetime.",
+      "requires": [
+        "pymupdf"
+      ],
+      "fixtures": [
+        "two-pages.pdf"
+      ],
+      "form": "(pdf:with-document (document (fixture-path \"two-pages.pdf\")) (pdf:page-text document 1 :trim t))",
+      "checks": [
+        {
+          "path": [
+            "result"
+          ],
+          "op": "equal",
+          "value": "Page two"
+        },
+        {
+          "path": [
+            "observations",
+            "document_closed"
+          ],
+          "op": "equal",
+          "value": true
+        },
+        {
+          "path": [
+            "observations",
+            "live_page_handles"
+          ],
+          "op": "equal",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "qt-cl-state",
+      "file": "qt-cl-state.lisp",
+      "summary": "Refresh one Qt WebEngine view after redefining a CL rendering method.",
+      "requires": [
+        "PySide6",
+        "gui-capable-runtime"
+      ],
+      "fixtures": [],
+      "form": "(progn (defclass review-job nil ((phase :initarg :phase :accessor job-phase))) (defmethod render-job ((job review-job)) (format nil \"<h1>~A</h1>\" (job-phase job))) (let ((job (make-instance (quote review-job) :phase :running))) (web:with-view (view :title \"Current CL state\") (web:html view (render-job job)) (web:flush view) (defmethod render-job ((job review-job)) (format nil \"<h1>~A</h1>\" (string-downcase (symbol-name (job-phase job))))) (setf (job-phase job) :done) (web:html view (render-job job)) (web:flush view) (render-job job))))",
+      "checks": [
+        {
+          "path": [
+            "result"
+          ],
+          "op": "equal",
+          "value": "<h1>done</h1>"
+        },
+        {
+          "path": [
+            "observations",
+            "rendered_html"
+          ],
+          "op": "equal",
+          "value": "<h1>done</h1>"
+        },
+        {
+          "path": [
+            "observations",
+            "same_cl_object"
+          ],
+          "op": "equal",
+          "value": true
+        },
+        {
+          "path": [
+            "observations",
+            "views_created"
+          ],
+          "op": "equal",
+          "value": 1
+        },
+        {
+          "path": [
+            "observations",
+            "gui_thread_violations"
+          ],
+          "op": "equal",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "seaborn-summary-chart",
+      "file": "seaborn-summary-chart.lisp",
+      "summary": "Turn a dataframe into a statistical chart without plotting boilerplate.",
+      "requires": [
+        "pandas",
+        "pyarrow",
+        "seaborn",
+        "matplotlib"
+      ],
+      "fixtures": [
+        "sales.parquet",
+        "chart.png"
+      ],
+      "form": "(let* ((sales (pd:read-parquet (fixture-path \"sales.parquet\"))) (chart (sns:barplot sales :x :category :y :amount :estimator :sum :error-bars nil :backend :agg))) (sns:save chart (fixture-path \"chart.png\")))",
+      "checks": [
+        {
+          "path": [
+            "observations",
+            "bar_labels"
+          ],
+          "op": "equal",
+          "value": [
+            "books",
+            "tech"
+          ]
+        },
+        {
+          "path": [
+            "observations",
+            "bar_heights"
+          ],
+          "op": "near",
+          "value": [
+            30.0,
+            5.0
+          ],
+          "tolerance": 1e-10
+        },
+        {
+          "path": [
+            "observations",
+            "png_signature"
+          ],
+          "op": "equal",
+          "value": "89504e470d0a1a0a"
+        },
+        {
+          "path": [
+            "observations",
+            "plot_closed"
+          ],
+          "op": "equal",
+          "value": true
+        }
+      ]
+    }
+  ],
+  "source_sha256": {
+    "duckdb-parquet-query.lisp": "7f8e21e24976af1e1e86fc0fa5f6b7b071839e17f27cb3293453fb2cdb3eac9b",
+    "embedding-nearest.lisp": "ea2e89ae7542d36a74638a4cf88845d233fca4448fa6a9e911fbf75dd8db43f4",
+    "katago-position-analysis.lisp": "40a6b0a7fa4c2a887fabc75c1f62ce5794fd1e5e7046c603896ff8dd1a92ee8a",
+    "matrix-room-history.lisp": "092adac8190a46b5ec57217732e7bd222d6c231b2df1446329a7b48215714c0d",
+    "ml-experiment-spec.lisp": "bd0bfe191add0a0c719328745fb970085eda23b7a2d1c135452577a3d2b57e9d",
+    "ml-fit-predict.lisp": "24fabf9dfb47a4a4fafbec5da0677e62afeaf099c1f78814685b8e954fe5817b",
+    "numpy-linear-solve.lisp": "ae3ac3583b6aee6d79d7058614ca4b053a78478f3fa06240a0ef7f17f4533643",
+    "pandas-query.lisp": "7c7d8d6dbebc73907024b991dca38d917944e083b1d60f5d1e3abd4cd51ada7c",
+    "pdf-page-text.lisp": "a8894faa0994f548eddb07b36092fa3cf79fb7c4492b1a6c4fce4e4ac3da6fa7",
+    "qt-cl-state.lisp": "75307ed4093b7c401d625cbc03665dedbd750872ff8df76c0d6b891b1cbb09ac",
+    "seaborn-summary-chart.lisp": "6d65b952a0ff9a464e63fafb6bc36999763d5725e99234a9897355d5b785b0f8",
+    "frontends.json": "b8004bf5dbebc6acdf8f10249dca7e74e0499b66d1b3f5d02dd9b526ab4d68e2",
+    "fixtures.json": "260ab470cc64db72f932c23163e18e8db0e19c8e0ab92343eaae521a32078612"
+  },
+  "reader_sha256": "a508e11f4e3e3369918374149782c2135910934d9a059463cda26259996cacc0",
+  "profiles": {
+    "socket": {
+      "mode": "socket",
+      "waiting": null,
+      "placement": "separate-processes",
+      "backend": "socket",
+      "contract_version": "py4cl3-interface-v1",
+      "capabilities": [
+        "core",
+        "public-interface"
+      ]
+    },
+    "embedded": {
+      "mode": "embedded",
+      "waiting": null,
+      "placement": "same-process",
+      "backend": "embedded",
+      "contract_version": "py4cl3-interface-v1",
+      "capabilities": [
+        "core",
+        "public-interface"
+      ]
+    },
+    "shm-sem": {
+      "mode": "shm",
+      "waiting": "semaphore",
+      "placement": "separate-processes",
+      "backend": "shm-sem",
+      "contract_version": "py4cl3-interface-v1",
+      "capabilities": [
+        "core",
+        "public-interface"
+      ]
+    },
+    "shm-spin": {
+      "mode": "shm",
+      "waiting": "spin",
+      "placement": "separate-processes",
+      "backend": "shm-spin",
+      "contract_version": "py4cl3-interface-v1",
+      "capabilities": [
+        "core",
+        "public-interface"
+      ]
+    },
+    "shm-hybrid": {
+      "mode": "shm",
+      "waiting": "hybrid",
+      "placement": "separate-processes",
+      "backend": "shm-hybrid",
+      "contract_version": "py4cl3-interface-v1",
+      "capabilities": [
+        "core",
+        "public-interface"
+      ]
+    }
+  },
+  "reader_evaluations": 0
+}

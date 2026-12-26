@@ -1,0 +1,84 @@
+{
+  "version": "py4cl3-scenario-syntax-v1",
+  "status": "proposed frontend syntax; no implementation",
+  "packages": {
+    "NP": {
+      "solve": "function",
+      "to-array": "function"
+    },
+    "PDF": {
+      "with-document": "macro",
+      "page-text": "function"
+    },
+    "PD": {
+      "read-parquet": "function",
+      "query": "macro",
+      "column": "dsl-marker",
+      "to-records": "function"
+    },
+    "SNS": {
+      "barplot": "function",
+      "save": "function"
+    },
+    "GO": {
+      "with-engine": "macro",
+      "position": "function",
+      "analyze": "function",
+      "candidates": "accessor",
+      "winrate": "accessor"
+    },
+    "WEB": {
+      "with-view": "macro",
+      "html": "function",
+      "flush": "function"
+    },
+    "DB": {
+      "with-connection": "macro",
+      "query": "function",
+      "rows": "function"
+    },
+    "MX": {
+      "with-client": "macro",
+      "recent-messages": "function",
+      "message-id": "accessor",
+      "message-body": "accessor",
+      "message-sender": "accessor",
+      "message-time": "accessor"
+    },
+    "EMB": {
+      "load-model": "function",
+      "encode": "function",
+      "nearest": "function",
+      "to-array": "function",
+      "match-index": "accessor",
+      "match-score": "accessor"
+    },
+    "ML": {
+      "make-classifier": "function",
+      "fit": "function",
+      "predict": "function",
+      "to-array": "function",
+      "defexperiment": "macro",
+      "run-experiment": "function",
+      "report-runs": "accessor",
+      "run-model": "accessor",
+      "run-seed": "accessor",
+      "run-metric": "accessor"
+    }
+  },
+  "rules": [
+    "Every object carries a session and generation; no implicit backend fallback.",
+    "Large data remain Python-owned until explicit to-array, to-records or rows conversion.",
+    "PD keyword columns lowercase and map hyphens to underscores; PD:COLUMN uses exact string names.",
+    "PD:QUERY returns a new dataframe. SUM skips missing values; ROW-COUNT counts every selected row.",
+    "PD:TO-RECORDS returns a CL list of plists; keyword keys are normalized column names.",
+    "SNS:BARPLOT estimator :SUM computes group sums; NIL error-bars becomes Python None.",
+    "SNS:SAVE saves the requested artifact and closes its owned figure.",
+    "Resource-scoping macros close only their own safe resources and preserve UNKNOWN work.",
+    "MX:RECENT-MESSAGES returns CL message objects ordered as requested; it never joins rooms or sends messages.",
+    "EMB:NEAREST returns CL match objects with zero-based index and finite score; encoding/model storage remains Python-owned.",
+    "ML scheduling batches independent experiments, not model training samples.",
+    "WEB must run GUI work on its owning Qt thread; CL domain objects remain in CL.",
+    "Provisioned model and engine assets require recorded source/version/hash and execution authorization. Tests never auto-download them."
+  ]
+}

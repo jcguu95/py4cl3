@@ -47,3 +47,11 @@ rules. Its 144 common scenarios run unchanged across socket, embedded and all
 three SHM wait profiles. All 737 applicable case/profile plan executions remain
 PENDING, with zero new public API production passes. Existing Python/Common Lisp
 implementation files remain byte-identical. See `PUBLIC-INTERFACE.md`.
+
+Application syntax-review validation passed 176 unittest methods in 29.007 seconds
+with exit code 0: the prior 164-method selection and 12 new scenario reader/
+controller tests. Eleven independent Lisp source files cover NumPy, PDF, pandas,
+Seaborn, KataGo, Qt WebEngine, DuckDB, Matrix, embedding and two ML workflows.
+The reader evaluates no frontend forms. All 55 application case/profile plans
+remain PENDING; no frontend implementation, model download, engine analysis,
+GUI run or real Matrix connection is included. See `../scenarios/README.md`.
