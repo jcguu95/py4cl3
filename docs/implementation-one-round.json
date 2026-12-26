@@ -1,0 +1,818 @@
+{
+  "rounds": 1,
+  "regression": {
+    "methods": 176,
+    "seconds": 23.092,
+    "exit_code": 0
+  },
+  "profiles": {
+    "socket": {
+      "PASS": 0,
+      "FAIL": 11,
+      "UNKNOWN": 0,
+      "PENDING": 0,
+      "NOT_APPLICABLE": 0
+    },
+    "embedded": {
+      "PASS": 0,
+      "FAIL": 11,
+      "UNKNOWN": 0,
+      "PENDING": 0,
+      "NOT_APPLICABLE": 0
+    },
+    "shm-sem": {
+      "PASS": 0,
+      "FAIL": 11,
+      "UNKNOWN": 0,
+      "PENDING": 0,
+      "NOT_APPLICABLE": 0
+    },
+    "shm-spin": {
+      "PASS": 0,
+      "FAIL": 11,
+      "UNKNOWN": 0,
+      "PENDING": 0,
+      "NOT_APPLICABLE": 0
+    },
+    "shm-hybrid": {
+      "PASS": 0,
+      "FAIL": 11,
+      "UNKNOWN": 0,
+      "PENDING": 0,
+      "NOT_APPLICABLE": 0
+    }
+  },
+  "known_primary_failure": "driver JSON trace serialization receives lists instead of vectors",
+  "cases": [
+    {
+      "profile": "socket",
+      "case": "duckdb-parquet-query",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "socket",
+      "case": "embedding-nearest",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "FileNotFoundError",
+          "message": "pre-provisioned authorized asset missing: embedding-model"
+        }
+      ]
+    },
+    {
+      "profile": "socket",
+      "case": "katago-position-analysis",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "FileNotFoundError",
+          "message": "pre-provisioned authorized asset missing: katago"
+        }
+      ]
+    },
+    {
+      "profile": "socket",
+      "case": "matrix-room-history",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'matrix_client'"
+        }
+      ]
+    },
+    {
+      "profile": "socket",
+      "case": "ml-experiment-spec",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "socket",
+      "case": "ml-fit-predict",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'sklearn'"
+        }
+      ]
+    },
+    {
+      "profile": "socket",
+      "case": "numpy-linear-solve",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'numpy'"
+        }
+      ]
+    },
+    {
+      "profile": "socket",
+      "case": "pandas-query",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "socket",
+      "case": "pdf-page-text",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pymupdf'"
+        }
+      ]
+    },
+    {
+      "profile": "socket",
+      "case": "qt-cl-state",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'PySide6'"
+        }
+      ]
+    },
+    {
+      "profile": "socket",
+      "case": "seaborn-summary-chart",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "embedded",
+      "case": "duckdb-parquet-query",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "embedded",
+      "case": "embedding-nearest",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "FileNotFoundError",
+          "message": "pre-provisioned authorized asset missing: embedding-model"
+        }
+      ]
+    },
+    {
+      "profile": "embedded",
+      "case": "katago-position-analysis",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "FileNotFoundError",
+          "message": "pre-provisioned authorized asset missing: katago"
+        }
+      ]
+    },
+    {
+      "profile": "embedded",
+      "case": "matrix-room-history",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'matrix_client'"
+        }
+      ]
+    },
+    {
+      "profile": "embedded",
+      "case": "ml-experiment-spec",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "embedded",
+      "case": "ml-fit-predict",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'sklearn'"
+        }
+      ]
+    },
+    {
+      "profile": "embedded",
+      "case": "numpy-linear-solve",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'numpy'"
+        }
+      ]
+    },
+    {
+      "profile": "embedded",
+      "case": "pandas-query",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "embedded",
+      "case": "pdf-page-text",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pymupdf'"
+        }
+      ]
+    },
+    {
+      "profile": "embedded",
+      "case": "qt-cl-state",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'PySide6'"
+        }
+      ]
+    },
+    {
+      "profile": "embedded",
+      "case": "seaborn-summary-chart",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-sem",
+      "case": "duckdb-parquet-query",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-sem",
+      "case": "embedding-nearest",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "FileNotFoundError",
+          "message": "pre-provisioned authorized asset missing: embedding-model"
+        }
+      ]
+    },
+    {
+      "profile": "shm-sem",
+      "case": "katago-position-analysis",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "FileNotFoundError",
+          "message": "pre-provisioned authorized asset missing: katago"
+        }
+      ]
+    },
+    {
+      "profile": "shm-sem",
+      "case": "matrix-room-history",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'matrix_client'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-sem",
+      "case": "ml-experiment-spec",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-sem",
+      "case": "ml-fit-predict",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'sklearn'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-sem",
+      "case": "numpy-linear-solve",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'numpy'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-sem",
+      "case": "pandas-query",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-sem",
+      "case": "pdf-page-text",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pymupdf'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-sem",
+      "case": "qt-cl-state",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'PySide6'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-sem",
+      "case": "seaborn-summary-chart",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-spin",
+      "case": "duckdb-parquet-query",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-spin",
+      "case": "embedding-nearest",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "FileNotFoundError",
+          "message": "pre-provisioned authorized asset missing: embedding-model"
+        }
+      ]
+    },
+    {
+      "profile": "shm-spin",
+      "case": "katago-position-analysis",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "FileNotFoundError",
+          "message": "pre-provisioned authorized asset missing: katago"
+        }
+      ]
+    },
+    {
+      "profile": "shm-spin",
+      "case": "matrix-room-history",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'matrix_client'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-spin",
+      "case": "ml-experiment-spec",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-spin",
+      "case": "ml-fit-predict",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'sklearn'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-spin",
+      "case": "numpy-linear-solve",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'numpy'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-spin",
+      "case": "pandas-query",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-spin",
+      "case": "pdf-page-text",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pymupdf'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-spin",
+      "case": "qt-cl-state",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'PySide6'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-spin",
+      "case": "seaborn-summary-chart",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-hybrid",
+      "case": "duckdb-parquet-query",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-hybrid",
+      "case": "embedding-nearest",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "FileNotFoundError",
+          "message": "pre-provisioned authorized asset missing: embedding-model"
+        }
+      ]
+    },
+    {
+      "profile": "shm-hybrid",
+      "case": "katago-position-analysis",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "FileNotFoundError",
+          "message": "pre-provisioned authorized asset missing: katago"
+        }
+      ]
+    },
+    {
+      "profile": "shm-hybrid",
+      "case": "matrix-room-history",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'matrix_client'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-hybrid",
+      "case": "ml-experiment-spec",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-hybrid",
+      "case": "ml-fit-predict",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'sklearn'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-hybrid",
+      "case": "numpy-linear-solve",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'numpy'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-hybrid",
+      "case": "pandas-query",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": false,
+      "sqrt_reply_observed": false
+    },
+    {
+      "profile": "shm-hybrid",
+      "case": "pdf-page-text",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pymupdf'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-hybrid",
+      "case": "qt-cl-state",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'PySide6'"
+        }
+      ]
+    },
+    {
+      "profile": "shm-hybrid",
+      "case": "seaborn-summary-chart",
+      "status": "FAIL",
+      "reason": "Adapter process failed",
+      "trace_serialization_failure": true,
+      "sqrt_reply_observed": true,
+      "underlying_errors": [
+        {
+          "type": "ModuleNotFoundError",
+          "message": "No module named 'pandas'"
+        }
+      ]
+    }
+  ],
+  "known_primary_failures": {
+    "trace_json_serialization": 54,
+    "shm_hybrid_sequence_then_cleanup_timeout": 1
+  },
+  "new_application_passes": 0,
+  "post_round_source_edits": 0
+}

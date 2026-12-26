@@ -55,3 +55,25 @@ Seaborn, KataGo, Qt WebEngine, DuckDB, Matrix, embedding and two ML workflows.
 The reader evaluates no frontend forms. All 55 application case/profile plans
 remain PENDING; no frontend implementation, model download, engine analysis,
 GUI run or real Matrix connection is included. See `../scenarios/README.md`.
+
+Initial application implementation: exactly one validation round was executed.
+The existing 176-method regression selection passed in 23.092 seconds, exit 0.
+Each of eleven applications was attempted once under each of five profiles.
+All 55 attempts failed: 54 encountered a driver trace JSON serialization error
+(Lisp lists passed to the legacy vector-only writer); pandas-query under
+shm-hybrid encountered stale/out-of-order request rejection followed by a
+25-second cleanup timeout. All five profile runners returned 1.
+
+Captured error traces include missing pandas, NumPy, scikit-learn, PyMuPDF,
+Matrix SDK and PySide6 packages, and missing provisioned embedding/KataGo assets.
+For 54 attempts they also include an actual sqrt reply with float64 bits
+4022000000000000. Those diagnostic replies are not passing application tests
+or complete physical-provenance receipts. No application pass, performance
+advantage or complete public API conformance is established.
+
+Implementation sources were verified unchanged after the round. No failed case
+was retried and no implementation fix was applied after inspecting failures.
+The runner classified all cases FAIL (zero UNKNOWN); the hybrid transport's
+uncertain in-flight state is still preserved rather than inferred safe from
+that classification. Full raw logs remain private. Portable results are in
+[implementation-one-round.json](implementation-one-round.json).

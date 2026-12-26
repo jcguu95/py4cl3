@@ -102,3 +102,12 @@ Oracle witnesses mutation-test the controller only. No production pass is inferr
 from those fixtures or from the reader's zero-evaluation syntax check.
 
 Contribution aided by Muse Spark and Codex.
+
+## Initial implementation attempt
+
+The source forms and assertions above remain unchanged. Initial real frontends
+are now in `common-lisp/frontends.lisp`; the broader public API remains incomplete.
+The owner's single requested test round produced 55 failed application attempts,
+including a driver serializer error and one SHM hybrid sequence/cleanup failure.
+See [implementation](../docs/APPLICATION-IMPLEMENTATION.md) and
+[validation](../docs/VALIDATION.md). No live showcase is established yet.

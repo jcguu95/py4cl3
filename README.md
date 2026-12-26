@@ -109,3 +109,11 @@ Proposed CL-native application entrypoints are now available as
 [one syntax test per scenario](scenarios/README.md), including Pandas, embedding,
 Qt WebEngine, KataGo, databases and Matrix. These files are for syntax review;
 no application frontend or live service is implemented by those tests.
+
+## Initial application implementation
+
+The CL-native application frontends now have an initial implementation over
+socket, embedded CPython and serialized SHM sessions. The legacy API above is
+unchanged; this new path is experimental and does not yet satisfy the entire
+public contract or performance gates. See
+[implementation and limitations](docs/APPLICATION-IMPLEMENTATION.md).
