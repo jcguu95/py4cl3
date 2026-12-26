@@ -1,10 +1,13 @@
-# py4c
+# py4cl3
 
 Experimental bidirectional Common Lisp/Python interoperability with a shared
 bounded message contract. Python components are independently testable; an
 explicit composition layer connects them over direct queues or Unix sockets.
 The native Common Lisp endpoint speaks the same P4J1 socket protocol without
 third-party Lisp dependencies. Work aided by Muse Spark and Codex.
+
+The Python package is `py4c_components` and the Common Lisp package is `py4c`;
+these API names carry forward the existing component implementation.
 
 ## Status
 
