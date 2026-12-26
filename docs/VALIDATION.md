@@ -51,7 +51,7 @@ implementation files remain byte-identical. See `PUBLIC-INTERFACE.md`.
 Application syntax-review validation passed 176 unittest methods in 29.007 seconds
 with exit code 0: the prior 164-method selection and 12 new scenario reader/
 controller tests. Eleven independent Lisp source files cover NumPy, PDF, pandas,
-Seaborn, KataGo, Qt WebEngine, DuckDB, Matrix, embedding and two ML workflows.
+Seaborn, KataGo, Qt WebEngine, DuckDB, Matrix, text embedding and two ML workflows.
 The reader evaluates no frontend forms. All 55 application case/profile plans
 remain PENDING; no frontend implementation, model download, engine analysis,
 GUI run or real Matrix connection is included. See `../scenarios/README.md`.
@@ -65,7 +65,7 @@ shm-hybrid encountered stale/out-of-order request rejection followed by a
 25-second cleanup timeout. All five profile runners returned 1.
 
 Captured error traces include missing pandas, NumPy, scikit-learn, PyMuPDF,
-Matrix SDK and PySide6 packages, and missing provisioned embedding/KataGo assets.
+Matrix SDK and PySide6 packages, and missing provisioned text embedding/KataGo assets.
 For 54 attempts they also include an actual sqrt reply with float64 bits
 4022000000000000. Those diagnostic replies are not passing application tests
 or complete physical-provenance receipts. No application pass, performance
@@ -77,3 +77,6 @@ The runner classified all cases FAIL (zero UNKNOWN); the hybrid transport's
 uncertain in-flight state is still preserved rather than inferred safe from
 that classification. Full raw logs remain private. Portable results are in
 [implementation-one-round.json](implementation-one-round.json).
+
+The archived initial-round JSON retains the identifiers used by its original
+test run; current application names use `text-embedding`.

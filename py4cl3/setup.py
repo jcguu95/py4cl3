@@ -36,10 +36,10 @@ def load_plan(root=ROOT):
     if plan.get('schema')!='py4cl3-setup-v1':raise ValueError('Unknown setup schema')
     identities=set()
     for item in plan['artifacts']:
-        if item['kind'] not in ('wheel','embedding-file','engine-zip','engine-model','system-deb'):raise ValueError('Unknown artifact kind')
+        if item['kind'] not in ('wheel','text-embedding-file','engine-zip','engine-model','system-deb'):raise ValueError('Unknown artifact kind')
         name=pathlib.PurePosixPath(item['filename'])
         if name.is_absolute() or '..' in name.parts or not name.parts:raise ValueError('Unsafe artifact filename')
-        if item['kind']!='embedding-file' and len(name.parts)!=1:raise ValueError('Unexpected nested filename')
+        if item['kind']!='text-embedding-file' and len(name.parts)!=1:raise ValueError('Unexpected nested filename')
         identity=(item['kind'],item['filename'])
         if identity in identities:raise ValueError('Duplicate artifact')
         identities.add(identity)
@@ -194,8 +194,8 @@ def install(plan,approval,root=ROOT):
     assets=root/'assets';assets.mkdir(exist_ok=True)
     for item,path in zip(plan['artifacts'],paths):
         if item['kind']=='system-deb':extract_libraries(item,path,assets/'lib')
-        elif item['kind']=='embedding-file':
-            destination=assets/'embedding'/item['filename'];destination.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(path,destination)
+        elif item['kind']=='text-embedding-file':
+            destination=assets/'text-embedding'/item['filename'];destination.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(path,destination)
         elif item['kind']=='engine-model':shutil.copy2(path,assets/item['filename'])
         elif item['kind']=='engine-zip':
             with zipfile.ZipFile(path) as archive:

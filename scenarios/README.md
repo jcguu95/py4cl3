@@ -1,7 +1,7 @@
 # CL-native application syntax: one scenario per file
 
 These are **tests for syntax review**, not frontend implementations or live
-showcases. The `NP`, `PDF`, `PD`, `SNS`, `GO`, `WEB`, `DB`, `MX`, `EMB` and `ML`
+showcases. The `NP`, `PDF`, `PD`, `SNS`, `GO`, `WEB`, `DB`, `MX`, `TEXT-EMBEDDING` and `ML`
 packages are proposed thin CL frontends over the underlying libraries/tools.
 Their draft exports and rules are in [frontends.json](frontends.json).
 The existing public `py:` interface remains unchanged.
@@ -18,13 +18,13 @@ session; the harness supplies only fixtures, never substitutes frontend behavior
 - [qt-cl-state.lisp](qt-cl-state.lisp): refresh one view after redefining a CL method.
 - [duckdb-parquet-query.lisp](duckdb-parquet-query.lisp): bound SQL parameters and CL rows.
 - [matrix-room-history.lisp](matrix-room-history.lisp): native Matrix messages, read-only local fixture.
-- [embedding-nearest.lisp](embedding-nearest.lisp): reusable encoder and Python-owned embeddings.
+- [text-embedding-nearest.lisp](text-embedding-nearest.lisp): reusable encoder and Python-owned text embeddings.
 - [ml-fit-predict.lisp](ml-fit-predict.lisp): a small classifier API.
 - [ml-experiment-spec.lisp](ml-experiment-spec.lisp): one macro specification, six experiments, batches of four and two.
 
 ## Result and resource contracts
 
-NP/EMB/ML arrays remain Python-owned until explicit `to-array`. PD queries return
+NP/TEXT-EMBEDDING/ML arrays remain Python-owned until explicit `to-array`. PD queries return
 new dataframes; `to-records` produces a CL list of plists. Keyword column names
 lowercase and map hyphens to underscores, while `pd:column` accepts an exact
 string name. Normalized field-name collisions must fail explicitly. SUM ignores
@@ -36,7 +36,7 @@ Its save operation closes the owned figure. DB rows are explicit small CL copies
 Connection/document/engine/view/client scoping macros close only their own safe
 resources and retain unresolved UNKNOWN work.
 
-EMB matches expose `match-index` and `match-score`. MX message objects expose
+TEXT-EMBEDDING matches expose `match-index` and `match-score`. MX message objects expose
 `message-id`, `message-body`, `message-sender` and `message-time`; history order is
 explicit. GO analysis exposes `candidates` and `winrate`, and ML reports expose
 `report-runs`, `run-model`, `run-seed` and `run-metric`. These are native CL records
@@ -49,7 +49,7 @@ provided explicitly. No engine download, initialization or analysis runs in this
 submission. GUI work requires a real Qt GUI thread/event loop; a parsed WEB macro
 does not prove GUI integration. The Qt test retains its domain object in CL.
 
-The embedding test requires a pre-provisioned local model and prohibits downloads.
+The text embedding test requires a pre-provisioned local model and prohibits downloads.
 The exact-query match avoids relying on an unverified semantic ranking claim.
 ML batches independent model/seed experiments, not training minibatches; Python
 could also express this workflow. The CL macro is a reusable specification, not
@@ -64,7 +64,7 @@ history, not encryption. Its fixture exposes a sync token and a reverse-order
 history response; the frontend returns messages in requested chronological order.
 `fixture-path` and `fixture-value` resolve only explicitly supplied test inputs.
 
-KataGo and embedding assets must have source/version/hash and execution
+KataGo and text embedding assets must have source/version/hash and execution
 authorization before a future real run. Library availability is a prerequisite,
 not permission to install, import or execute a newly acquired dependency.
 All eleven cases are planned for socket, embedded, SHM semaphore, spin and hybrid.

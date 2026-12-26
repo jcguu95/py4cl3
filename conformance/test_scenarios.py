@@ -96,7 +96,7 @@ class ScenarioControllerTests(unittest.TestCase):
                 result=json.loads(p.read_text())
                 self.assertEqual(result['counts'],{'PASS':0,'FAIL':0,'UNKNOWN':0,'PENDING':11,'NOT_APPLICABLE':0})
             with contextlib.redirect_stdout(io.StringIO()):
-                self.assertEqual(main(['--case','embedding-nearest','--report',str(p)]),2)
+                self.assertEqual(main(['--case','text-embedding-nearest','--report',str(p)]),2)
 
     def test_source_changes_make_manifest_stale(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -163,7 +163,7 @@ class ScenarioControllerTests(unittest.TestCase):
         fixtures=json.loads((ROOT/'fixtures.json').read_text())
         self.assertEqual(fixtures['matrix-local-server']['allowed_methods'],['GET'])
         self.assertFalse(fixtures['matrix-local-server']['external_connections'])
-        self.assertTrue(fixtures['embedding-model']['local_files_only'])
+        self.assertTrue(fixtures['text-embedding-model']['local_files_only'])
         for case in catalog():
             setup=case['steps'][0]['args']
             self.assertFalse(setup['auto_install']);self.assertFalse(setup['auto_download']);self.assertFalse(setup['external_services'])

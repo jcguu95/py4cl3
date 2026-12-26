@@ -8,7 +8,7 @@ need frequent changes, interactive inspection and quick tests. When you would
 rather borrow a library than write one, py4cl3 connects that CL code to Python.
 
 - [pandas: query, group and summarize](scenarios/pandas-query.lisp)
-- [Embedding: encode and search](scenarios/embedding-nearest.lisp)
+- [Text embedding: encode and search](scenarios/text-embedding-nearest.lisp)
 - [PDF: read page text](scenarios/pdf-page-text.lisp)
 - [DuckDB: query Parquet with SQL](scenarios/duckdb-parquet-query.lisp)
 - [Matrix: read room messages](scenarios/matrix-room-history.lisp)
@@ -32,13 +32,13 @@ is for Linux x86_64 CPython 3.9; other platforms are not yet validated.
 You can also test individual modules:
 
 - Core: Contract, Endpoint, Ownership, Buffers, Codec, Transport, Runtime Adapter and GC Policy.
-- Applications: NumPy, PDF, pandas, Seaborn, KataGo, Qt WebEngine, DuckDB, Matrix, Embedding and ML.
+- Applications: NumPy, PDF, pandas, Seaborn, KataGo, Qt WebEngine, DuckDB, Matrix, Text embedding and ML.
 - Modes: socket, embedded CPython, and SHM with semaphore, spin or hybrid waiting.
 
 ```lisp
 (py4cl3.tests:run-component :codec)
 (py4cl3.tests:run-application :pandas :mode :socket)
-(py4cl3.tests:run-application :embedding :mode :embedded)
+(py4cl3.tests:run-application :text-embedding :mode :embedded)
 (py4cl3.tests:run-application :matrix :mode :shm :waiting :hybrid)
 ```
 

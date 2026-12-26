@@ -45,7 +45,7 @@
       "message-sender": "accessor",
       "message-time": "accessor"
     },
-    "EMB": {
+    "TEXT-EMBEDDING": {
       "load-model": "function",
       "encode": "function",
       "nearest": "function",
@@ -76,7 +76,7 @@
     "SNS:SAVE saves the requested artifact and closes its owned figure.",
     "Resource-scoping macros close only their own safe resources and preserve UNKNOWN work.",
     "MX:RECENT-MESSAGES returns CL message objects ordered as requested; it never joins rooms or sends messages.",
-    "EMB:NEAREST returns CL match objects with zero-based index and finite score; encoding/model storage remains Python-owned.",
+    "TEXT-EMBEDDING:NEAREST returns CL match objects with zero-based index and finite score; encoding/model storage remains Python-owned.",
     "ML scheduling batches independent experiments, not model training samples.",
     "WEB must run GUI work on its owning Qt thread; CL domain objects remain in CL.",
     "Provisioned model and engine assets require recorded source/version/hash and execution authorization. Tests never auto-download them."

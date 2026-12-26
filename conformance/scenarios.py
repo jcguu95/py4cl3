@@ -79,7 +79,7 @@ def catalog(root=ROOT):
             if 'value' in spec:spec['expected']=spec.pop('value')
             checks.append(spec)
         cases.append({'id':row['id'],'area':row['id'],'requires':['core'],
-                      'timeout_seconds':120 if 'katago' in row['id'] or 'embedding' in row['id'] else 30,
+                      'timeout_seconds':120 if 'katago' in row['id'] or 'text-embedding' in row['id'] else 30,
                       'steps':steps,'checks':checks,'source_file':row['file']})
     return cases
 

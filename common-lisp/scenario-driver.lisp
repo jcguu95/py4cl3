@@ -20,7 +20,7 @@
   (cond
     ((mx::message-p value) (py::object "id" (mx:message-id value) "body" (mx:message-body value)
                                       "sender" (mx:message-sender value) "time" (mx:message-time value)))
-    ((emb::match-p value) (py::object "index" (emb:match-index value) "score" (emb:match-score value)))
+    ((text-embedding::match-p value) (py::object "index" (text-embedding:match-index value) "score" (text-embedding:match-score value)))
     ((go::analysis-p value) (py::object "candidates" (normalized (go:candidates value)) "winrate" (go:winrate value)))
     ((ml::report-p value) (py::object "runs" (map 'vector #'normalized (ml:report-runs value))))
     ((ml::run-p value) (ml::run-metrics value))
@@ -60,7 +60,7 @@
               (gethash "labels_are_cl_array" stats) (and (arrayp result) (not (stringp result)))
               (gethash "records_are_cl_plists" stats) (and (listp result) (every (lambda (r) (and (listp r) (keywordp (car r)))) result))
               (gethash "messages_are_native_records" stats) (and (consp result) (every #'mx::message-p result))
-              (gethash "matches_are_native_records" stats) (and (consp result) (every #'emb::match-p result))
+              (gethash "matches_are_native_records" stats) (and (consp result) (every #'text-embedding::match-p result))
               (gethash "report_is_native_cl_object" stats) (ml::report-p result))
         (setf result (normalized result))))
     (serious-condition (error)

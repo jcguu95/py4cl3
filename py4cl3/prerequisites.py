@@ -11,8 +11,8 @@ import sys
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 PACKAGES={'numpy':['numpy'],'pdf':['PyMuPDF'],'pandas':['pandas','pyarrow'],
  'seaborn':['seaborn','matplotlib','pandas'],'qt':['PySide6'], 'duckdb':['duckdb','pyarrow'],
- 'matrix':['matrix-client'],'embedding':['sentence-transformers','torch'],'ml':['scikit-learn','numpy'],'katago':[]}
-ASSETS={'embedding':[('PY4CL3_ASSET_EMBEDDING_MODEL','embedding')],
+ 'matrix':['matrix-client'],'text-embedding':['sentence-transformers','torch'],'ml':['scikit-learn','numpy'],'katago':[]}
+ASSETS={'text-embedding':[('PY4CL3_ASSET_TEXT_EMBEDDING_MODEL','text-embedding')],
  'katago':[('PY4CL3_ASSET_KATAGO','katago'),('PY4CL3_ASSET_KATAGO_MODEL','*.bin.gz'),('PY4CL3_ASSET_KATAGO_ANALYSIS_CFG','katago-analysis.cfg')]}
 
 

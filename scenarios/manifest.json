@@ -50,80 +50,6 @@
       ]
     },
     {
-      "id": "embedding-nearest",
-      "file": "embedding-nearest.lisp",
-      "summary": "Keep an encoder and document embeddings, returning only small matches.",
-      "requires": [
-        "sentence-transformers",
-        "authorized-local-embedding-model"
-      ],
-      "fixtures": [
-        "embedding-model"
-      ],
-      "form": "(let* ((encoder (emb:load-model (fixture-path \"embedding-model\") :local-files-only t)) (documents (emb:encode encoder (quote (\"Common Lisp supports live development.\" \"Python has many useful libraries.\"))))) (emb:nearest encoder \"Python has many useful libraries.\" documents :limit 1))",
-      "checks": [
-        {
-          "path": [
-            "result",
-            0,
-            "index"
-          ],
-          "op": "equal",
-          "value": 1
-        },
-        {
-          "path": [
-            "result",
-            0,
-            "score"
-          ],
-          "op": "finite-range",
-          "minimum": -1,
-          "maximum": 1
-        },
-        {
-          "path": [
-            "result"
-          ],
-          "op": "length-range",
-          "minimum": 1,
-          "maximum": 1
-        },
-        {
-          "path": [
-            "observations",
-            "model_loads"
-          ],
-          "op": "equal",
-          "value": 1
-        },
-        {
-          "path": [
-            "observations",
-            "implicit_embedding_copies"
-          ],
-          "op": "equal",
-          "value": 0
-        },
-        {
-          "path": [
-            "observations",
-            "network_downloads"
-          ],
-          "op": "equal",
-          "value": 0
-        },
-        {
-          "path": [
-            "observations",
-            "matches_are_native_records"
-          ],
-          "op": "equal",
-          "value": true
-        }
-      ]
-    },
-    {
       "id": "katago-position-analysis",
       "file": "katago-position-analysis.lisp",
       "summary": "Ask KataGo for candidate moves from a native CL position description.",
@@ -652,11 +578,84 @@
           "value": true
         }
       ]
+    },
+    {
+      "id": "text-embedding-nearest",
+      "file": "text-embedding-nearest.lisp",
+      "summary": "Keep an encoder and document text embeddings, returning only small matches.",
+      "requires": [
+        "sentence-transformers",
+        "authorized-local-text-embedding-model"
+      ],
+      "fixtures": [
+        "text-embedding-model"
+      ],
+      "form": "(let* ((encoder (text-embedding:load-model (fixture-path \"text-embedding-model\") :local-files-only t)) (documents (text-embedding:encode encoder (quote (\"Common Lisp supports live development.\" \"Python has many useful libraries.\"))))) (text-embedding:nearest encoder \"Python has many useful libraries.\" documents :limit 1))",
+      "checks": [
+        {
+          "path": [
+            "result",
+            0,
+            "index"
+          ],
+          "op": "equal",
+          "value": 1
+        },
+        {
+          "path": [
+            "result",
+            0,
+            "score"
+          ],
+          "op": "finite-range",
+          "minimum": -1,
+          "maximum": 1
+        },
+        {
+          "path": [
+            "result"
+          ],
+          "op": "length-range",
+          "minimum": 1,
+          "maximum": 1
+        },
+        {
+          "path": [
+            "observations",
+            "model_loads"
+          ],
+          "op": "equal",
+          "value": 1
+        },
+        {
+          "path": [
+            "observations",
+            "implicit_text_embedding_copies"
+          ],
+          "op": "equal",
+          "value": 0
+        },
+        {
+          "path": [
+            "observations",
+            "network_downloads"
+          ],
+          "op": "equal",
+          "value": 0
+        },
+        {
+          "path": [
+            "observations",
+            "matches_are_native_records"
+          ],
+          "op": "equal",
+          "value": true
+        }
+      ]
     }
   ],
   "source_sha256": {
     "duckdb-parquet-query.lisp": "7f8e21e24976af1e1e86fc0fa5f6b7b071839e17f27cb3293453fb2cdb3eac9b",
-    "embedding-nearest.lisp": "ea2e89ae7542d36a74638a4cf88845d233fca4448fa6a9e911fbf75dd8db43f4",
     "katago-position-analysis.lisp": "40a6b0a7fa4c2a887fabc75c1f62ce5794fd1e5e7046c603896ff8dd1a92ee8a",
     "matrix-room-history.lisp": "092adac8190a46b5ec57217732e7bd222d6c231b2df1446329a7b48215714c0d",
     "ml-experiment-spec.lisp": "bd0bfe191add0a0c719328745fb970085eda23b7a2d1c135452577a3d2b57e9d",
@@ -666,8 +665,9 @@
     "pdf-page-text.lisp": "a8894faa0994f548eddb07b36092fa3cf79fb7c4492b1a6c4fce4e4ac3da6fa7",
     "qt-cl-state.lisp": "75307ed4093b7c401d625cbc03665dedbd750872ff8df76c0d6b891b1cbb09ac",
     "seaborn-summary-chart.lisp": "6d65b952a0ff9a464e63fafb6bc36999763d5725e99234a9897355d5b785b0f8",
-    "frontends.json": "b8004bf5dbebc6acdf8f10249dca7e74e0499b66d1b3f5d02dd9b526ab4d68e2",
-    "fixtures.json": "260ab470cc64db72f932c23163e18e8db0e19c8e0ab92343eaae521a32078612"
+    "text-embedding-nearest.lisp": "e726a9b1c905668a03246adf869cccb1cc7974eff596fb0a576ba7235d0f87a6",
+    "frontends.json": "33a5d7f073c0d49d506225f1669f6071b31a5c4ba55337003b6548d4a7bf5d3a",
+    "fixtures.json": "b0e38939ef6bf2d3cd6b7b9c13b69e107b7fd2ea27ebb9002e6ef4749e911b57"
   },
   "reader_sha256": "a508e11f4e3e3369918374149782c2135910934d9a059463cda26259996cacc0",
   "profiles": {

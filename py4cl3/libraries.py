@@ -247,13 +247,13 @@ def invoke(owner,op,args):
         if owner.fixture_owner: d['external_connections']=owner.fixture_owner.external_connections
         return result,True
     if op=='mx-close': args[0].close();d['client_closed']=True;return None,True
-    if op=='emb-load':
+    if op=='text-embedding-load':
         from sentence_transformers import SentenceTransformer
         if not args[1] or not os.path.isdir(args[0]): raise ValueError('local model directory required')
         result=SentenceTransformer(args[0],local_files_only=True);e['model_loads']+=1;d['network_downloads']=0
         return result,False
-    if op=='emb-encode': result=args[0].encode(args[1]);d['implicit_embedding_copies']=0;return result,False
-    if op=='emb-nearest':
+    if op=='text-embedding-encode': result=args[0].encode(args[1]);d['implicit_text_embedding_copies']=0;return result,False
+    if op=='text-embedding-nearest':
         import numpy as np
         query_vector=args[0].encode([args[1]])[0];documents=args[2]
         norms=np.linalg.norm(documents,axis=1)*np.linalg.norm(query_vector)

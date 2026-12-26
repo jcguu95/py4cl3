@@ -12,7 +12,7 @@ names missing packages, tools and asset paths:
 ```lisp
 (load "common-lisp/run-tests.lisp")
 (py4cl3.tests:check-dependencies)
-(py4cl3.tests:check-dependencies :embedding)
+(py4cl3.tests:check-dependencies :text-embedding)
 ```
 
 Put SBCL on PATH or set `SBCL`, configure your Python with `configure`, and set
@@ -57,7 +57,7 @@ bounded thread count. A checksum identifies bytes; approval establishes whether
 you trust their publisher.
 
 The runner automatically uses the approved `.venv` and local assets. Test commands
-never invoke setup, download or install. Embedding runs offline; Matrix uses only
+never invoke setup, download or install. Text embedding runs offline; Matrix uses only
 an owned loopback fixture with fake credentials. Reports go to `test-results/`.
 For a different trusted Python/SBCL installation, configure them explicitly:
 
@@ -67,7 +67,7 @@ For a different trusted Python/SBCL installation, configure them explicitly:
 
 `PY4CL3_LIBPYTHON` selects the matching trusted CPython library when
 `libpython3.so` cannot be resolved. Advanced users can supply explicitly trusted
-assets with `PY4CL3_ASSET_EMBEDDING_MODEL`, `PY4CL3_ASSET_KATAGO`,
+assets with `PY4CL3_ASSET_TEXT_EMBEDDING_MODEL`, `PY4CL3_ASSET_KATAGO`,
 `PY4CL3_ASSET_KATAGO_MODEL` and `PY4CL3_ASSET_KATAGO_ANALYSIS_CFG`.
 
 Contribution aided by Muse Spark, Codex, and Claude.

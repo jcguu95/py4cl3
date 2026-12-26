@@ -16,7 +16,7 @@
   "katago": {"producer": "pre-provisioned authorized executable", "source_version_sha256": "PENDING; must be supplied before execution"},
   "katago-model": {"producer": "pre-provisioned authorized model", "source_version_sha256": "PENDING; must be supplied before execution"},
   "katago-analysis.cfg": {"producer": "local analysis configuration", "requirements": ["JSON analysis protocol", "9x9 board support", "bounded request deadline"]},
-  "embedding-model": {"producer": "pre-provisioned sentence-transformers/all-MiniLM-L6-v2 model", "source_version_sha256": "PENDING; must be supplied before execution", "local_files_only": true},
+  "text-embedding-model": {"producer": "pre-provisioned sentence-transformers/all-MiniLM-L6-v2 model", "source_version_sha256": "PENDING; must be supplied before execution", "local_files_only": true},
   "matrix-local-server": {
     "producer": "owned loopback-only HTTP fixture; never a live homeserver",
     "values": {"matrix-url": "ephemeral loopback URL supplied by the fixture", "matrix-token": "scenario-test-token", "matrix-room": "!room:fixture.invalid"},
