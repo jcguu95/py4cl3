@@ -35,3 +35,15 @@ Lisp implementation files were verified byte-for-byte unchanged.
 Every new case/profile plan remains PENDING, with zero new product conformance
 passes. No long-run new-subject stress test or production benchmark was run.
 See `TEST-FIRST.md` for the test-first scope and acceptance requirements.
+
+Public interface v1 test validation passed 164 unittest methods in 12.517 seconds
+with exit code 0: the prior 145-method selection, 18 public controller/fixture/
+reader tests and one additional superiority-gate regression. SBCL read 764 test
+forms with zero evaluations and no PY function implementations. This is a syntax
+check, not execution of the proposed public API.
+
+The public contract contains 154 scenarios, 2,316 assertions and 27 normative
+rules. Its 144 common scenarios run unchanged across socket, embedded and all
+three SHM wait profiles. All 737 applicable case/profile plan executions remain
+PENDING, with zero new public API production passes. Existing Python/Common Lisp
+implementation files remain byte-identical. See `PUBLIC-INTERFACE.md`.

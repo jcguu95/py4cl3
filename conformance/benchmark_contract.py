@@ -9,6 +9,8 @@ import random
 
 from .runner import ContractFailure
 from .next_catalog import cases, profiles
+from .interface_catalog import cases as public_cases, profiles as public_profiles
+from .interface_runner import applies as public_applies
 
 WORKLOADS = {'small-call': {'route': 'embedded', 'operations': 100000, 'payload_bytes': 8},
              'callback': {'route': 'embedded', 'operations': 10000, 'payload_bytes': 8},
@@ -51,6 +53,20 @@ def gate(report, *, production=True):
         seen.add(identity)
     if seen != expected_conformance:
         raise ContractFailure('All component/backend/workflow contracts must pass first')
+    expected_public = {(name, c['id']) for name, p in public_profiles.items() for c in public_cases
+                       if public_applies(c, p)}
+    seen_public = set()
+    for row in report.get('interface_conformance', []):
+        if not isinstance(row, dict):
+            raise ContractFailure('Malformed public interface receipt')
+        identity = (row.get('profile'), row.get('case_id'))
+        if identity in seen_public or identity not in expected_public or row.get('status') != 'PASS':
+            raise ContractFailure('Pending/failed/duplicate public interface case')
+        if production and row.get('kind') != 'production':
+            raise ContractFailure('Controller public API results cannot establish superiority')
+        seen_public.add(identity)
+    if seen_public != expected_public:
+        raise ContractFailure('Every public API case/mode must pass before benchmark acceptance')
     for field in ('environment_sha256', 'candidate_source_sha256', 'baseline_source_sha256', 'raw_samples_sha256'):
         digest = report.get(field)
         if not isinstance(digest, str) or len(digest) != 64 or any(x not in '0123456789abcdef' for x in digest):

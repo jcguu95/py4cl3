@@ -98,3 +98,9 @@ is implemented in this phase. The new scenarios remain PENDING; controller
 mutation passes do not establish functionality or benchmark superiority.
 See [the test-first plan](docs/TEST-FIRST.md) for boundaries, commands, coverage
 and the predeclared acceptance gate.
+
+The proposed public CL API now has a versioned
+[source-of-truth contract](docs/PUBLIC-INTERFACE.md), executable CL forms and one
+shared acceptance corpus for socket, embedded and every SHM wait policy.
+These tests remain PENDING until the real public API passes; the superiority
+judge also requires the complete public case/mode matrix.

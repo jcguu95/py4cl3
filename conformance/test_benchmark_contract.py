@@ -4,6 +4,8 @@ import unittest
 
 from .benchmark_contract import BASELINES, WORKLOADS, gate, interval
 from .next_catalog import cases, profiles
+from .interface_catalog import cases as public_cases, profiles as public_profiles
+from .interface_runner import applies as public_applies
 from .runner import ContractFailure
 
 
@@ -23,6 +25,8 @@ def fixture():
             'environment_sha256': 'a'*64, 'candidate_source_sha256': 'b'*64,
             'baseline_source_sha256': 'c'*64, 'raw_samples_sha256': 'd'*64,
             'accounting': 'all-participant-cpu-and-wall-including-conversion-and-access', 'samples': samples,
+            'interface_conformance': [{'profile': name, 'case_id': c['id'], 'status': 'PASS', 'kind': 'controller-fixture'}
+                                      for name, p in public_profiles.items() for c in public_cases if public_applies(c, p)],
             'conformance': [{'profile': name, 'case_id': c['id'], 'status': 'PASS', 'kind': 'controller-fixture'}
                             for name, p in profiles.items() for c in cases if p['component'] == c['component']]}
 
@@ -129,6 +133,21 @@ class BenchmarkJudgeTests(unittest.TestCase):
         report['samples'][0]['cpu_scope'] = ['cl']
         with self.assertRaises(ContractFailure):
             gate(report, production=False)
+
+
+    def test_public_interface_pending_missing_or_wrong_mode_blocks_superiority(self):
+        for fault in ('pending', 'missing', 'wrong-mode', 'duplicate'):
+            report = fixture()
+            if fault == 'pending':
+                report['interface_conformance'][0]['status'] = 'PENDING'
+            elif fault == 'missing':
+                report['interface_conformance'].pop()
+            elif fault == 'duplicate':
+                report['interface_conformance'].append(report['interface_conformance'][0])
+            else:
+                report['interface_conformance'][0]['profile'] = 'not-a-tested-mode'
+            with self.subTest(fault=fault), self.assertRaises(ContractFailure):
+                gate(report, production=False)
 
 
 if __name__ == '__main__':

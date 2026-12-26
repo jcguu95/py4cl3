@@ -194,3 +194,8 @@ must be assessed with the raw receipts. Functionality, reliability, controller
 correctness, benchmark results and upstream acceptance remain separate claims.
 
 Contribution aided by Muse Spark and Codex.
+
+The proposed public API is now specified by the versioned contract and CL forms
+in [PUBLIC-INTERFACE.md](PUBLIC-INTERFACE.md). Those rules are authoritative for
+the public surface; this older catalog retains component/protocol scope. The
+benchmark judge additionally requires every public case/mode pair to pass.
