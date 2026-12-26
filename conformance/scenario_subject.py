@@ -18,9 +18,8 @@ def main():
     request={'mode':configuration['mode'],'waiting':configuration['waiting'] or '',
              'fixtures':steps[0]['args']['fixtures'],'form':form}
     process=subprocess.run([executable,'--script',str(ROOT/'common-lisp/scenario-driver.lisp')],
-                           input=json.dumps(request),text=True,capture_output=True,cwd=ROOT)
+                           input=json.dumps(request),text=True,stdout=subprocess.PIPE,stderr=None,cwd=ROOT)
     if process.returncode:
-        sys.stderr.write(process.stderr)
         raise RuntimeError('SBCL driver failed with exit '+str(process.returncode))
     raw=json.loads(process.stdout)
     decoder=Runtime();data=decoder.decode(raw['data'])

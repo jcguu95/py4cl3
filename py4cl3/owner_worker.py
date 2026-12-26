@@ -57,6 +57,9 @@ def serve(mode,path,waiting,base):
                                         if connection.recv(1,socket.MSG_PEEK|socket.MSG_DONTWAIT)==b'':return
                                     except (BlockingIOError,TimeoutError):pass
                                     time.sleep(0)
+                            if storage[0]!=1:raise ValueError('SHM request state mismatch; no replay')
+                            generation=struct.unpack('>Q',storage[8:16])[0]
+                            if generation!=owner.sequence+1:raise ValueError('SHM request generation mismatch; no replay')
                             size=struct.unpack('>I',storage[4:8])[0]
                             if size>LIMIT:raise ValueError('SHM frame limit')
                             reply=owner.dispatch_json(storage[16:16+size].decode()).encode()

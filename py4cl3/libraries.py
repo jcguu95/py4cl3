@@ -55,7 +55,7 @@ class Engine:
     def __init__(self, executable, model, config):
         self.process = subprocess.Popen([executable, 'analysis', '-model', model, '-config', config],
                                         stdin=subprocess.PIPE, stdout=subprocess.PIPE,
-                                        stderr=subprocess.DEVNULL, text=True, bufsize=1)
+                                        stderr=None, text=True, bufsize=1)
         self.sequence = 0
     def close(self):
         if self.process.poll() is None:
@@ -114,7 +114,7 @@ class View:
             self.app.processEvents()
             if time.monotonic()>deadline: raise TimeoutError('Qt DOM deadline')
         # Measure the rendered DOM's heading rather than echoing the input.
-        heading=[];self.view.page().runJavaScript("document.querySelector('h1')?.outerHTML",heading.append)
+        heading=[];self.view.page().runJavaScript("document.querySelector('h1')?.outerHTML",0,heading.append)
         while not heading:
             self.app.processEvents()
             if time.monotonic()>deadline: raise TimeoutError('Qt DOM heading deadline')
@@ -256,7 +256,9 @@ def invoke(owner,op,args):
     if op=='emb-nearest':
         import numpy as np
         query_vector=args[0].encode([args[1]])[0];documents=args[2]
-        scores=documents@query_vector/(np.linalg.norm(documents,axis=1)*np.linalg.norm(query_vector))
+        norms=np.linalg.norm(documents,axis=1)*np.linalg.norm(query_vector)
+        if np.any(norms==0):raise ValueError('zero-norm embedding')
+        scores=np.clip(documents@query_vector/norms,-1.0,1.0)
         indices=np.argsort(-scores,kind='stable')[:args[3]]
         return [{'index':int(i),'score':float(scores[i])} for i in indices],True
     if op=='ml-classifier': result=classifier(*args);e['model_instances']+=1;return result,False

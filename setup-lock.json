@@ -1,0 +1,1198 @@
+{
+  "schema": "py4cl3-setup-v1",
+  "platform": "Linux x86_64 CPython 3.9",
+  "artifacts": [
+    {
+      "kind": "wheel",
+      "name": "pip",
+      "version": "25.0.1",
+      "filename": "pip-25.0.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/c9/bc/b7db44f5f39f9d0494071bddae6880eb645970366d0a200022a1a93d57f5/pip-25.0.1-py3-none-any.whl",
+      "size": 1841526,
+      "sha256": "c46efd13b6aa8279f33f2864459c8ce587ea6a1a59ee20de055868d8f7688f7f",
+      "publisher": {
+        "Changelog": "https://pip.pypa.io/en/stable/news/",
+        "Documentation": "https://pip.pypa.io",
+        "Homepage": "https://pip.pypa.io/",
+        "Source": "https://github.com/pypa/pip"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "numpy",
+      "version": "1.26.4",
+      "filename": "numpy-1.26.4-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/54/30/c2a907b9443cf42b90c17ad10c1e8fa801975f01cb9764f3f8eb8aea638b/numpy-1.26.4-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "size": 18249516,
+      "sha256": "f870204a840a60da0b12273ef34f7051e98c3b5961b61b0c2c1be6dfd64fbcd3",
+      "publisher": {
+        "Documentation": "https://numpy.org/doc/",
+        "Download": "https://pypi.org/project/numpy/#files",
+        "Homepage": "https://numpy.org",
+        "Release notes": "https://numpy.org/doc/stable/release",
+        "Source": "https://github.com/numpy/numpy",
+        "Tracker": "https://github.com/numpy/numpy/issues"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "scipy",
+      "version": "1.13.1",
+      "filename": "scipy-1.13.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/35/f5/d0ad1a96f80962ba65e2ce1de6a1e59edecd1f0a7b55990ed208848012e0/scipy-1.13.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "size": 38612244,
+      "sha256": "637e98dcf185ba7f8e663e122ebf908c4702420477ae52a04f9908707456ba4d",
+      "publisher": {
+        "Documentation": "https://docs.scipy.org/doc/scipy/",
+        "Download": "https://github.com/scipy/scipy/releases",
+        "Homepage": "https://scipy.org/",
+        "Source": "https://github.com/scipy/scipy",
+        "Tracker": "https://github.com/scipy/scipy/issues"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "pandas",
+      "version": "2.2.3",
+      "filename": "pandas-2.2.3-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/3d/dd/bed19c2974296661493d7acc4407b1d2db4e2a482197df100f8f965b6225/pandas-2.2.3-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "size": 13068928,
+      "sha256": "99df71520d25fade9db7c1076ac94eb994f4d2673ef2aa2e86ee039b6746d20c",
+      "publisher": {
+        "Documentation": "https://pandas.pydata.org/docs/",
+        "Homepage": "https://pandas.pydata.org",
+        "Repository": "https://github.com/pandas-dev/pandas"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "filename": "python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ec/57/56b9bcc3c9c6a792fcbaf139543cee77261f3651ca9da0c93f5c1221264b/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "size": 229892,
+      "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427",
+      "publisher": {
+        "Documentation": "https://dateutil.readthedocs.io/en/stable/",
+        "Homepage": "https://github.com/dateutil/dateutil",
+        "Source": "https://github.com/dateutil/dateutil"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "pytz",
+      "version": "2025.1",
+      "filename": "pytz-2025.1-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/eb/38/ac33370d784287baa1c3d538978b5e2ea064d4c1b93ffbd12826c190dd10/pytz-2025.1-py2.py3-none-any.whl",
+      "size": 507930,
+      "sha256": "89dd22dca55b46eac6eda23b2d72721bf1bdfef212645d81513ef5d03038de57",
+      "publisher": {
+        "Download": "https://pypi.org/project/pytz/",
+        "Homepage": "http://pythonhosted.org/pytz"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "tzdata",
+      "version": "2025.1",
+      "filename": "tzdata-2025.1-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/0f/dd/84f10e23edd882c6f968c21c2434fe67bd4a528967067515feca9e611e5e/tzdata-2025.1-py2.py3-none-any.whl",
+      "size": 346762,
+      "sha256": "7e127113816800496f027041c570f50bcd464a020098a3b6b199517772303639",
+      "publisher": {
+        "Bug Reports": "https://github.com/python/tzdata/issues",
+        "Documentation": "https://tzdata.readthedocs.io",
+        "Homepage": "https://github.com/python/tzdata",
+        "Source": "https://github.com/python/tzdata"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "pyarrow",
+      "version": "19.0.1",
+      "filename": "pyarrow-19.0.1-cp39-cp39-manylinux_2_28_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/59/1e/9fb9a66a64eae4ff332a8f149d803d8c6c556714803d20d54ed2e9524a3b/pyarrow-19.0.1-cp39-cp39-manylinux_2_28_x86_64.whl",
+      "size": 42081576,
+      "sha256": "699799f9c80bebcf1da0983ba86d7f289c5a2a5c04b945e2f2bcf7e874a91911",
+      "publisher": {
+        "Documentation": "https://arrow.apache.org/docs/python",
+        "Homepage": "https://arrow.apache.org/",
+        "Issues": "https://github.com/apache/arrow/issues",
+        "Repository": "https://github.com/apache/arrow"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "seaborn",
+      "version": "0.13.2",
+      "filename": "seaborn-0.13.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/83/11/00d3c3dfc25ad54e731d91449895a79e4bf2384dc3ac01809010ba88f6d5/seaborn-0.13.2-py3-none-any.whl",
+      "size": 294914,
+      "sha256": "636f8336facf092165e27924f223d3c62ca560b1f2bb5dff7ab7fad265361987",
+      "publisher": {
+        "Docs": "http://seaborn.pydata.org",
+        "Source": "https://github.com/mwaskom/seaborn"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "matplotlib",
+      "version": "3.9.4",
+      "filename": "matplotlib-3.9.4-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/5d/a7/bb01188fb4013d34d274caf44a2f8091255b0497438e8b6c0a7c1710c692/matplotlib-3.9.4-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "size": 8314492,
+      "sha256": "57aa235109e9eed52e2c2949db17da185383fa71083c00c6c143a60e07e0888c",
+      "publisher": {
+        "Bug Tracker": "https://github.com/matplotlib/matplotlib/issues",
+        "Documentation": "https://matplotlib.org",
+        "Donate": "https://numfocus.org/donate-to-matplotlib",
+        "Download": "https://matplotlib.org/stable/install/index.html",
+        "Forum": "https://discourse.matplotlib.org/",
+        "Homepage": "https://matplotlib.org",
+        "Source Code": "https://github.com/matplotlib/matplotlib"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "contourpy",
+      "version": "1.3.0",
+      "filename": "contourpy-1.3.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/05/11/57335544a3027e9b96a05948c32e566328e3a2f84b7b99a325b7a06d2b06/contourpy-1.3.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "size": 321922,
+      "sha256": "68a32389b06b82c2fdd68276148d7b9275b5f5cf13e5417e4252f6d1a34f72a2",
+      "publisher": {
+        "Changelog": "https://contourpy.readthedocs.io/en/latest/changelog.html",
+        "Documentation": "https://contourpy.readthedocs.io",
+        "Homepage": "https://github.com/contourpy/contourpy",
+        "Repository": "https://github.com/contourpy/contourpy"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "cycler",
+      "version": "0.12.1",
+      "filename": "cycler-0.12.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/e7/05/c19819d5e3d95294a6f5947fb9b9629efb316b96de511b418c53d245aae6/cycler-0.12.1-py3-none-any.whl",
+      "size": 8321,
+      "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+      "publisher": {
+        "homepage": "https://matplotlib.org/cycler/",
+        "repository": "https://github.com/matplotlib/cycler"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "fonttools",
+      "version": "4.56.0",
+      "filename": "fonttools-4.56.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/56/af/78b2c901949ca37c02ba4eec88020479e929b7d1126af30ee9d7e44b4c4c/fonttools-4.56.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "size": 4612654,
+      "sha256": "3cf4f8d2a30b454ac682e12c61831dcb174950c406011418e739de592bbf8f76",
+      "publisher": {
+        "Homepage": "http://github.com/fonttools/fonttools"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "kiwisolver",
+      "version": "1.4.7",
+      "filename": "kiwisolver-1.4.7-cp39-cp39-manylinux_2_12_x86_64.manylinux2010_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/21/b1/40655f6c3fa11ce740e8a964fa8e4c0479c87d6a7944b95af799c7a55dfe/kiwisolver-1.4.7-cp39-cp39-manylinux_2_12_x86_64.manylinux2010_x86_64.whl",
+      "size": 1607044,
+      "sha256": "dda56c24d869b1193fcc763f1284b9126550eaf84b88bbc7256e15028f19188a",
+      "publisher": {
+        "changelog": "https://github.com/nucleic/kiwi/blob/main/releasenotes.rst",
+        "documentation": "https://kiwisolver.readthedocs.io/en/latest/",
+        "homepage": "https://github.com/nucleic/kiwi",
+        "repository": "https://github.com/nucleic/kiwi"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "packaging",
+      "version": "24.2",
+      "filename": "packaging-24.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/88/ef/eb23f262cca3c0c4eb7ab1933c3b1f03d021f2c48f54763065b6f0e321be/packaging-24.2-py3-none-any.whl",
+      "size": 65451,
+      "sha256": "09abb1bccd265c01f4a3aa3f7a7db064b36514d2cba19a2f694fe6150451a759",
+      "publisher": {
+        "Documentation": "https://packaging.pypa.io/",
+        "Source": "https://github.com/pypa/packaging"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "pillow",
+      "version": "11.1.0",
+      "filename": "pillow-11.1.0-cp39-cp39-manylinux_2_28_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/75/fb/e330fdbbcbc4744214b5f53b84d9d8a9f4ffbebc2e9c2ac10475386e3296/pillow-11.1.0-cp39-cp39-manylinux_2_28_x86_64.whl",
+      "size": 4471768,
+      "sha256": "54251ef02a2309b5eec99d151ebf5c9904b77976c8abdcbce7891ed22df53884",
+      "publisher": {
+        "Changelog": "https://github.com/python-pillow/Pillow/releases",
+        "Documentation": "https://pillow.readthedocs.io",
+        "Funding": "https://tidelift.com/subscription/pkg/pypi-pillow?utm_source=pypi-pillow&utm_medium=pypi",
+        "Homepage": "https://python-pillow.github.io",
+        "Mastodon": "https://fosstodon.org/@pillow",
+        "Release notes": "https://pillow.readthedocs.io/en/stable/releasenotes/index.html",
+        "Source": "https://github.com/python-pillow/Pillow"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "pyparsing",
+      "version": "3.2.1",
+      "filename": "pyparsing-3.2.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/1c/a7/c8a2d361bf89c0d9577c934ebb7421b25dc84bf3a8e3ac0a40aed9acc547/pyparsing-3.2.1-py3-none-any.whl",
+      "size": 107716,
+      "sha256": "506ff4f4386c4cec0590ec19e6302d3aedb992fdc02c761e90416f158dacf8e1",
+      "publisher": {
+        "Homepage": "https://github.com/pyparsing/pyparsing/"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "six",
+      "version": "1.17.0",
+      "filename": "six-1.17.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl",
+      "size": 11050,
+      "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+      "publisher": {
+        "Homepage": "https://github.com/benjaminp/six"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "importlib-resources",
+      "version": "6.5.2",
+      "filename": "importlib_resources-6.5.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/a4/ed/1f1afb2e9e7f38a545d628f864d562a5ae64fe6f7a10e28ffb9b185b4e89/importlib_resources-6.5.2-py3-none-any.whl",
+      "size": 37461,
+      "sha256": "789cfdc3ed28c78b67a06acb8126751ced69a3d5f79c095a98298cd8a760ccec",
+      "publisher": {
+        "Source": "https://github.com/python/importlib_resources"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "zipp",
+      "version": "3.21.0",
+      "filename": "zipp-3.21.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/b7/1a/7e4798e9339adc931158c9d69ecc34f5e6791489d469f5e50ec15e35f458/zipp-3.21.0-py3-none-any.whl",
+      "size": 9630,
+      "sha256": "ac1bbe05fd2991f160ebce24ffbac5f6d11d83dc90891255885223d42b3cd931",
+      "publisher": {
+        "Source": "https://github.com/jaraco/zipp"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "PyMuPDF",
+      "version": "1.25.3",
+      "filename": "pymupdf-1.25.3-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/52/de/bd1418e31f73d37b8381cd5deacfd681e6be702b8890e123e83724569ee1/pymupdf-1.25.3-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "size": 19999825,
+      "sha256": "46d90c4f9e62d1856e8db4b9f04a202ff4a7f086a816af73abdc86adb7f5e25a",
+      "publisher": {
+        "Changelog": "https://pymupdf.readthedocs.io/en/latest/changes.html",
+        "Documentation": "https://pymupdf.readthedocs.io/",
+        "Source": "https://github.com/pymupdf/pymupdf",
+        "Tracker": "https://github.com/pymupdf/PyMuPDF/issues"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "duckdb",
+      "version": "1.2.0",
+      "filename": "duckdb-1.2.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/55/e6/aea827ebc97947ea127f1bbc5cbe00529e08622b20c58a42eb19ab724fd4/duckdb-1.2.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "size": 20167222,
+      "sha256": "0d01a72a4c6ba78882bc5d184b0768c9ac4351406af3e43a9da5810400acbdee",
+      "publisher": {
+        "Changelog": "https://github.com/duckdb/duckdb/releases",
+        "Documentation": "https://duckdb.org/docs/api/python/overview",
+        "Homepage": "https://www.duckdb.org",
+        "Issues": "https://github.com/duckdb/duckdb/issues",
+        "Source": "https://github.com/duckdb/duckdb/blob/main/tools/pythonpkg"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "matrix-client",
+      "version": "0.4.0",
+      "filename": "matrix_client-0.4.0-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/61/00/f10d4b5d72c5afb9b703ea0cabbea1670cd20159afe1764f4322d00dec99/matrix_client-0.4.0-py2.py3-none-any.whl",
+      "size": 43535,
+      "sha256": "20cb42fb644879858c3fdd348d1c349c33676f11d1597f820abfd0fc0e009cb1",
+      "publisher": {
+        "Homepage": "https://github.com/matrix-org/matrix-python-sdk"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "requests",
+      "version": "2.32.3",
+      "filename": "requests-2.32.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/f9/9b/335f9764261e915ed497fcdeb11df5dfd6f7bf257d4a6a2a686d80da4d54/requests-2.32.3-py3-none-any.whl",
+      "size": 64928,
+      "sha256": "70761cfe03c773ceb22aa2f671b4757976145175cdfca038c02654d061d6dcc6",
+      "publisher": {
+        "Documentation": "https://requests.readthedocs.io",
+        "Homepage": "https://requests.readthedocs.io",
+        "Source": "https://github.com/psf/requests"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "urllib3",
+      "version": "1.26.20",
+      "filename": "urllib3-1.26.20-py2.py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/33/cf/8435d5a7159e2a9c83a95896ed596f68cf798005fe107cc655b5c5c14704/urllib3-1.26.20-py2.py3-none-any.whl",
+      "size": 144225,
+      "sha256": "0ed14ccfbf1c30a9072c7ca157e4319b70d65f623e91e7b32fadb2853431016e",
+      "publisher": {
+        "Code": "https://github.com/urllib3/urllib3",
+        "Documentation": "https://urllib3.readthedocs.io/",
+        "Homepage": "https://urllib3.readthedocs.io/",
+        "Issue tracker": "https://github.com/urllib3/urllib3/issues"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "charset-normalizer",
+      "version": "3.4.1",
+      "filename": "charset_normalizer-3.4.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/5a/6d/e2773862b043dcf8a221342954f375392bb2ce6487bcd9f2c1b34e1d6781/charset_normalizer-3.4.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "size": 146203,
+      "sha256": "0af291f4fe114be0280cdd29d533696a77b5b49cfde5467176ecab32353395c4",
+      "publisher": {
+        "Changelog": "https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md",
+        "Code": "https://github.com/jawah/charset_normalizer",
+        "Documentation": "https://charset-normalizer.readthedocs.io/",
+        "Issue tracker": "https://github.com/jawah/charset_normalizer/issues"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "idna",
+      "version": "3.10",
+      "filename": "idna-3.10-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/76/c6/c88e154df9c4e1a2a66ccf0005a88dfb2650c1dffb6f5ce603dfbd452ce3/idna-3.10-py3-none-any.whl",
+      "size": 70442,
+      "sha256": "946d195a0d259cbba61165e88e65941f16e9b36ea6ddb97f00452bae8b1287d3",
+      "publisher": {
+        "Changelog": "https://github.com/kjd/idna/blob/master/HISTORY.rst",
+        "Issue tracker": "https://github.com/kjd/idna/issues",
+        "Source": "https://github.com/kjd/idna"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "certifi",
+      "version": "2025.1.31",
+      "filename": "certifi-2025.1.31-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/38/fc/bce832fd4fd99766c04d1ee0eead6b0ec6486fb100ae5e74c1d91292b982/certifi-2025.1.31-py3-none-any.whl",
+      "size": 166393,
+      "sha256": "ca78db4565a652026a4db2bcdf68f2fb589ea80d0be70e03929ed730746b84fe",
+      "publisher": {
+        "Homepage": "https://github.com/certifi/python-certifi",
+        "Source": "https://github.com/certifi/python-certifi"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "sentence-transformers",
+      "version": "3.4.1",
+      "filename": "sentence_transformers-3.4.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/05/89/7eb147a37b7f31d3c815543df539d8b8d0425e93296c875cc87719d65232/sentence_transformers-3.4.1-py3-none-any.whl",
+      "size": 275896,
+      "sha256": "e026dc6d56801fd83f74ad29a30263f401b4b522165c19386d8bc10dcca805da",
+      "publisher": {
+        "Homepage": "https://www.SBERT.net",
+        "Repository": "https://github.com/UKPLab/sentence-transformers/"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "transformers",
+      "version": "4.48.3",
+      "filename": "transformers-4.48.3-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/b6/1a/efeecb8d83705f2f4beac98d46f2148c95ecd7babfb31b5c0f1e7017e83d/transformers-4.48.3-py3-none-any.whl",
+      "size": 9669412,
+      "sha256": "78697f990f5ef350c23b46bf86d5081ce96b49479ab180b2de7687267de8fd36",
+      "publisher": {
+        "Homepage": "https://github.com/huggingface/transformers"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "scikit-learn",
+      "version": "1.6.1",
+      "filename": "scikit_learn-1.6.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/79/35/b1d2188967c3204c78fa79c9263668cf1b98060e8e58d1a730fe5b2317bb/scikit_learn-1.6.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "size": 13518605,
+      "sha256": "b8b7a3b86e411e4bce21186e1c180d792f3d99223dcfa3b4f597ecc92fa1a422",
+      "publisher": {
+        "download": "https://pypi.org/project/scikit-learn/#files",
+        "homepage": "https://scikit-learn.org",
+        "release notes": "https://scikit-learn.org/stable/whats_new",
+        "source": "https://github.com/scikit-learn/scikit-learn",
+        "tracker": "https://github.com/scikit-learn/scikit-learn/issues"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "joblib",
+      "version": "1.4.2",
+      "filename": "joblib-1.4.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/91/29/df4b9b42f2be0b623cbd5e2140cafcaa2bef0759a00b7b70104dcfe2fb51/joblib-1.4.2-py3-none-any.whl",
+      "size": 301817,
+      "sha256": "06d478d5674cbc267e7496a410ee875abd68e4340feff4490bcb7afb88060ae6",
+      "publisher": {
+        "Homepage": "https://joblib.readthedocs.io",
+        "Source": "https://github.com/joblib/joblib"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "threadpoolctl",
+      "version": "3.5.0",
+      "filename": "threadpoolctl-3.5.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/4b/2c/ffbf7a134b9ab11a67b0cf0726453cedd9c5043a4fe7a35d1cefa9a1bcfb/threadpoolctl-3.5.0-py3-none-any.whl",
+      "size": 18414,
+      "sha256": "56c1e26c150397e58c4926da8eeee87533b1e32bef131bd4bf6a2f45f3185467",
+      "publisher": {
+        "Homepage": "https://github.com/joblib/threadpoolctl"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "tqdm",
+      "version": "4.67.1",
+      "filename": "tqdm-4.67.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d0/30/dc54f88dd4a2b5dc8a0279bdd7270e735851848b762aeb1c1184ed1f6b14/tqdm-4.67.1-py3-none-any.whl",
+      "size": 78540,
+      "sha256": "26445eca388f82e72884e0d580d5464cd801a3ea01e63e5601bdff9ba6a48de2",
+      "publisher": {
+        "changelog": "https://tqdm.github.io/releases",
+        "homepage": "https://tqdm.github.io",
+        "repository": "https://github.com/tqdm/tqdm",
+        "wiki": "https://github.com/tqdm/tqdm/wiki"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "huggingface-hub",
+      "version": "0.28.1",
+      "filename": "huggingface_hub-0.28.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/ea/da/6c2bea5327b640920267d3bf2c9fc114cfbd0a5de234d81cda80cc9e33c8/huggingface_hub-0.28.1-py3-none-any.whl",
+      "size": 464068,
+      "sha256": "aa6b9a3ffdae939b72c464dbb0d7f99f56e649b55c3d52406f49e0a5a620c0a7",
+      "publisher": {
+        "Homepage": "https://github.com/huggingface/huggingface_hub"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "PyYAML",
+      "version": "6.0.2",
+      "filename": "PyYAML-6.0.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/3d/32/e7bd8535d22ea2874cef6a81021ba019474ace0d13a4819c2a4bce79bd6a/PyYAML-6.0.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "size": 737360,
+      "sha256": "3b1fdb9dc17f5a7677423d508ab4f243a726dea51fa5e70992e59a7411c89d19",
+      "publisher": {
+        "Bug Tracker": "https://github.com/yaml/pyyaml/issues",
+        "CI": "https://github.com/yaml/pyyaml/actions",
+        "Documentation": "https://pyyaml.org/wiki/PyYAMLDocumentation",
+        "Download": "https://pypi.org/project/PyYAML/",
+        "Homepage": "https://pyyaml.org/",
+        "Mailing lists": "http://lists.sourceforge.net/lists/listinfo/yaml-core",
+        "Source Code": "https://github.com/yaml/pyyaml"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "filelock",
+      "version": "3.17.0",
+      "filename": "filelock-3.17.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/89/ec/00d68c4ddfedfe64159999e5f8a98fb8442729a63e2077eb9dcd89623d27/filelock-3.17.0-py3-none-any.whl",
+      "size": 16164,
+      "sha256": "533dc2f7ba78dc2f0f531fc6c4940addf7b70a481e269a5a3b93be94ffbe8338",
+      "publisher": {
+        "Documentation": "https://py-filelock.readthedocs.io",
+        "Homepage": "https://github.com/tox-dev/py-filelock",
+        "Source": "https://github.com/tox-dev/py-filelock",
+        "Tracker": "https://github.com/tox-dev/py-filelock/issues"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "fsspec",
+      "version": "2025.2.0",
+      "filename": "fsspec-2025.2.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/e2/94/758680531a00d06e471ef649e4ec2ed6bf185356a7f9fbfbb7368a40bd49/fsspec-2025.2.0-py3-none-any.whl",
+      "size": 184484,
+      "sha256": "9de2ad9ce1f85e1931858535bc882543171d197001a0a5eb2ddc04f1781ab95b",
+      "publisher": {
+        "Changelog": "https://filesystem-spec.readthedocs.io/en/latest/changelog.html",
+        "Documentation": "https://filesystem-spec.readthedocs.io/en/latest/",
+        "Homepage": "https://github.com/fsspec/filesystem_spec"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "safetensors",
+      "version": "0.5.2",
+      "filename": "safetensors-0.5.2-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/c5/dc/8952caafa9a10a3c0f40fa86bacf3190ae7f55fa5eef87415b97b29cb97f/safetensors-0.5.2-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "size": 461978,
+      "sha256": "3ab696dfdc060caffb61dbe4066b86419107a24c804a4e373ba59be699ebd8d5",
+      "publisher": {
+        "Homepage": "https://github.com/huggingface/safetensors",
+        "Source": "https://github.com/huggingface/safetensors"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "tokenizers",
+      "version": "0.21.0",
+      "filename": "tokenizers-0.21.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/22/06/69d7ce374747edaf1695a4f61b83570d91cc8bbfc51ccfecf76f56ab4aac/tokenizers-0.21.0-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "size": 3008868,
+      "sha256": "e84ca973b3a96894d1707e189c14a774b701596d579ffc7e69debfc036a61a04",
+      "publisher": {
+        "Homepage": "https://github.com/huggingface/tokenizers",
+        "Source": "https://github.com/huggingface/tokenizers"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "regex",
+      "version": "2024.11.6",
+      "filename": "regex-2024.11.6-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/86/44/2101cc0890c3621b90365c9ee8d7291a597c0722ad66eccd6ffa7f1bcc09/regex-2024.11.6-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "size": 780919,
+      "sha256": "08986dce1339bc932923e7d1232ce9881499a0e02925f7402fb7c982515419ef",
+      "publisher": {
+        "Homepage": "https://github.com/mrabarnett/mrab-regex"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "typing-extensions",
+      "version": "4.12.2",
+      "filename": "typing_extensions-4.12.2-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/26/9f/ad63fc0248c5379346306f8668cda6e2e2e9c95e01216d2b8ffd9ff037d0/typing_extensions-4.12.2-py3-none-any.whl",
+      "size": 37438,
+      "sha256": "04e5ca0351e0f3f85c6853954072df659d0d13fac324d0072316b67d7794700d",
+      "publisher": {
+        "Bug Tracker": "https://github.com/python/typing_extensions/issues",
+        "Changes": "https://github.com/python/typing_extensions/blob/main/CHANGELOG.md",
+        "Documentation": "https://typing-extensions.readthedocs.io/",
+        "Home": "https://github.com/python/typing_extensions",
+        "Q & A": "https://github.com/python/typing/discussions",
+        "Repository": "https://github.com/python/typing_extensions"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "networkx",
+      "version": "3.2.1",
+      "filename": "networkx-3.2.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/d5/f0/8fbc882ca80cf077f1b246c0e3c3465f7f415439bdea6b899f6b19f61f70/networkx-3.2.1-py3-none-any.whl",
+      "size": 1647772,
+      "sha256": "f18c69adc97877c42332c170849c96cefa91881c99a7cb3e95b7c659ebdc1ec2",
+      "publisher": {
+        "Bug Tracker": "https://github.com/networkx/networkx/issues",
+        "Documentation": "https://networkx.org/documentation/stable/",
+        "Homepage": "https://networkx.org/",
+        "Source Code": "https://github.com/networkx/networkx"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "jinja2",
+      "version": "3.1.5",
+      "filename": "jinja2-3.1.5-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/bd/0f/2ba5fbcd631e3e88689309dbe978c5769e883e4b84ebfe7da30b43275c5a/jinja2-3.1.5-py3-none-any.whl",
+      "size": 134596,
+      "sha256": "aba0f4dc9ed8013c424088f68a5c226f7d6097ed89b246d7749c2ec4175c6adb",
+      "publisher": {
+        "Changes": "https://jinja.palletsprojects.com/changes/",
+        "Chat": "https://discord.gg/pallets",
+        "Documentation": "https://jinja.palletsprojects.com/",
+        "Donate": "https://palletsprojects.com/donate",
+        "Source": "https://github.com/pallets/jinja/"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "markupsafe",
+      "version": "3.0.2",
+      "filename": "MarkupSafe-3.0.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/53/8f/f339c98a178f3c1e545622206b40986a4c3307fe39f70ccd3d9df9a9e425/MarkupSafe-3.0.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "size": 20728,
+      "sha256": "88b49a3b9ff31e19998750c38e030fc7bb937398b1f78cfa599aaef92d693144",
+      "publisher": {
+        "Changes": "https://markupsafe.palletsprojects.com/changes/",
+        "Chat": "https://discord.gg/pallets",
+        "Documentation": "https://markupsafe.palletsprojects.com/",
+        "Donate": "https://palletsprojects.com/donate",
+        "Source": "https://github.com/pallets/markupsafe/"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "sympy",
+      "version": "1.13.1",
+      "filename": "sympy-1.13.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/b2/fe/81695a1aa331a842b582453b605175f419fe8540355886031328089d840a/sympy-1.13.1-py3-none-any.whl",
+      "size": 6189177,
+      "sha256": "db36cdc64bf61b9b24578b6f7bab1ecdd2452cf008f34faa33776680c26d66f8",
+      "publisher": {
+        "Homepage": "https://sympy.org",
+        "Source": "https://github.com/sympy/sympy"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "mpmath",
+      "version": "1.3.0",
+      "filename": "mpmath-1.3.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl",
+      "size": 536198,
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+      "publisher": {
+        "Documentation": "http://mpmath.org/doc/current/",
+        "Homepage": "http://mpmath.org/",
+        "Source": "https://github.com/fredrik-johansson/mpmath",
+        "Tracker": "https://github.com/fredrik-johansson/mpmath/issues"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "PySide6",
+      "version": "6.7.3",
+      "filename": "PySide6-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/36/8a/af0c2c91bcd8a0003e4233a0c74dd6b0e5af5534e96185d48a2c03a8f359/PySide6-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "size": 532727,
+      "sha256": "a21480cc746358f70768975fcc452322f03b3c3622625bfb1743b40ce4e24beb",
+      "publisher": {
+        "Changelog": "https://code.qt.io/cgit/pyside/pyside-setup.git/tree/doc/changelogs",
+        "Documentation": "https://doc.qt.io/qtforpython",
+        "Homepage": "https://pyside.org",
+        "Repository": "https://code.qt.io/cgit/pyside/pyside-setup.git/",
+        "Tracker": "https://bugreports.qt.io/projects/PYSIDE"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "PySide6-Essentials",
+      "version": "6.7.3",
+      "filename": "PySide6_Essentials-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/8d/d8/a08ca6eca6839be5d604e4035ce899f9d6df0f612191f4ed4d03e51f1e0e/PySide6_Essentials-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "size": 90396416,
+      "sha256": "cda6fd26aead48f32e57f044d18aa75dc39265b49d7957f515ce7ac3989e7029",
+      "publisher": {
+        "Changelog": "https://code.qt.io/cgit/pyside/pyside-setup.git/tree/doc/changelogs",
+        "Documentation": "https://doc.qt.io/qtforpython",
+        "Homepage": "https://pyside.org",
+        "Repository": "https://code.qt.io/cgit/pyside/pyside-setup.git/",
+        "Tracker": "https://bugreports.qt.io/projects/PYSIDE"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "PySide6-Addons",
+      "version": "6.7.3",
+      "filename": "PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/bb/57/1b16719360c23ddf4aafffbb281fc5cd8949db42c868d0df1ac466814508/PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "size": 138279265,
+      "sha256": "bde1eb03dbffd089b50cd445847aaecaf4056cea84c49ea592d00f84f247251e",
+      "publisher": {
+        "Changelog": "https://code.qt.io/cgit/pyside/pyside-setup.git/tree/doc/changelogs",
+        "Documentation": "https://doc.qt.io/qtforpython",
+        "Homepage": "https://pyside.org",
+        "Repository": "https://code.qt.io/cgit/pyside/pyside-setup.git/",
+        "Tracker": "https://bugreports.qt.io/projects/PYSIDE"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "shiboken6",
+      "version": "6.7.3",
+      "filename": "shiboken6-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/b2/e9/5c0c67de510da7818703d01123f7998cc495e99c0e6979a6ed6eb2ee09d0/shiboken6-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl",
+      "size": 189890,
+      "sha256": "f0852e5781de78be5b13c140ec4c7fb9734e2aaf2986eb2d6a224363e03efccc",
+      "publisher": {
+        "Changelog": "https://code.qt.io/cgit/pyside/pyside-setup.git/tree/doc/changelogs",
+        "Documentation": "https://doc.qt.io/qtforpython",
+        "Homepage": "https://pyside.org",
+        "Repository": "https://code.qt.io/cgit/pyside/pyside-setup.git/",
+        "Tracker": "https://bugreports.qt.io/projects/PYSIDE"
+      }
+    },
+    {
+      "kind": "wheel",
+      "name": "torch",
+      "version": "2.6.0+cpu",
+      "filename": "torch-2.6.0+cpu-cp39-cp39-linux_x86_64.whl",
+      "url": "https://download-r2.pytorch.org/whl/cpu/torch-2.6.0%2Bcpu-cp39-cp39-linux_x86_64.whl",
+      "size": 178631197,
+      "sha256": "b68274aeb4047ba8c73e903f0621e2a4adb54ad5282b0845689c3e1dcd2e2546",
+      "publisher": {
+        "home": "https://pytorch.org/"
+      }
+    },
+    {
+      "filename": "model.safetensors",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/model.safetensors",
+      "size": 90868376,
+      "sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+      "kind": "embedding-file",
+      "name": "model.safetensors",
+      "version": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "publisher": {
+        "repository": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+      }
+    },
+    {
+      "filename": "config.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json",
+      "size": 612,
+      "sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+      "kind": "embedding-file",
+      "name": "config.json",
+      "version": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "publisher": {
+        "repository": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+      }
+    },
+    {
+      "filename": "modules.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json",
+      "size": 349,
+      "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "kind": "embedding-file",
+      "name": "modules.json",
+      "version": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "publisher": {
+        "repository": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+      }
+    },
+    {
+      "filename": "sentence_bert_config.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json",
+      "size": 53,
+      "sha256": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+      "kind": "embedding-file",
+      "name": "sentence_bert_config.json",
+      "version": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "publisher": {
+        "repository": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+      }
+    },
+    {
+      "filename": "config_sentence_transformers.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json",
+      "size": 116,
+      "sha256": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+      "kind": "embedding-file",
+      "name": "config_sentence_transformers.json",
+      "version": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "publisher": {
+        "repository": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+      }
+    },
+    {
+      "filename": "tokenizer.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer.json",
+      "size": 466247,
+      "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "kind": "embedding-file",
+      "name": "tokenizer.json",
+      "version": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "publisher": {
+        "repository": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+      }
+    },
+    {
+      "filename": "tokenizer_config.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json",
+      "size": 350,
+      "sha256": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+      "kind": "embedding-file",
+      "name": "tokenizer_config.json",
+      "version": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "publisher": {
+        "repository": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+      }
+    },
+    {
+      "filename": "vocab.txt",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/vocab.txt",
+      "size": 231508,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "kind": "embedding-file",
+      "name": "vocab.txt",
+      "version": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "publisher": {
+        "repository": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+      }
+    },
+    {
+      "filename": "special_tokens_map.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/special_tokens_map.json",
+      "size": 112,
+      "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "kind": "embedding-file",
+      "name": "special_tokens_map.json",
+      "version": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "publisher": {
+        "repository": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+      }
+    },
+    {
+      "filename": "1_Pooling/config.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling/config.json",
+      "size": 190,
+      "sha256": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+      "kind": "embedding-file",
+      "name": "1_Pooling/config.json",
+      "version": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "publisher": {
+        "repository": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+      }
+    },
+    {
+      "filename": "katago-v1.15.3-eigen-linux-x64.zip",
+      "url": "https://github.com/lightvector/KataGo/releases/download/v1.15.3/katago-v1.15.3-eigen-linux-x64.zip",
+      "size": 40802725,
+      "sha256": "f8ea28cc0ca9fb9405b3a648bd5bf10c6b3106a311e0e048d21bc19416845b22",
+      "kind": "engine-zip",
+      "name": "KataGo",
+      "version": "1.15.3",
+      "publisher": {
+        "repository": "https://github.com/lightvector/KataGo"
+      },
+      "archive_member": {
+        "filename": "katago",
+        "size": 182168752,
+        "sha256": "0d4f79f920fb3e76ab78e2eac271434b478ae5f3a27283dfa61aceb4032976b7"
+      }
+    },
+    {
+      "filename": "g170e-b20c256x2-s5303129600-d1228401921.bin.gz",
+      "url": "https://github.com/lightvector/KataGo/releases/download/v1.4.5/g170e-b20c256x2-s5303129600-d1228401921.bin.gz",
+      "size": 87358203,
+      "sha256": "7c8a84ed9ee737e9c7e741a08bf242d63db37b648e7f64942f3a8b1b5101e7c2",
+      "kind": "engine-model",
+      "name": "KataGo model",
+      "version": "g170e-b20c256x2-s5303129600-d1228401921",
+      "publisher": {
+        "home": "https://katagotraining.org/"
+      }
+    },
+    {
+      "kind": "system-deb",
+      "name": "libbz2-1.0",
+      "version": "1.0.8-2",
+      "filename": "libbz2-1.0_1.0.8-2_amd64.deb",
+      "size": 32308,
+      "sha256": "f3632ec38402ca0f9c61a6854469f1a0eba9389d3f73827b466033c3d5bbec69",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/b/bzip2/libbz2-1.0_1.0.8-2_amd64.deb",
+      "publisher": {
+        "organization": "Canonical Ltd.",
+        "source": "https://archive.ubuntu.com/ubuntu/",
+        "release": "Ubuntu 20.04 LTS (focal)"
+      },
+      "archive_members": [
+        {
+          "filename": "./lib/x86_64-linux-gnu/libbz2.so.1.0.4",
+          "size": 74848,
+          "sha256": "4488544d0a32b1e38d369342f219677ee621a2f16e64f529e4776c7322bc86d3"
+        },
+        {
+          "filename": "./lib/x86_64-linux-gnu/libbz2.so.1",
+          "linkname": "libbz2.so.1.0.4"
+        },
+        {
+          "filename": "./lib/x86_64-linux-gnu/libbz2.so.1.0",
+          "linkname": "libbz2.so.1.0.4"
+        }
+      ]
+    },
+    {
+      "kind": "system-deb",
+      "name": "libssl1.1",
+      "version": "1.1.1f-1ubuntu2",
+      "filename": "libssl1.1_1.1.1f-1ubuntu2_amd64.deb",
+      "size": 1318204,
+      "sha256": "09ee28588a1fb5613ddc6c26a992d5a76931b3cf22c022930da413a5e580599e",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2_amd64.deb",
+      "publisher": {
+        "organization": "Canonical Ltd.",
+        "source": "https://archive.ubuntu.com/ubuntu/",
+        "release": "Ubuntu 20.04 LTS (focal)"
+      },
+      "archive_members": [
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libcrypto.so.1.1",
+          "size": 2954080,
+          "sha256": "71e710d82e2c0b9f75b870f427ee3f2d4ffb070b70f6a919fc608fdd4c96e563"
+        },
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libssl.so.1.1",
+          "size": 598104,
+          "sha256": "5d2e81d5652c00d8cb4462f6e553eacfbf4aff5f74088206973462656ecb21dd"
+        }
+      ]
+    },
+    {
+      "kind": "system-deb",
+      "name": "libxcb-icccm4",
+      "version": "0.4.1-1.1",
+      "filename": "libxcb-icccm4_0.4.1-1.1_amd64.deb",
+      "size": 10780,
+      "sha256": "03cf5acb68f7d6bffa378f9d30e8d519ee3e5b10340df741af8c0d8bbaf5d3d4",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/x/xcb-util-wm/libxcb-icccm4_0.4.1-1.1_amd64.deb",
+      "publisher": {
+        "organization": "Canonical Ltd.",
+        "source": "https://archive.ubuntu.com/ubuntu/",
+        "release": "Ubuntu 20.04 LTS (focal)"
+      },
+      "archive_members": [
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libxcb-icccm.so.4.0.0",
+          "size": 22464,
+          "sha256": "381ebc07c284a9827dfdd91e5bd433d47a60a0d97a714d66843dd7294a2b4010"
+        },
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libxcb-icccm.so.4",
+          "linkname": "libxcb-icccm.so.4.0.0"
+        }
+      ]
+    },
+    {
+      "kind": "system-deb",
+      "name": "libxcb-image0",
+      "version": "0.4.0-1build1",
+      "filename": "libxcb-image0_0.4.0-1build1_amd64.deb",
+      "size": 12308,
+      "sha256": "4002be5159fe91fcfbc6cdb68871163dbfd5c1092341bb51f26079e25b421d92",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/x/xcb-util-image/libxcb-image0_0.4.0-1build1_amd64.deb",
+      "publisher": {
+        "organization": "Canonical Ltd.",
+        "source": "https://archive.ubuntu.com/ubuntu/",
+        "release": "Ubuntu 20.04 LTS (focal)"
+      },
+      "archive_members": [
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libxcb-image.so.0.0.0",
+          "size": 18536,
+          "sha256": "b90f53df78fb42104afa94ab0b5e05cd05ec1062e74eb2ba375acf261806e0b6"
+        },
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libxcb-image.so.0",
+          "linkname": "libxcb-image.so.0.0.0"
+        }
+      ]
+    },
+    {
+      "kind": "system-deb",
+      "name": "libxcb-keysyms1",
+      "version": "0.4.0-1build1",
+      "filename": "libxcb-keysyms1_0.4.0-1build1_amd64.deb",
+      "size": 8452,
+      "sha256": "6cfbd86d2e1c66d2d8d0a6a17f27f0b825fc0d595647674714a2926a616bdae6",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/x/xcb-util-keysyms/libxcb-keysyms1_0.4.0-1build1_amd64.deb",
+      "publisher": {
+        "organization": "Canonical Ltd.",
+        "source": "https://archive.ubuntu.com/ubuntu/",
+        "release": "Ubuntu 20.04 LTS (focal)"
+      },
+      "archive_members": [
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libxcb-keysyms.so.1.0.0",
+          "size": 14488,
+          "sha256": "0ec776b93549fbdaf31e28d603f5c8127bda02ba6435eab66350dd231a4f8ac0"
+        },
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libxcb-keysyms.so.1",
+          "linkname": "libxcb-keysyms.so.1.0.0"
+        }
+      ]
+    },
+    {
+      "kind": "system-deb",
+      "name": "libxcb-render-util0",
+      "version": "0.3.9-1build1",
+      "filename": "libxcb-render-util0_0.3.9-1build1_amd64.deb",
+      "size": 9912,
+      "sha256": "5486323b1a43b8d4d1f19986fac99a25c00676cd5596926d973e4966c8f05a84",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/x/xcb-util-renderutil/libxcb-render-util0_0.3.9-1build1_amd64.deb",
+      "publisher": {
+        "organization": "Canonical Ltd.",
+        "source": "https://archive.ubuntu.com/ubuntu/",
+        "release": "Ubuntu 20.04 LTS (focal)"
+      },
+      "archive_members": [
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libxcb-render-util.so.0.0.0",
+          "size": 22864,
+          "sha256": "bcf7abc8fe68c8cfe9a71437442d130a1f5ea4f9edd6f716be806a61f9d8a59e"
+        },
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libxcb-render-util.so.0",
+          "linkname": "libxcb-render-util.so.0.0.0"
+        }
+      ]
+    },
+    {
+      "kind": "system-deb",
+      "name": "libxcb-util1",
+      "version": "0.4.0-0ubuntu3",
+      "filename": "libxcb-util1_0.4.0-0ubuntu3_amd64.deb",
+      "size": 11198,
+      "sha256": "83f9a455c8c6e787fcad27a84108704c7aa7669405f2af097cd25cfeeb10d82a",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/x/xcb-util/libxcb-util1_0.4.0-0ubuntu3_amd64.deb",
+      "publisher": {
+        "organization": "Canonical Ltd.",
+        "source": "https://archive.ubuntu.com/ubuntu/",
+        "release": "Ubuntu 20.04 LTS (focal)"
+      },
+      "archive_members": [
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libxcb-util.so.1.0.0",
+          "size": 22744,
+          "sha256": "ad810e525ee4d141f98d3c7fe2e547f5b789a848ce732e43723b759aa98338f6"
+        },
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libxcb-util.so.1",
+          "linkname": "libxcb-util.so.1.0.0"
+        }
+      ]
+    },
+    {
+      "kind": "system-deb",
+      "name": "libxkbcommon-x11-0",
+      "version": "0.10.0-1",
+      "filename": "libxkbcommon-x11-0_0.10.0-1_amd64.deb",
+      "size": 13432,
+      "sha256": "929d5e4ee88d6f5f3b09e238ffae60d667e4c9c4731a0210227b092fc578c6ac",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libx/libxkbcommon/libxkbcommon-x11-0_0.10.0-1_amd64.deb",
+      "publisher": {
+        "organization": "Canonical Ltd.",
+        "source": "https://archive.ubuntu.com/ubuntu/",
+        "release": "Ubuntu 20.04 LTS (focal)"
+      },
+      "archive_members": [
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libxkbcommon-x11.so.0.0.0",
+          "size": 39888,
+          "sha256": "4ae48f312751ecd038735efb917aba29dae6e717577260f8be3f5f9006557f31"
+        },
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libxkbcommon-x11.so.0",
+          "linkname": "libxkbcommon-x11.so.0.0.0"
+        }
+      ]
+    },
+    {
+      "kind": "system-deb",
+      "name": "libxkbcommon0",
+      "version": "0.10.0-1",
+      "filename": "libxkbcommon0_0.10.0-1_amd64.deb",
+      "size": 98444,
+      "sha256": "b704ce1751dd938025b88a84c4054d4f36651661e473efeb3da8ed39aaf05868",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libx/libxkbcommon/libxkbcommon0_0.10.0-1_amd64.deb",
+      "publisher": {
+        "organization": "Canonical Ltd.",
+        "source": "https://archive.ubuntu.com/ubuntu/",
+        "release": "Ubuntu 20.04 LTS (focal)"
+      },
+      "archive_members": [
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libxkbcommon.so.0.0.0",
+          "size": 264768,
+          "sha256": "b192237d18978cc945a9eea1fabbd80f3d4f739985929dcdda7f2b648231587d"
+        },
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libxkbcommon.so.0",
+          "linkname": "libxkbcommon.so.0.0.0"
+        }
+      ]
+    },
+    {
+      "kind": "system-deb",
+      "name": "libxcb-cursor0",
+      "version": "0.1.1-4ubuntu1",
+      "filename": "libxcb-cursor0_0.1.1-4ubuntu1_amd64.deb",
+      "size": 10538,
+      "sha256": "c9b5d1ad4af57397b1bd77e0a92750e34419def134c0282a0836ae9efc07cf64",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/universe/x/xcb-util-cursor/libxcb-cursor0_0.1.1-4ubuntu1_amd64.deb",
+      "publisher": {
+        "organization": "Canonical Ltd.",
+        "source": "https://archive.ubuntu.com/ubuntu/",
+        "release": "Ubuntu 20.04 LTS (focal)"
+      },
+      "archive_members": [
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libxcb-cursor.so.0.0.0",
+          "size": 24080,
+          "sha256": "729297e66519bdb0df3ac8d5a2950e2e09b1e8d0b9eeea33250fce57a27aafa3"
+        },
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libxcb-cursor.so.0",
+          "linkname": "libxcb-cursor.so.0.0.0"
+        }
+      ]
+    },
+    {
+      "kind": "system-deb",
+      "name": "libzip5",
+      "version": "1.5.1-0ubuntu1",
+      "filename": "libzip5_1.5.1-0ubuntu1_amd64.deb",
+      "size": 46672,
+      "sha256": "cfe2a62399352e04289f0608e2e6e105a714005e2466690a854d07e2efb6f905",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/universe/libz/libzip/libzip5_1.5.1-0ubuntu1_amd64.deb",
+      "publisher": {
+        "organization": "Canonical Ltd.",
+        "source": "https://archive.ubuntu.com/ubuntu/",
+        "release": "Ubuntu 20.04 LTS (focal)"
+      },
+      "archive_members": [
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libzip.so.5.0",
+          "size": 105672,
+          "sha256": "9c23ab556f44aaf6cdd9529ca317781494eaad6c15cc6ee9b85b61497b6dc1e6"
+        },
+        {
+          "filename": "./usr/lib/x86_64-linux-gnu/libzip.so.5",
+          "linkname": "libzip.so.5.0"
+        }
+      ]
+    }
+  ],
+  "redirect_hosts": [
+    "files.pythonhosted.org",
+    "pypi.org",
+    "download.pytorch.org",
+    "download-r2.pytorch.org",
+    "huggingface.co",
+    "cas-bridge.xethub.hf.co",
+    "us.aws.cdn.hf.co",
+    "cdn-lfs.huggingface.co",
+    "cdn-lfs.hf.co",
+    "github.com",
+    "release-assets.githubusercontent.com",
+    "objects.githubusercontent.com",
+    "media.katagotraining.org",
+    "archive.ubuntu.com"
+  ],
+  "generated_files": {
+    "assets/katago-analysis.cfg": "numAnalysisThreads = 1\nnumSearchThreads = 1\nnnMaxBatchSize = 1\nnnCacheSizePowerOfTwo = 10\nnnMutexPoolSizePowerOfTwo = 10\n"
+  }
+}

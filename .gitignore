@@ -4,3 +4,8 @@ __pycache__/
 conformance/results/
 test-results/
 *.sock
+
+.venv/
+assets/
+.setup-downloads/
+.setup-wheels/

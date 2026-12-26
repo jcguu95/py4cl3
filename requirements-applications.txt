@@ -1,0 +1,15 @@
+# Direct application dependencies for CPython 3.9 on Linux.
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==19.0.1
+seaborn==0.13.2
+matplotlib==3.9.4
+PyMuPDF==1.25.3
+duckdb==1.2.0
+matrix-client==0.4.0
+sentence-transformers==3.4.1
+scikit-learn==1.6.1
+PySide6==6.7.3
+transformers==4.48.3
+huggingface-hub==0.28.1
+scipy==1.13.1
