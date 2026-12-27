@@ -34,7 +34,6 @@ You can also test individual modules:
 - Core: Contract, Endpoint, Ownership, Buffers, Codec, Transport, Runtime Adapter and GC Policy.
 - Applications: NumPy, PDF, pandas, Seaborn, KataGo, Qt WebEngine, DuckDB, Matrix, Text embedding and ML.
 - Modes: socket, embedded CPython, and SHM with semaphore, spin or hybrid waiting.
-- [Native embedded contracts](docs/EMBEDDED-NATIVE-CONTRACTS.md): direct objects, arrays, exceptions and lifetime.
 
 ```lisp
 (py4cl3.tests:run-component :codec)
@@ -45,6 +44,4 @@ You can also test individual modules:
 
 Tests write reports to `test-results/` and never install packages or download assets.
 
-[Reproducible performance experiments](experiments/2026-12-26-performance/README.md)
-
-[Native embedded measurements](experiments/2026-12-26-native-embedded/README.md)
+**Performance** On the tested Linux x86-64 host, py4cl3 embedded was faster than py4cl2-cffi, including its GIL-held mode, across all 44 reported timing metrics. Each comparison used 30 fresh-process pairs; all individual, unadjusted 95% bootstrap intervals favored py4cl3. [Methods, environment and reproduction](performance.md).
