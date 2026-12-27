@@ -1,0 +1,1 @@
+{"backend":"shm-hybrid","workload":"upstream/builtin-str","status":"PASS","operations":10000,"wall_s":11.177940236,"self_cpu_s":1.058299,"worker_cpu_s":0.33,"cpu_s":1.388299,"rss_bytes":121737216,"throughput":894.619204331913,"result":"9999"}

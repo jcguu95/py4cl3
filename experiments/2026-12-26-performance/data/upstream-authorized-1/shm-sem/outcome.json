@@ -1,0 +1,7 @@
+{
+  "backend": "shm-sem",
+  "exit_code": 1,
+  "heap_exhausted": true,
+  "numeric_array_timing_available": false,
+  "private_log_sha256": "738cb745c77623a7e51aa9d8a33a75203a335b5990dc5dee54b4c9a5977c15b6"
+}

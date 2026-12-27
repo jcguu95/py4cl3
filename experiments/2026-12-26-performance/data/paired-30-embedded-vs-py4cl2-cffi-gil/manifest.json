@@ -1,0 +1,632 @@
+{
+  "design": "balanced randomized AB/BA; both endpoints are fresh processes in each independent pair",
+  "order": [
+    [
+      "embedded",
+      "py4cl2-cffi-gil"
+    ],
+    [
+      "py4cl2-cffi-gil",
+      "embedded"
+    ],
+    [
+      "py4cl2-cffi-gil",
+      "embedded"
+    ],
+    [
+      "embedded",
+      "py4cl2-cffi-gil"
+    ],
+    [
+      "embedded",
+      "py4cl2-cffi-gil"
+    ],
+    [
+      "py4cl2-cffi-gil",
+      "embedded"
+    ],
+    [
+      "embedded",
+      "py4cl2-cffi-gil"
+    ],
+    [
+      "embedded",
+      "py4cl2-cffi-gil"
+    ],
+    [
+      "py4cl2-cffi-gil",
+      "embedded"
+    ],
+    [
+      "embedded",
+      "py4cl2-cffi-gil"
+    ],
+    [
+      "py4cl2-cffi-gil",
+      "embedded"
+    ],
+    [
+      "embedded",
+      "py4cl2-cffi-gil"
+    ],
+    [
+      "py4cl2-cffi-gil",
+      "embedded"
+    ],
+    [
+      "py4cl2-cffi-gil",
+      "embedded"
+    ],
+    [
+      "embedded",
+      "py4cl2-cffi-gil"
+    ],
+    [
+      "py4cl2-cffi-gil",
+      "embedded"
+    ],
+    [
+      "py4cl2-cffi-gil",
+      "embedded"
+    ],
+    [
+      "embedded",
+      "py4cl2-cffi-gil"
+    ],
+    [
+      "embedded",
+      "py4cl2-cffi-gil"
+    ],
+    [
+      "embedded",
+      "py4cl2-cffi-gil"
+    ],
+    [
+      "py4cl2-cffi-gil",
+      "embedded"
+    ],
+    [
+      "py4cl2-cffi-gil",
+      "embedded"
+    ],
+    [
+      "embedded",
+      "py4cl2-cffi-gil"
+    ],
+    [
+      "embedded",
+      "py4cl2-cffi-gil"
+    ],
+    [
+      "embedded",
+      "py4cl2-cffi-gil"
+    ],
+    [
+      "py4cl2-cffi-gil",
+      "embedded"
+    ],
+    [
+      "py4cl2-cffi-gil",
+      "embedded"
+    ],
+    [
+      "py4cl2-cffi-gil",
+      "embedded"
+    ],
+    [
+      "py4cl2-cffi-gil",
+      "embedded"
+    ],
+    [
+      "embedded",
+      "py4cl2-cffi-gil"
+    ]
+  ],
+  "source_sha256": {
+    "performance/subject.lisp": "8fb86c1871061bf2cd9efa7c58aa51a9614faeb5efb0d4dfe7a6ac8f50ece393",
+    "performance/workloads.py": "72d20b15b0f47906a178629e9641dd7bbd2b0d026c73085e05f8c4b2d0666d77",
+    "performance/paired.py": "2985bde9dd73c4da3bb8a993b763d484c22cec6408e19dfc01d23a3de52d1679",
+    "performance/analyze.py": "ccc5e16b3aaa7208f8fb6bafdeea3bc64782120a1b6e7905984288be10e0764b",
+    "common-lisp/py4cl3.lisp": "1986c8a918cf5a632ab67c2fed84b190970490daad1553d60467eeda2595ef54",
+    "common-lisp/py4c.lisp": "46f27824823aca51cbb8c31e7f24f6a57311b85faa1c3565f3505cd2352f9fd6",
+    "py4cl3/owner.py": "b1f4e5c1761aa5bc2e2ea689396ca5fa39be5c4e1560c130347cf66a0759397c",
+    "py4cl3/owner_worker.py": "42ddf4374579987377b15e443a118a3aa357a87bf81b8c7820ed70c07f35f133"
+  },
+  "cpu_affinity": [
+    166,
+    167
+  ],
+  "status": "PASS",
+  "arguments": {
+    "candidate": "embedded",
+    "baseline": "py4cl2-cffi-gil",
+    "pairs": 30,
+    "operations": 5000,
+    "cpus": "166,167",
+    "timeout": 120
+  },
+  "attempts": [
+    {
+      "round": 0,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.6011979579925537,
+      "jsonl": "round-0-embedded.jsonl"
+    },
+    {
+      "round": 0,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.640923261642456,
+      "jsonl": "round-0-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 1,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.5597269535064697,
+      "jsonl": "round-1-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 1,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.4359841346740723,
+      "jsonl": "round-1-embedded.jsonl"
+    },
+    {
+      "round": 2,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.767120361328125,
+      "jsonl": "round-2-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 2,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.482905387878418,
+      "jsonl": "round-2-embedded.jsonl"
+    },
+    {
+      "round": 3,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.4231011867523193,
+      "jsonl": "round-3-embedded.jsonl"
+    },
+    {
+      "round": 3,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.6459717750549316,
+      "jsonl": "round-3-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 4,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.502610445022583,
+      "jsonl": "round-4-embedded.jsonl"
+    },
+    {
+      "round": 4,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.15191650390625,
+      "jsonl": "round-4-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 5,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.715270757675171,
+      "jsonl": "round-5-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 5,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.8134753704071045,
+      "jsonl": "round-5-embedded.jsonl"
+    },
+    {
+      "round": 6,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.3240034580230713,
+      "jsonl": "round-6-embedded.jsonl"
+    },
+    {
+      "round": 6,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.6663682460784912,
+      "jsonl": "round-6-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 7,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.3919460773468018,
+      "jsonl": "round-7-embedded.jsonl"
+    },
+    {
+      "round": 7,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.6461610794067383,
+      "jsonl": "round-7-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 8,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.8876838684082031,
+      "jsonl": "round-8-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 8,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.829275131225586,
+      "jsonl": "round-8-embedded.jsonl"
+    },
+    {
+      "round": 9,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.5026185512542725,
+      "jsonl": "round-9-embedded.jsonl"
+    },
+    {
+      "round": 9,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.4679183959960938,
+      "jsonl": "round-9-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 10,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.471235990524292,
+      "jsonl": "round-10-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 10,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.320194959640503,
+      "jsonl": "round-10-embedded.jsonl"
+    },
+    {
+      "round": 11,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.3822779655456543,
+      "jsonl": "round-11-embedded.jsonl"
+    },
+    {
+      "round": 11,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.5376315116882324,
+      "jsonl": "round-11-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 12,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.6256248950958252,
+      "jsonl": "round-12-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 12,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.3978118896484375,
+      "jsonl": "round-12-embedded.jsonl"
+    },
+    {
+      "round": 13,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.5652492046356201,
+      "jsonl": "round-13-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 13,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.3346524238586426,
+      "jsonl": "round-13-embedded.jsonl"
+    },
+    {
+      "round": 14,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.27667236328125,
+      "jsonl": "round-14-embedded.jsonl"
+    },
+    {
+      "round": 14,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.5311672687530518,
+      "jsonl": "round-14-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 15,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.556849718093872,
+      "jsonl": "round-15-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 15,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.382347583770752,
+      "jsonl": "round-15-embedded.jsonl"
+    },
+    {
+      "round": 16,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.5315954685211182,
+      "jsonl": "round-16-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 16,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.4473447799682617,
+      "jsonl": "round-16-embedded.jsonl"
+    },
+    {
+      "round": 17,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.4275085926055908,
+      "jsonl": "round-17-embedded.jsonl"
+    },
+    {
+      "round": 17,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.4679980278015137,
+      "jsonl": "round-17-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 18,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.2676959037780762,
+      "jsonl": "round-18-embedded.jsonl"
+    },
+    {
+      "round": 18,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.517878532409668,
+      "jsonl": "round-18-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 19,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.4512817859649658,
+      "jsonl": "round-19-embedded.jsonl"
+    },
+    {
+      "round": 19,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.5788218975067139,
+      "jsonl": "round-19-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 20,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.5438117980957031,
+      "jsonl": "round-20-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 20,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.5465664863586426,
+      "jsonl": "round-20-embedded.jsonl"
+    },
+    {
+      "round": 21,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.6856343746185303,
+      "jsonl": "round-21-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 21,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.3366308212280273,
+      "jsonl": "round-21-embedded.jsonl"
+    },
+    {
+      "round": 22,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.5046021938323975,
+      "jsonl": "round-22-embedded.jsonl"
+    },
+    {
+      "round": 22,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.5079283714294434,
+      "jsonl": "round-22-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 23,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.3314180374145508,
+      "jsonl": "round-23-embedded.jsonl"
+    },
+    {
+      "round": 23,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.5510759353637695,
+      "jsonl": "round-23-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 24,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.4620976448059082,
+      "jsonl": "round-24-embedded.jsonl"
+    },
+    {
+      "round": 24,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.61948561668396,
+      "jsonl": "round-24-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 25,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.583796501159668,
+      "jsonl": "round-25-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 25,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.273186445236206,
+      "jsonl": "round-25-embedded.jsonl"
+    },
+    {
+      "round": 26,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.5349037647247314,
+      "jsonl": "round-26-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 26,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.336961030960083,
+      "jsonl": "round-26-embedded.jsonl"
+    },
+    {
+      "round": 27,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.7822141647338867,
+      "jsonl": "round-27-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 27,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.3192756175994873,
+      "jsonl": "round-27-embedded.jsonl"
+    },
+    {
+      "round": 28,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.7020583152770996,
+      "jsonl": "round-28-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 28,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.5120315551757812,
+      "jsonl": "round-28-embedded.jsonl"
+    },
+    {
+      "round": 29,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.3259294033050537,
+      "jsonl": "round-29-embedded.jsonl"
+    },
+    {
+      "round": 29,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.6165993213653564,
+      "jsonl": "round-29-py4cl2-cffi-gil.jsonl"
+    }
+  ],
+  "started_at_utc_minus_6": "2026-12-26T20:03:10.656716-06:00",
+  "finished_at_utc_minus_6": "2026-12-26T20:04:42.454322-06:00"
+}

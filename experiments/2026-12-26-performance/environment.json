@@ -1,0 +1,63 @@
+{
+  "experiment_date": "2026-12-26 (fixed UTC-6)",
+  "os": "CentOS Stream 9, Linux x86_64",
+  "kernel_public_version": "6.16.1",
+  "cpu": "AMD EPYC 9D64 88-Core Processor",
+  "visible_logical_cpus": 176,
+  "python": "3.9.25",
+  "sbcl": "2.2.9",
+  "gcc": "11.5.0",
+  "python_packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "sentence-transformers": "3.4.1",
+    "torch": "2.6.0+cpu",
+    "transformers": "4.48.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.13.1"
+  },
+  "threads": {
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1,
+    "NUMEXPR_NUM_THREADS": 1
+  },
+  "python_hash_seed": 0,
+  "model": {
+    "repository": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "execution": "local files, CPU, downloads disabled"
+  },
+  "default_sbcl_dynamic_heap_mib": 1024,
+  "hostile_heap_guard_mib": 512,
+  "full_corpus_affinity": "all 176 visible CPUs; candidate and baseline blocks were separate",
+  "paired_affinities": {
+    "paired-30-socket-vs-py4cl2": [
+      160,
+      161
+    ],
+    "paired-30-shm-spin-vs-py4cl2": [
+      162,
+      163
+    ],
+    "paired-30-embedded-vs-py4cl2-cffi": [
+      164,
+      165
+    ],
+    "paired-30-embedded-vs-py4cl2-cffi-gil": [
+      166,
+      167
+    ]
+  },
+  "cpu_accounting": "full corpus: CL process CPU + Linux Python worker ticks (10ms); paired runs: unique process clocks via clock_getcpuclockid/clock_gettime",
+  "disclosure": "aided by Muse Spark, Codex, and Claude",
+  "py4cl2_configuration": {
+    "numpy_pickle_location": "tmp (upstream default)",
+    "numpy_pickle_lower_bound": 100000
+  },
+  "cffi_configuration": {
+    "python_call_mode": "standard",
+    "disable_pystop": true,
+    "floating_point_traps": "masked only by the benchmark harness, matching the embedded candidate"
+  }
+}

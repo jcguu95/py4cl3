@@ -1,0 +1,7 @@
+{
+  "backend": "embedded",
+  "exit_code": 1,
+  "heap_exhausted": true,
+  "numeric_array_timing_available": false,
+  "private_log_sha256": "df8f4bef02c157e739bc95222fbf86dafeb009f031860869f8e21aa0529a8430"
+}

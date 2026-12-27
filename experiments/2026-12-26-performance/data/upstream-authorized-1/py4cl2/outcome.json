@@ -1,0 +1,7 @@
+{
+  "backend": "py4cl2",
+  "exit_code": 0,
+  "heap_exhausted": false,
+  "numeric_array_timing_available": true,
+  "private_log_sha256": "0912f59c5f2819a6d60bc75fb008f9c965c2837309f88037f5b8ff6d50da23b2"
+}

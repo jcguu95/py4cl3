@@ -1,0 +1,1 @@
+{"backend":"embedded","workload":"upstream/builtin-str","status":"PASS","operations":10000,"wall_s":0.422449831,"self_cpu_s":0.422358,"worker_cpu_s":0.0,"cpu_s":0.422358,"rss_bytes":135266304,"throughput":23671.4498768494,"result":"9999"}

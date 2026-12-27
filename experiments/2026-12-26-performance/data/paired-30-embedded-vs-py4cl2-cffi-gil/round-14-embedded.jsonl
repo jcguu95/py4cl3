@@ -1,0 +1,5 @@
+{"backend":"embedded","workload":"startup","status":"PASS","wall_s":0.034915354}
+{"backend":"embedded","workload":"participants","python_pid":3118575,"cpu_accounting":"unique-process-clock-gettime"}
+{"backend":"embedded","workload":"small-call","status":"PASS","operations":5000,"wall_s":0.203162033,"cpu_s":0.203158,"self_cpu_s":0.203158,"worker_cpu_s":0.0,"p50_s":3.3731e-05,"p95_s":5.5754e-05,"p99_s":7.29e-05,"throughput":24610.89764739655,"rss_bytes":129323008,"result":"5000"}
+{"backend":"embedded","workload":"keyword-call","status":"PASS","operations":5000,"wall_s":0.256314234,"cpu_s":0.256459,"self_cpu_s":0.256459,"worker_cpu_s":0.0,"p50_s":4.7562e-05,"p95_s":5.3251e-05,"p99_s":5.947e-05,"throughput":19507.305240020345,"rss_bytes":129253376,"result":"10001"}
+{"backend":"embedded","workload":"upstream-str","status":"PASS","operations":5000,"wall_s":0.17773202,"cpu_s":0.177742,"self_cpu_s":0.177742,"worker_cpu_s":0.0,"p50_s":3.3181e-05,"p95_s":4.2835e-05,"p99_s":4.9024e-05,"throughput":28132.240887151343,"rss_bytes":130695168,"result":"4999"}

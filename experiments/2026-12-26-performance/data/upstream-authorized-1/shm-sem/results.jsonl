@@ -1,0 +1,1 @@
+{"backend":"shm-sem","workload":"upstream/builtin-str","status":"PASS","operations":10000,"wall_s":11.169679706,"self_cpu_s":0.325449,"worker_cpu_s":0.31,"cpu_s":0.635449,"rss_bytes":126451712,"throughput":895.280819433731,"result":"9999"}

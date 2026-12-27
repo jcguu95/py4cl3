@@ -1,0 +1,7 @@
+{
+  "backend": "py4cl2-cffi-gil",
+  "exit_code": 0,
+  "heap_exhausted": false,
+  "numeric_array_timing_available": false,
+  "private_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

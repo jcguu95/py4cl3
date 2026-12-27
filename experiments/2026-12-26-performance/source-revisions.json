@@ -1,0 +1,90 @@
+{
+  "production_commit": "3514b73c903c7d44b64e6c15756942b6477f6c4e",
+  "baseline_commits": {
+    "py4cl2": "bc495041b490163537df7c8112dbad20cfc40fbe",
+    "py4cl2-cffi": "f5c1f0c0792c5fe127a8b58cfa6632540e3d9416"
+  },
+  "snapshots": [
+    {
+      "experiment": "full-candidate",
+      "source_commit": "c0d7a2a57675d238fbacd1e82059c404885d9252",
+      "source_url": "https://github.com/jcguu95/py4cl3/tree/c0d7a2a57675d238fbacd1e82059c404885d9252",
+      "source_sha256": {
+        "common-lisp/py4c.lisp": "46f27824823aca51cbb8c31e7f24f6a57311b85faa1c3565f3505cd2352f9fd6",
+        "common-lisp/py4cl3.lisp": "1986c8a918cf5a632ab67c2fed84b190970490daad1553d60467eeda2595ef54",
+        "performance/run.py": "f24c4bf2dd2bf4d47f5c6a91870cb704f3e1650e4d52dc36b661e7dc39272571",
+        "performance/subject.lisp": "5887631d1cddab5eafe77f16c3a635b3c452b552553a8336c9d11c1d5de1bb7f",
+        "performance/workloads.py": "72d20b15b0f47906a178629e9641dd7bbd2b0d026c73085e05f8c4b2d0666d77",
+        "py4cl3/owner.py": "b1f4e5c1761aa5bc2e2ea689396ca5fa39be5c4e1560c130347cf66a0759397c",
+        "py4cl3/owner_worker.py": "42ddf4374579987377b15e443a118a3aa357a87bf81b8c7820ed70c07f35f133"
+      },
+      "provenance": "Exact relevant source bytes match executed manifests; immutable Git snapshot created after original measurement."
+    },
+    {
+      "experiment": "full-baselines",
+      "source_commit": "51c72e25d3e7e1cb9f0170cb911d7a97c88008b4",
+      "source_url": "https://github.com/jcguu95/py4cl3/tree/51c72e25d3e7e1cb9f0170cb911d7a97c88008b4",
+      "source_sha256": {
+        "common-lisp/py4c.lisp": "46f27824823aca51cbb8c31e7f24f6a57311b85faa1c3565f3505cd2352f9fd6",
+        "common-lisp/py4cl3.lisp": "1986c8a918cf5a632ab67c2fed84b190970490daad1553d60467eeda2595ef54",
+        "performance/run.py": "da81cd6f79f59af31c6e0ed1a768a7a0740653a775cef17d5e93747fdf5b4449",
+        "performance/subject.lisp": "5d30d086c3699cb1d3e3fb97a90f672d6516a70bb0fa2ce0349deb5cefd29eba",
+        "performance/workloads.py": "72d20b15b0f47906a178629e9641dd7bbd2b0d026c73085e05f8c4b2d0666d77",
+        "py4cl3/owner.py": "b1f4e5c1761aa5bc2e2ea689396ca5fa39be5c4e1560c130347cf66a0759397c",
+        "py4cl3/owner_worker.py": "42ddf4374579987377b15e443a118a3aa357a87bf81b8c7820ed70c07f35f133"
+      },
+      "provenance": "Exact relevant source bytes match executed manifests; immutable Git snapshot created after original measurement.",
+      "nonexecuted_manifest_file_hashes": {
+        "performance/analyze.py": "849a93fcf03090bc4e6a263cf574c52c8a7e5f48aed425d9c1e059abe4033c30"
+      },
+      "nonexecuted_manifest_note": "The full-corpus supervisor hashes all performance Python files present, including a standalone analyzer that it does not import or execute. That earlier analyzer is not part of this execution snapshot; the paired analysis implementation is archived separately."
+    },
+    {
+      "experiment": "paired-small-calls",
+      "source_commit": "7d8d64bbdd787606761ab75da9ce55d5593cdfb8",
+      "source_url": "https://github.com/jcguu95/py4cl3/tree/7d8d64bbdd787606761ab75da9ce55d5593cdfb8",
+      "source_sha256": {
+        "performance/subject.lisp": "8fb86c1871061bf2cd9efa7c58aa51a9614faeb5efb0d4dfe7a6ac8f50ece393",
+        "performance/workloads.py": "72d20b15b0f47906a178629e9641dd7bbd2b0d026c73085e05f8c4b2d0666d77",
+        "performance/paired.py": "2985bde9dd73c4da3bb8a993b763d484c22cec6408e19dfc01d23a3de52d1679",
+        "performance/analyze.py": "ccc5e16b3aaa7208f8fb6bafdeea3bc64782120a1b6e7905984288be10e0764b",
+        "common-lisp/py4cl3.lisp": "1986c8a918cf5a632ab67c2fed84b190970490daad1553d60467eeda2595ef54",
+        "common-lisp/py4c.lisp": "46f27824823aca51cbb8c31e7f24f6a57311b85faa1c3565f3505cd2352f9fd6",
+        "py4cl3/owner.py": "b1f4e5c1761aa5bc2e2ea689396ca5fa39be5c4e1560c130347cf66a0759397c",
+        "py4cl3/owner_worker.py": "42ddf4374579987377b15e443a118a3aa357a87bf81b8c7820ed70c07f35f133"
+      },
+      "provenance": "Exact relevant source bytes match executed manifests; immutable Git snapshot created after original measurement."
+    },
+    {
+      "experiment": "upstream-method:upstream.lisp",
+      "source_commit": "7d8d64bbdd787606761ab75da9ce55d5593cdfb8",
+      "source_file": "performance/upstream.lisp",
+      "source_sha256": "75b90cf54dcda06f6a6c2a0888ee88f26e01180942e96bd4e9ebc3e3bef262c3",
+      "provenance": "Matches the pre-execution upstream source receipt."
+    },
+    {
+      "experiment": "upstream-method:archived-upstream/baseline-exact-str.lisp",
+      "source_commit": "7d8d64bbdd787606761ab75da9ce55d5593cdfb8",
+      "source_file": "performance/archived-upstream/baseline-exact-str.lisp",
+      "source_sha256": "0d504f5c12145a0d171b28e88a3e12f59bbf930f89e82427703ee5b3f8431e12",
+      "provenance": "Unchanged source snapshot. The exact-str follow-up did not have a pre-run per-attempt source manifest; its preserved executed file is identified explicitly."
+    },
+    {
+      "experiment": "upstream-method:archived-upstream/upstream-definitions.lisp",
+      "source_commit": "7d8d64bbdd787606761ab75da9ce55d5593cdfb8",
+      "source_file": "performance/archived-upstream/upstream-definitions.lisp",
+      "source_sha256": "e27eee2962d79c6ac8bbd9deb25d53c1e8a3fbd4d09f3da5838240e528a6009a",
+      "provenance": "Unchanged source snapshot. The exact-str follow-up did not have a pre-run per-attempt source manifest; its preserved executed file is identified explicitly."
+    }
+  ],
+  "hostile_tests_commit": "7d8d64bbdd787606761ab75da9ce55d5593cdfb8",
+  "hostile_source_sha256": {
+    "conformance/test_performance_regressions.py": "efb4c7f34175a1eb261be663e7e5e7e995c3fe5090cb7012c630af5dbe1fb744",
+    "conformance/performance_regression_driver.lisp": "d55a3a4d67743784a3bece4c099d1d63c766261feb0f438684f564a663b572a0",
+    "conformance/performance_socket_worker.py": "b799dd02dc1f26196d102d42277e76ba013c0cdb85647312a21f0caa25fb40fc",
+    "conformance/performance_sleep_observer.c": "22512923e48076491f794f1fc15440123a86b293ee9d15e68ea3a23e1ef2c29f",
+    "docs/PERFORMANCE-REGRESSION-CONTRACTS.md": "dc7098b6bb13db8dd02f41f84070d17618a4077c420a3c7bd63fae391b350860"
+  },
+  "reproduction_tools_commit": "c6194d51682cd951a5533207eb0648a3756ac286",
+  "reproduction_tools_note": "Preparation-only compiler-cache recursion fix. Paired timed sources are unchanged from measured snapshot 7d8d64bbdd787606761ab75da9ce55d5593cdfb8."
+}

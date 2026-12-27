@@ -1,0 +1,632 @@
+{
+  "design": "balanced randomized AB/BA; both endpoints are fresh processes in each independent pair",
+  "order": [
+    [
+      "socket",
+      "py4cl2"
+    ],
+    [
+      "py4cl2",
+      "socket"
+    ],
+    [
+      "py4cl2",
+      "socket"
+    ],
+    [
+      "socket",
+      "py4cl2"
+    ],
+    [
+      "socket",
+      "py4cl2"
+    ],
+    [
+      "py4cl2",
+      "socket"
+    ],
+    [
+      "socket",
+      "py4cl2"
+    ],
+    [
+      "socket",
+      "py4cl2"
+    ],
+    [
+      "py4cl2",
+      "socket"
+    ],
+    [
+      "socket",
+      "py4cl2"
+    ],
+    [
+      "py4cl2",
+      "socket"
+    ],
+    [
+      "socket",
+      "py4cl2"
+    ],
+    [
+      "py4cl2",
+      "socket"
+    ],
+    [
+      "py4cl2",
+      "socket"
+    ],
+    [
+      "socket",
+      "py4cl2"
+    ],
+    [
+      "py4cl2",
+      "socket"
+    ],
+    [
+      "py4cl2",
+      "socket"
+    ],
+    [
+      "socket",
+      "py4cl2"
+    ],
+    [
+      "socket",
+      "py4cl2"
+    ],
+    [
+      "socket",
+      "py4cl2"
+    ],
+    [
+      "py4cl2",
+      "socket"
+    ],
+    [
+      "py4cl2",
+      "socket"
+    ],
+    [
+      "socket",
+      "py4cl2"
+    ],
+    [
+      "socket",
+      "py4cl2"
+    ],
+    [
+      "socket",
+      "py4cl2"
+    ],
+    [
+      "py4cl2",
+      "socket"
+    ],
+    [
+      "py4cl2",
+      "socket"
+    ],
+    [
+      "py4cl2",
+      "socket"
+    ],
+    [
+      "py4cl2",
+      "socket"
+    ],
+    [
+      "socket",
+      "py4cl2"
+    ]
+  ],
+  "source_sha256": {
+    "performance/subject.lisp": "8fb86c1871061bf2cd9efa7c58aa51a9614faeb5efb0d4dfe7a6ac8f50ece393",
+    "performance/workloads.py": "72d20b15b0f47906a178629e9641dd7bbd2b0d026c73085e05f8c4b2d0666d77",
+    "performance/paired.py": "2985bde9dd73c4da3bb8a993b763d484c22cec6408e19dfc01d23a3de52d1679",
+    "performance/analyze.py": "ccc5e16b3aaa7208f8fb6bafdeea3bc64782120a1b6e7905984288be10e0764b",
+    "common-lisp/py4cl3.lisp": "1986c8a918cf5a632ab67c2fed84b190970490daad1553d60467eeda2595ef54",
+    "common-lisp/py4c.lisp": "46f27824823aca51cbb8c31e7f24f6a57311b85faa1c3565f3505cd2352f9fd6",
+    "py4cl3/owner.py": "b1f4e5c1761aa5bc2e2ea689396ca5fa39be5c4e1560c130347cf66a0759397c",
+    "py4cl3/owner_worker.py": "42ddf4374579987377b15e443a118a3aa357a87bf81b8c7820ed70c07f35f133"
+  },
+  "cpu_affinity": [
+    160,
+    161
+  ],
+  "status": "PASS",
+  "arguments": {
+    "candidate": "socket",
+    "baseline": "py4cl2",
+    "pairs": 30,
+    "operations": 1000,
+    "cpus": "160,161",
+    "timeout": 120
+  },
+  "attempts": [
+    {
+      "round": 0,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.9386043548583984,
+      "jsonl": "round-0-socket.jsonl"
+    },
+    {
+      "round": 0,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.0976028442382812,
+      "jsonl": "round-0-py4cl2.jsonl"
+    },
+    {
+      "round": 1,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.0479984283447266,
+      "jsonl": "round-1-py4cl2.jsonl"
+    },
+    {
+      "round": 1,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.736903190612793,
+      "jsonl": "round-1-socket.jsonl"
+    },
+    {
+      "round": 2,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 0.9856202602386475,
+      "jsonl": "round-2-py4cl2.jsonl"
+    },
+    {
+      "round": 2,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.620863437652588,
+      "jsonl": "round-2-socket.jsonl"
+    },
+    {
+      "round": 3,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 3.278897285461426,
+      "jsonl": "round-3-socket.jsonl"
+    },
+    {
+      "round": 3,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.0652709007263184,
+      "jsonl": "round-3-py4cl2.jsonl"
+    },
+    {
+      "round": 4,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.95052433013916,
+      "jsonl": "round-4-socket.jsonl"
+    },
+    {
+      "round": 4,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.3811345100402832,
+      "jsonl": "round-4-py4cl2.jsonl"
+    },
+    {
+      "round": 5,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.0039467811584473,
+      "jsonl": "round-5-py4cl2.jsonl"
+    },
+    {
+      "round": 5,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.779232978820801,
+      "jsonl": "round-5-socket.jsonl"
+    },
+    {
+      "round": 6,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.9906768798828125,
+      "jsonl": "round-6-socket.jsonl"
+    },
+    {
+      "round": 6,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.025527000427246,
+      "jsonl": "round-6-py4cl2.jsonl"
+    },
+    {
+      "round": 7,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 3.1237425804138184,
+      "jsonl": "round-7-socket.jsonl"
+    },
+    {
+      "round": 7,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.1233842372894287,
+      "jsonl": "round-7-py4cl2.jsonl"
+    },
+    {
+      "round": 8,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 0.9199769496917725,
+      "jsonl": "round-8-py4cl2.jsonl"
+    },
+    {
+      "round": 8,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.7254295349121094,
+      "jsonl": "round-8-socket.jsonl"
+    },
+    {
+      "round": 9,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.948359727859497,
+      "jsonl": "round-9-socket.jsonl"
+    },
+    {
+      "round": 9,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.1604185104370117,
+      "jsonl": "round-9-py4cl2.jsonl"
+    },
+    {
+      "round": 10,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.1822185516357422,
+      "jsonl": "round-10-py4cl2.jsonl"
+    },
+    {
+      "round": 10,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.7909111976623535,
+      "jsonl": "round-10-socket.jsonl"
+    },
+    {
+      "round": 11,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.7900240421295166,
+      "jsonl": "round-11-socket.jsonl"
+    },
+    {
+      "round": 11,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.0468387603759766,
+      "jsonl": "round-11-py4cl2.jsonl"
+    },
+    {
+      "round": 12,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.0183086395263672,
+      "jsonl": "round-12-py4cl2.jsonl"
+    },
+    {
+      "round": 12,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.8656392097473145,
+      "jsonl": "round-12-socket.jsonl"
+    },
+    {
+      "round": 13,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 0.935765266418457,
+      "jsonl": "round-13-py4cl2.jsonl"
+    },
+    {
+      "round": 13,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.9784421920776367,
+      "jsonl": "round-13-socket.jsonl"
+    },
+    {
+      "round": 14,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.825890302658081,
+      "jsonl": "round-14-socket.jsonl"
+    },
+    {
+      "round": 14,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 0.9942090511322021,
+      "jsonl": "round-14-py4cl2.jsonl"
+    },
+    {
+      "round": 15,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.4356317520141602,
+      "jsonl": "round-15-py4cl2.jsonl"
+    },
+    {
+      "round": 15,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.711998701095581,
+      "jsonl": "round-15-socket.jsonl"
+    },
+    {
+      "round": 16,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 0.9197335243225098,
+      "jsonl": "round-16-py4cl2.jsonl"
+    },
+    {
+      "round": 16,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.782630681991577,
+      "jsonl": "round-16-socket.jsonl"
+    },
+    {
+      "round": 17,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 3.087502956390381,
+      "jsonl": "round-17-socket.jsonl"
+    },
+    {
+      "round": 17,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 0.9385051727294922,
+      "jsonl": "round-17-py4cl2.jsonl"
+    },
+    {
+      "round": 18,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.774813652038574,
+      "jsonl": "round-18-socket.jsonl"
+    },
+    {
+      "round": 18,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.1320955753326416,
+      "jsonl": "round-18-py4cl2.jsonl"
+    },
+    {
+      "round": 19,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.806917428970337,
+      "jsonl": "round-19-socket.jsonl"
+    },
+    {
+      "round": 19,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 0.9288418292999268,
+      "jsonl": "round-19-py4cl2.jsonl"
+    },
+    {
+      "round": 20,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.017528772354126,
+      "jsonl": "round-20-py4cl2.jsonl"
+    },
+    {
+      "round": 20,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.8072640895843506,
+      "jsonl": "round-20-socket.jsonl"
+    },
+    {
+      "round": 21,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.127824068069458,
+      "jsonl": "round-21-py4cl2.jsonl"
+    },
+    {
+      "round": 21,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.8435614109039307,
+      "jsonl": "round-21-socket.jsonl"
+    },
+    {
+      "round": 22,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.798593044281006,
+      "jsonl": "round-22-socket.jsonl"
+    },
+    {
+      "round": 22,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.0261831283569336,
+      "jsonl": "round-22-py4cl2.jsonl"
+    },
+    {
+      "round": 23,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.8308537006378174,
+      "jsonl": "round-23-socket.jsonl"
+    },
+    {
+      "round": 23,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 0.9267239570617676,
+      "jsonl": "round-23-py4cl2.jsonl"
+    },
+    {
+      "round": 24,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.834705114364624,
+      "jsonl": "round-24-socket.jsonl"
+    },
+    {
+      "round": 24,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.0919227600097656,
+      "jsonl": "round-24-py4cl2.jsonl"
+    },
+    {
+      "round": 25,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 0.9699029922485352,
+      "jsonl": "round-25-py4cl2.jsonl"
+    },
+    {
+      "round": 25,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.687033176422119,
+      "jsonl": "round-25-socket.jsonl"
+    },
+    {
+      "round": 26,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.0411922931671143,
+      "jsonl": "round-26-py4cl2.jsonl"
+    },
+    {
+      "round": 26,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.726750373840332,
+      "jsonl": "round-26-socket.jsonl"
+    },
+    {
+      "round": 27,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 0.9184973239898682,
+      "jsonl": "round-27-py4cl2.jsonl"
+    },
+    {
+      "round": 27,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.6782853603363037,
+      "jsonl": "round-27-socket.jsonl"
+    },
+    {
+      "round": 28,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.0243818759918213,
+      "jsonl": "round-28-py4cl2.jsonl"
+    },
+    {
+      "round": 28,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.8309326171875,
+      "jsonl": "round-28-socket.jsonl"
+    },
+    {
+      "round": 29,
+      "backend": "socket",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 2.797764301300049,
+      "jsonl": "round-29-socket.jsonl"
+    },
+    {
+      "round": 29,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 0.9675323963165283,
+      "jsonl": "round-29-py4cl2.jsonl"
+    }
+  ],
+  "started_at_utc_minus_6": "2026-12-26T20:03:10.469696-06:00",
+  "finished_at_utc_minus_6": "2026-12-26T20:05:07.442823-06:00"
+}

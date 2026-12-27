@@ -1,0 +1,3 @@
+{"backend":"py4cl2","workload":"upstream/builtin-str","status":"PASS","operations":10000,"wall_s":0.317409033,"self_cpu_s":0.187856,"worker_cpu_s":0.24,"cpu_s":0.427856,"rss_bytes":122167296,"throughput":31505.0895227673,"result":"9999"}
+{"backend":"py4cl2","workload":"upstream/numpy-add-sum/normal/1000000","status":"PASS","operations":3,"wall_s":0.588219988,"self_cpu_s":0.344358,"worker_cpu_s":0.07,"cpu_s":0.414358,"rss_bytes":148692992,"throughput":5.100132707493,"result":"4000000.0"}
+{"backend":"py4cl2","workload":"upstream/numpy-add-sum/resident/1000000","status":"PASS","operations":3,"wall_s":0.261428061,"self_cpu_s":0.223438,"worker_cpu_s":0.02,"cpu_s":0.243438,"rss_bytes":80064512,"throughput":11.475432241377,"result":"4000000.0"}

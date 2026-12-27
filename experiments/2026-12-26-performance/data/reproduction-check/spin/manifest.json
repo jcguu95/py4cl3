@@ -1,0 +1,112 @@
+{
+  "design": "balanced randomized AB/BA; both endpoints are fresh processes in each independent pair",
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "source_sha256": {
+    "performance/subject.lisp": "8fb86c1871061bf2cd9efa7c58aa51a9614faeb5efb0d4dfe7a6ac8f50ece393",
+    "performance/workloads.py": "72d20b15b0f47906a178629e9641dd7bbd2b0d026c73085e05f8c4b2d0666d77",
+    "performance/paired.py": "2985bde9dd73c4da3bb8a993b763d484c22cec6408e19dfc01d23a3de52d1679",
+    "performance/analyze.py": "ccc5e16b3aaa7208f8fb6bafdeea3bc64782120a1b6e7905984288be10e0764b",
+    "common-lisp/py4cl3.lisp": "1986c8a918cf5a632ab67c2fed84b190970490daad1553d60467eeda2595ef54",
+    "common-lisp/py4c.lisp": "46f27824823aca51cbb8c31e7f24f6a57311b85faa1c3565f3505cd2352f9fd6",
+    "py4cl3/owner.py": "b1f4e5c1761aa5bc2e2ea689396ca5fa39be5c4e1560c130347cf66a0759397c",
+    "py4cl3/owner_worker.py": "42ddf4374579987377b15e443a118a3aa357a87bf81b8c7820ed70c07f35f133"
+  },
+  "order": [
+    [
+      "py4cl2",
+      "shm-spin"
+    ],
+    [
+      "shm-spin",
+      "py4cl2"
+    ]
+  ],
+  "status": "PASS",
+  "pair_results": [
+    {
+      "pair": 0,
+      "metrics": {
+        "keyword-call": {
+          "candidate_us": 35.91041,
+          "baseline_us": 44.82301999999999,
+          "speedup": 1.248190148761877
+        },
+        "small-call": {
+          "candidate_us": 29.22789,
+          "baseline_us": 37.16512,
+          "speedup": 1.2715635648006065
+        },
+        "upstream-str": {
+          "candidate_us": 29.44091,
+          "baseline_us": 34.86132,
+          "speedup": 1.1841114965536053
+        }
+      }
+    },
+    {
+      "pair": 1,
+      "metrics": {
+        "keyword-call": {
+          "candidate_us": 116.11214,
+          "baseline_us": 38.05987,
+          "speedup": 0.3277854494801319
+        },
+        "small-call": {
+          "candidate_us": 33.54162,
+          "baseline_us": 32.30845,
+          "speedup": 0.9632346320779974
+        },
+        "upstream-str": {
+          "candidate_us": 30.703629999999997,
+          "baseline_us": 32.77937,
+          "speedup": 1.0676056870148578
+        }
+      }
+    }
+  ],
+  "parameters": {
+    "candidate": "shm-spin",
+    "baseline": "py4cl2",
+    "pairs": 2,
+    "operations": 100,
+    "cpus": "0,1",
+    "timeout": 120
+  },
+  "attempts": [
+    {
+      "round": 0,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 3.051050901412964,
+      "jsonl": "round-0-py4cl2.jsonl"
+    },
+    {
+      "round": 0,
+      "backend": "shm-spin",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 0.6367778778076172,
+      "jsonl": "round-0-shm-spin.jsonl"
+    },
+    {
+      "round": 1,
+      "backend": "shm-spin",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 0.6309185028076172,
+      "jsonl": "round-1-shm-spin.jsonl"
+    },
+    {
+      "round": 1,
+      "backend": "py4cl2",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 0.7667984962463379,
+      "jsonl": "round-1-py4cl2.jsonl"
+    }
+  ]
+}

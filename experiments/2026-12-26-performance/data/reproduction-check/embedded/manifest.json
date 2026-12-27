@@ -1,0 +1,112 @@
+{
+  "design": "balanced randomized AB/BA; both endpoints are fresh processes in each independent pair",
+  "cpu_affinity": [
+    0,
+    1
+  ],
+  "source_sha256": {
+    "performance/subject.lisp": "8fb86c1871061bf2cd9efa7c58aa51a9614faeb5efb0d4dfe7a6ac8f50ece393",
+    "performance/workloads.py": "72d20b15b0f47906a178629e9641dd7bbd2b0d026c73085e05f8c4b2d0666d77",
+    "performance/paired.py": "2985bde9dd73c4da3bb8a993b763d484c22cec6408e19dfc01d23a3de52d1679",
+    "performance/analyze.py": "ccc5e16b3aaa7208f8fb6bafdeea3bc64782120a1b6e7905984288be10e0764b",
+    "common-lisp/py4cl3.lisp": "1986c8a918cf5a632ab67c2fed84b190970490daad1553d60467eeda2595ef54",
+    "common-lisp/py4c.lisp": "46f27824823aca51cbb8c31e7f24f6a57311b85faa1c3565f3505cd2352f9fd6",
+    "py4cl3/owner.py": "b1f4e5c1761aa5bc2e2ea689396ca5fa39be5c4e1560c130347cf66a0759397c",
+    "py4cl3/owner_worker.py": "42ddf4374579987377b15e443a118a3aa357a87bf81b8c7820ed70c07f35f133"
+  },
+  "order": [
+    [
+      "py4cl2-cffi",
+      "embedded"
+    ],
+    [
+      "embedded",
+      "py4cl2-cffi"
+    ]
+  ],
+  "status": "PASS",
+  "pair_results": [
+    {
+      "pair": 0,
+      "metrics": {
+        "keyword-call": {
+          "candidate_us": 56.334759999999996,
+          "baseline_us": 5.47079,
+          "speedup": 0.09711215597616818
+        },
+        "small-call": {
+          "candidate_us": 46.98259,
+          "baseline_us": 2.6193700000000004,
+          "speedup": 0.055751928533527
+        },
+        "upstream-str": {
+          "candidate_us": 40.54744,
+          "baseline_us": 3.26334,
+          "speedup": 0.08048202303277346
+        }
+      }
+    },
+    {
+      "pair": 1,
+      "metrics": {
+        "keyword-call": {
+          "candidate_us": 50.51624,
+          "baseline_us": 7.3274,
+          "speedup": 0.1450503837973689
+        },
+        "small-call": {
+          "candidate_us": 39.61322,
+          "baseline_us": 3.59544,
+          "speedup": 0.09076363900738188
+        },
+        "upstream-str": {
+          "candidate_us": 40.86663,
+          "baseline_us": 3.8772699999999998,
+          "speedup": 0.09487618626737757
+        }
+      }
+    }
+  ],
+  "parameters": {
+    "candidate": "embedded",
+    "baseline": "py4cl2-cffi",
+    "pairs": 2,
+    "operations": 100,
+    "cpus": "0,1",
+    "timeout": 120
+  },
+  "attempts": [
+    {
+      "round": 0,
+      "backend": "py4cl2-cffi",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 9.81761622428894,
+      "jsonl": "round-0-py4cl2-cffi.jsonl"
+    },
+    {
+      "round": 0,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 0.716484546661377,
+      "jsonl": "round-0-embedded.jsonl"
+    },
+    {
+      "round": 1,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 0.6188497543334961,
+      "jsonl": "round-1-embedded.jsonl"
+    },
+    {
+      "round": 1,
+      "backend": "py4cl2-cffi",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 1.3796217441558838,
+      "jsonl": "round-1-py4cl2-cffi.jsonl"
+    }
+  ]
+}

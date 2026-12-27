@@ -1,0 +1,1 @@
+{"backend":"py4cl2","workload":"upstream-exact/builtin-str","status":"PASS","operations":10000,"wall_s":0.328043336,"self_cpu_s":0.195694,"worker_cpu_s":0.25,"cpu_s":0.445694,"throughput":30483.77730191111,"timed_body":"dotimes: funcall only; verification outside timing"}

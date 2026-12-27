@@ -1,0 +1,43 @@
+{
+  "methods": 7,
+  "first_full_run": {
+    "exit_code": 1,
+    "wall_s": 45.294,
+    "unittest_failures": 82,
+    "array_observations": {
+      "PASS": 26,
+      "ERROR": 76,
+      "UNKNOWN": 1,
+      "FATAL": 1
+    }
+  },
+  "harness_correction": {
+    "methods_rerun": 2,
+    "wall_s": 3.408,
+    "failures": 3,
+    "purpose": "native CL sleep observation with positive control; close parent stderr file handle",
+    "new_contract_failures": 2,
+    "socket_duplicate_failure": 1
+  },
+  "distinct_current_assertion_failures": 85,
+  "production_changes": false,
+  "source_sha256": {
+    "conformance/test_performance_regressions.py": "efb4c7f34175a1eb261be663e7e5e7e995c3fe5090cb7012c630af5dbe1fb744",
+    "conformance/performance_regression_driver.lisp": "d55a3a4d67743784a3bece4c099d1d63c766261feb0f438684f564a663b572a0",
+    "conformance/performance_socket_worker.py": "b799dd02dc1f26196d102d42277e76ba013c0cdb85647312a21f0caa25fb40fc",
+    "conformance/performance_sleep_observer.c": "22512923e48076491f794f1fc15440123a86b293ee9d15e68ea3a23e1ef2c29f",
+    "docs/PERFORMANCE-REGRESSION-CONTRACTS.md": "dc7098b6bb13db8dd02f41f84070d17618a4077c420a3c7bd63fae391b350860"
+  },
+  "bounded_heap_input_run": {
+    "method": "test_two_million_element_float32_inputs_fit_bounded_embedded_heap",
+    "wall_s": 2.927,
+    "failures": 1,
+    "exit_code": 1,
+    "status": "COMPLETED_FAILURE",
+    "dynamic_space_mib": 512,
+    "allocated_bytes_reported": 534229968,
+    "failure": "Heap exhausted in PY::ENCODE / PY4C::OBJ before Python array operation",
+    "numeric_performance_result": null,
+    "replayed": false
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "backend": "socket",
+  "exit_code": 1,
+  "heap_exhausted": true,
+  "numeric_array_timing_available": false,
+  "private_log_sha256": "59f933b24b0aa0018647e281f8a6b350c393f1318a979a9a44694c4dfb2d049a"
+}

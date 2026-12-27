@@ -1,0 +1,1667 @@
+{
+  "policy": "Metric values, results, source hashes and ordering are preserved. Private paths, process identifiers, work handles and raw backtraces are excluded. Original checksums identify private receipts; public checksums identify the sanitized files.",
+  "files": [
+    {
+      "file": "data/candidate-full-1/round-0-embedded.jsonl",
+      "rows": 434,
+      "original_sha256": "3ad8ce80e776489cb05593c88a41fc1bc24df57eef78103746b9ee5691af8b02",
+      "public_sha256": "c40c86076e96fd6dc3672acafc39363db980b587283741aacf84cdadf77611a3"
+    },
+    {
+      "file": "data/candidate-full-1/round-0-shm-hybrid.jsonl",
+      "rows": 434,
+      "original_sha256": "71cd466a164beef6b22b0ccae9bc922cbf0834892bb3b53bdc95b6dc7eeefde6",
+      "public_sha256": "6483046d82b18451929ee0f9c1cf0eba082689770829f5fb998654ebd6dfcd85"
+    },
+    {
+      "file": "data/candidate-full-1/round-0-shm-sem.jsonl",
+      "rows": 434,
+      "original_sha256": "2fbc9ebd99a1f0a660bacc4b154c1831a8598e3fdd384fda325eb415e31d91d7",
+      "public_sha256": "10186506b5467a27c0153009a0368ad72f58bbe34f09f5596cbf9beffe228279"
+    },
+    {
+      "file": "data/candidate-full-1/round-0-shm-spin.jsonl",
+      "rows": 434,
+      "original_sha256": "8e72a8842ef3f15b013f8ed3b65104c2deea4c2e88ab5c279f1aa71f229dd12b",
+      "public_sha256": "22a7cc6f98196c97577515856c1e0d06f63db17a4a1a5b5ef9bda00fa0ef5a9c"
+    },
+    {
+      "file": "data/candidate-full-1/round-0-socket.jsonl",
+      "rows": 16,
+      "original_sha256": "aede4d76dfa7043a12e924528407269e40bae300d4a9a319e478edc7c0bf8d43",
+      "public_sha256": "4040b00c416f1741a464ed42f0b9a796d571c912facf692dc12ea7aaf2a01464"
+    },
+    {
+      "file": "data/candidate-full-1/round-1-embedded.jsonl",
+      "rows": 434,
+      "original_sha256": "8baa1e2fc92c4917988d06f231c4ca64b5c382030f317f955b262c62c641d198",
+      "public_sha256": "867c3c9a3aeac8c5d9d7127cd95a1019631a3a1e87df3c96a69d2f8693e6f28b"
+    },
+    {
+      "file": "data/candidate-full-1/round-1-shm-hybrid.jsonl",
+      "rows": 434,
+      "original_sha256": "97681a338ad4125208cf3f704239d68f97367aa45773da543a59084cc21d9409",
+      "public_sha256": "73ca12b765fc09e339192a71db48f3e87d929c9fcedd9b52eb5f806a03c4a2fc"
+    },
+    {
+      "file": "data/candidate-full-1/round-1-shm-sem.jsonl",
+      "rows": 434,
+      "original_sha256": "182c70dace2e9cd7028fdb8282b2670bb5542274ed8e0d9f20e28759f5bbdcc1",
+      "public_sha256": "be328667aab45e1753dec8c269c9950b8fd83297711da4edf4ee59c2f42028d0"
+    },
+    {
+      "file": "data/candidate-full-1/round-1-shm-spin.jsonl",
+      "rows": 434,
+      "original_sha256": "91159dce8cec2e9a550ac3e144157bd1de0f91dbb216d88971adc4ebe23f1610",
+      "public_sha256": "4c8708294ddc23b350f3dbaf0870658c2f73d1613dea3b272e11d3b1a738a61f"
+    },
+    {
+      "file": "data/candidate-full-1/round-1-socket.jsonl",
+      "rows": 16,
+      "original_sha256": "47ae2a464c5e8a2cb44b703d98e27d36b1585ea7f9d8353f285caab7f8bb8c72",
+      "public_sha256": "d06bf29c9827a29a61978dbc4b9fd6cea112dfb655e18c418b2edc99ef497c50"
+    },
+    {
+      "file": "data/candidate-full-1/round-2-embedded.jsonl",
+      "rows": 434,
+      "original_sha256": "100f050560b2c87afc18ebc505e0b2aac4d25d79cb58baff386e7f1b9fcf740c",
+      "public_sha256": "b64b9dc22b0041dae51925311326cf9c3ba29cf07f047b7540ae49476504e503"
+    },
+    {
+      "file": "data/candidate-full-1/round-2-shm-hybrid.jsonl",
+      "rows": 434,
+      "original_sha256": "c64c3f815e87df1e62096d1a3f59997f7883708fbecdc80711eadf90abe3cedc",
+      "public_sha256": "3e94addc88b0a87bc90bd28b664feadd5d724eb4d8d7234f8cacdef3c68b1ec9"
+    },
+    {
+      "file": "data/candidate-full-1/round-2-shm-sem.jsonl",
+      "rows": 434,
+      "original_sha256": "d0635597e100b40cae6b1dd5620ca0fb45351f9889fc00d893de39bb780342df",
+      "public_sha256": "2fa3e74415ff44d05da465b72598af8c81d4c3b55d9858db5de69fbf89e125ba"
+    },
+    {
+      "file": "data/candidate-full-1/round-2-shm-spin.jsonl",
+      "rows": 434,
+      "original_sha256": "16d69581c8a54dea64077fb8a7ebc0fbb52114cf232bf76dbd4d50cde4a23a66",
+      "public_sha256": "01e231e6dc32f7df6b1620b757835f98cc7437816c543156d151f9bf80b968a8"
+    },
+    {
+      "file": "data/candidate-full-1/round-2-socket.jsonl",
+      "rows": 16,
+      "original_sha256": "1067bdd44245ce506060cfe529ed79cb8d39a0430e96930e37596bee22b37964",
+      "public_sha256": "b7f97498f21c5ee5e93a1fad4d293133c2e2bdcc0ada0c8a9db9a84cb8cdb765"
+    },
+    {
+      "file": "data/baseline-full-authorized-1/round-0-py4cl2-cffi-gil.jsonl",
+      "rows": 434,
+      "original_sha256": "953f7e0862e499cf50947bcc794e78063bafc4f8c8ad0897352e18d0b8bde06e",
+      "public_sha256": "4b3f9c846884f6d2b7f87a8468655ee9445bae832fe1f2652c794e781b7021cb"
+    },
+    {
+      "file": "data/baseline-full-authorized-1/round-0-py4cl2-cffi.jsonl",
+      "rows": 434,
+      "original_sha256": "7b70de5f886ae66a9c40d9e8a07c38db0bf3b519307fd7cdcd40b3ed15e1da7b",
+      "public_sha256": "410491c29a3db1570ed9b53ec7dc1024dee5a8f462bca48e0f9607efed0ec9e6"
+    },
+    {
+      "file": "data/baseline-full-authorized-1/round-0-py4cl2.jsonl",
+      "rows": 434,
+      "original_sha256": "c788c0a851426e05aac950d0d935abfd7f1e561993dc526a96e04f158dcb2c5d",
+      "public_sha256": "937afa5cf9941d27ae7a429682fcbef0469154ffa78c9829a98359bce1ad52ea"
+    },
+    {
+      "file": "data/baseline-full-authorized-1/round-1-py4cl2-cffi-gil.jsonl",
+      "rows": 434,
+      "original_sha256": "64cd22e50be42b285fa2a06be783d9f41cb3e105cb2543dd1e48e1555b5008d2",
+      "public_sha256": "e751432b787def83fffc2cdbcbb7d0e295c2b19e57173edadac99ba727d6bbb9"
+    },
+    {
+      "file": "data/baseline-full-authorized-1/round-1-py4cl2-cffi.jsonl",
+      "rows": 434,
+      "original_sha256": "74a11585c8f79ee8e64a931d987076ef6c0fdfe1fd4e56c296e0be3f6fb0072c",
+      "public_sha256": "6ec1dbee22a3ca999f6330f1ff6bec2e7fc690e2a60768715727a1bc0e39977f"
+    },
+    {
+      "file": "data/baseline-full-authorized-1/round-1-py4cl2.jsonl",
+      "rows": 434,
+      "original_sha256": "9fc37311f95eab63cdd7563c3f254564efd698295cdff23e62ab9531681dacf3",
+      "public_sha256": "18d90f6cfbcb5e2fc80261f97bf564aa86088192d7b01a06d6666242974e934c"
+    },
+    {
+      "file": "data/baseline-full-authorized-1/round-2-py4cl2-cffi-gil.jsonl",
+      "rows": 434,
+      "original_sha256": "93bb16e3964e6080eebf3b6ebfff36856acc22e2ecd24509f64c4bcadbfae940",
+      "public_sha256": "68b8c35bb7ae2159147b6459c9576fd778b67505e996894a3cdb6c17f2b52558"
+    },
+    {
+      "file": "data/baseline-full-authorized-1/round-2-py4cl2-cffi.jsonl",
+      "rows": 434,
+      "original_sha256": "40aa6a6981fb024bd4907c0a9491ca795bd9a3adfb6cc1f58f937a72d54cf58f",
+      "public_sha256": "09bb837d5b5a1d31fa575cd566fee6e6dfe5e1face27f1a09b02892420b214fa"
+    },
+    {
+      "file": "data/baseline-full-authorized-1/round-2-py4cl2.jsonl",
+      "rows": 434,
+      "original_sha256": "423fab2afd1c1a9945acdca891799ed6adec88c8e2e2c50a41418115022795c4",
+      "public_sha256": "acb837231e42a427b867fdbe5423530839b8c44c18e3bce726cc24727a39b571"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-0-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "162cf62ed6bf94b088e89ca30f73776a6d33c69b5eee55746bd514b61b492066",
+      "public_sha256": "55c7f18d2ba0a2eff20e811777eb8fbd2295020cd9b255f86de8b973d7ae6e5f"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-0-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "76ca43f1b8be4e5599b0e1da04ac5ee6ef87ac0e2e4eba241160cb15c0726171",
+      "public_sha256": "1cda606e6fe1ed49bb8cd0f64f30074329abfbdb121db0981e30ce310791f371"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-1-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "849310227a0fddcf3f73cff75c8649a0859878a5bcb9fdd6ee8f9b9ff262075c",
+      "public_sha256": "666f2bcfade3f6102242cc2c2550e7899f1b8b4995cfb234374d99ede7fb95d8"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-1-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "da05c5cd3861696659dbfd7f62361d3b0d9ffa4ab903288ec0a5c7e3d3743092",
+      "public_sha256": "87d29cab94902113f72c1047064e51cfea31e14fb2ebcf45bccd997466aae9a6"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-10-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "291b2000508867852100e30d52b2628f8391ecac30f803d7724e3bf9742623a1",
+      "public_sha256": "d874801660a8d3dc36360a0cf0e91e901bfbf9eee729d0532c7d77f5a8dfdb5f"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-10-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "edae327f43cf49b32a5aba4925c1697bd8b10780a15a797ea65e5a8af388f5bd",
+      "public_sha256": "1d4be595ca4b85005b4b02e9d50c896fa9df54220f28454ba825fed050593327"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-11-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "b2993864192570bdd10eb6d31f4e1c72772f9fcf16b83f19d5789388ee34550e",
+      "public_sha256": "226caaf86548eb1fddc42736d6edc30deeceaf6d277999bec08f8a55a566faca"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-11-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "f56cce841aae734cbf5ab466649db4b0713acbd798fa15ba41ea48c3cd753a46",
+      "public_sha256": "dfd7732493c1ac4ca20efb8d9b514468dd169a76a4708f961b4803d96f027d56"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-12-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "14bf9c9fca25d5ea16100a917ed15cc8d247fd5fa70b257ef2ca00fef2f3ef43",
+      "public_sha256": "4b1b1c06e54cc72787983ee706484066736b4b5b4325c6b1ebf0b692b7cbfe53"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-12-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "b4a96398087b9fdae07f537d185e01d1766a555277eefa282849954130b0e186",
+      "public_sha256": "b8d5ea72432fd5fafe643cfbb9ff596925bb8cfde6d72ab47c5e4c3438427ff6"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-13-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "1547947d291f43239048a92c147afe44e2dd722f99345da6f407dd81973adbc5",
+      "public_sha256": "4524e4d09387cf0b10a34ee356c53af14e5746cc40ff55f374f7c6b400bf7202"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-13-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "95f4e747ffaefa16950927e6a8a0ed50d3124b0bebf34d92fc6fefb23977209b",
+      "public_sha256": "0a97ee0ca771a731ae68fd179aa0e18aa6f3f0368e08b138eaca6384bed2d993"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-14-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "6ae54e534166b98190ba81af522f93927d0afa4d86cb2b87b7b9d20345ef0aa6",
+      "public_sha256": "b6f6291ca29476745fd0f5e6d8f27d477e51338ca4a5442983e92e196d80fafd"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-14-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "ff44c01a8e130a0aedb014166ffe861f992d724ebacc07c688c5a28b94b18c8a",
+      "public_sha256": "33d9c05f488d2f252209328c5ab192d185464604ca1606879d68a9a9e21b5e8c"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-15-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "3d3c99b0a4767b45b22fd2664966bf8b93f2f61a7a03713d48f2472b88500a5b",
+      "public_sha256": "2b41efd22396ae7f4dfe20ef87c78b7e15732ff4a56c61708e3e534a1b549846"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-15-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "c45026d79ec79732aac25f839ab13b2818b79080815b729dfd80d8f7f3a71e90",
+      "public_sha256": "91a1dd5f85a127e9de5709652c55d325353b2d91dc07b3fb2d663078aae9bbc3"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-16-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "e4ac87d03bd975503264489a2c9309b844b88e1c8d905aec3101d5b2418bba44",
+      "public_sha256": "ab1365b680b3d122dd7b2a249bee8793c3f7fd70137970210ac0c1af23467ea0"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-16-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "2191c6f6a9f5038275288ab770957abeb43d418e16c16131061951193aa3934f",
+      "public_sha256": "18fde764220f1d06539203080fb08c43511406d2149f5c2d4a1381e2a8acba4e"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-17-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "a35d115372120a3af792e51b601e5abf2564bf78e1ce42435f5a200a24b0a17a",
+      "public_sha256": "4305b562c4a641188465e58c717dbba5ff1c8793e3864f214695f767199a0060"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-17-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "ea060e5cfec567ec43b2eaacf15d3f13ecd134b0106a9e66d5815d36cf24f3ed",
+      "public_sha256": "ea2c41b51a1ca4214acf653f234b08bd5fb25c925369ea2af41744a6d0a89ea3"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-18-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "cd6df49cae569ca1531b4254f67e751d431b7d2fafec17dd67b831b5cb2185d6",
+      "public_sha256": "14113234b7a6904361891061fcb08a9f1079a6b71a022c7c31de15cb8782d023"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-18-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "7ecf91d9f7bb384bc1a96d20530109c804e3bac0413cc73a414dcc38a59668d9",
+      "public_sha256": "b5328f879696b9a4223eaec2caf5b46574d969de5e38871582ac76fb4a74d008"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-19-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "3c25921671b071049a751bfb73170402fc1181264ea7a094f5afcf6777ea9834",
+      "public_sha256": "2a2bcff81b33d8d31cb358b929d1457c727348f28dd77f0864075f29f813fda3"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-19-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "f1307c13ef6512759ba4cd516f5c8efb86345fcf4f73e0de6e2a754d67176403",
+      "public_sha256": "044577816ac37dbe1118ab6dc6e184f810a23570105829397b8da6898115f021"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-2-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "c514b22c97c73f18042ad03ad5f81a69ebe6b3fc3894085688f98434c266ad79",
+      "public_sha256": "1dd4145d691e166b41692c9a47b749102904d817f6aa55a197737f704dce548c"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-2-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "cbc212ef23d301de665588271db74cb333b2a74a95a41aeaa46662f79d27dfe8",
+      "public_sha256": "2c19c3c937e0a792527d00ce00aac6d4dc18b5c1a25fa7ccc161327389352512"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-20-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "c5ec5f997221750e10ae30bc025427b55bdac72f50113239cf1eaa3fef1783b6",
+      "public_sha256": "ede2357e08b361c71e758080acfc5c2db4a0f9f5862929d1a99009a6152667c8"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-20-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "341ae7df57690ddcb28ca43ebc526fdc3a6ef950ae3797d06530c7af1e1beeb5",
+      "public_sha256": "13cfc00cf92ae98869939f5b35372796433572cf395e7f884032d0eeec482f5e"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-21-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "9174395a27e3211a5ef2c5616e732e42497578fbbf98adce3ac2815e2ea2464a",
+      "public_sha256": "eadb492523fd1a925ae7545529744ccaafcdfa79b14eed1d31e62dedfcf5cfde"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-21-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "25604e604b98634b349568a6634bec601f32f744c78a7465da1f2ecc9dce11cb",
+      "public_sha256": "221a88025c94276a34996394c8380e5e7b2ee3c2d3c69f28ce5fe7ff871652ee"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-22-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "5cafb57c82e0aaab91732fa7b1c6adb8563d823dacbb61463728477e27d7f231",
+      "public_sha256": "4c41fa9fe09248c5c758046d632a8f0ba67accd195b242a75416dea3cf99f5f8"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-22-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "dc81f8d7646bd5bffaeda19e273564145216cbfe0007dc48667ed2cae5b8ca06",
+      "public_sha256": "64e19b3c5b776f38a271327b024044d991bdb1cdd84be5cee9ade54b93ca010b"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-23-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "7a7003be8385c738db5f525f5d8c3913317266d80a848f64ae388d9bfd2bfffb",
+      "public_sha256": "3065bd914cad1d6a8ac7b8fbdcdbde7f8a4d32ca6ed0565b36c87310fae0dd78"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-23-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "c3f1e34f37268aa30d701624666314681ed78618e375ab5e5405b22181bb10fb",
+      "public_sha256": "20887af4a695d4759d7be7b83ace2a4be2353ec15b458e4c51f6e429720f9494"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-24-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "d4b72710a2183ad5bf091b806a0ef7b3a5477e015919b17d423bebe5868401d5",
+      "public_sha256": "de25b777a116b47435cc82336df007e073375d6f36179b1918d7ace02ae9dccb"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-24-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "6f3e40ca2b0e9fe30fcb162364d3c8d44ead2a1e2b0c7e3704c3ce75b1f4d01f",
+      "public_sha256": "40e12a985e3634e22f68b43a73ad28695af5fc2e3431f3353f047f52cb337d72"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-25-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "1f0036ab59962b32d467d9292f25eb660b34d551a8091de8d3bfb1013e1fa307",
+      "public_sha256": "7a3b1b9e6eff1a8e5c06c305ba7804b08dea1daf40ec090931459df61841b9bf"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-25-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "faa95046b04f50950d2491c884416a75655045d4a2242f84d9930b625f6d0973",
+      "public_sha256": "d286bba14780d2b66195c892392ef2e0b09b34ec14e98d2a765471cdb92d2466"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-26-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "cf60412f23306d03aa900483b7852da67671e47d5c8f9c5f566d8f0f07f9a41a",
+      "public_sha256": "8e61e7b81c19af3bdaaacfef776eab18b6a453cfb505dfd0e585f1d0704b12da"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-26-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "20d0f03646de66bcce477b79a3088d5b920dd97339554a52d5fe6324eac85062",
+      "public_sha256": "771505fca388c4d94f3db502a1a091a7309dd9f74ab1a637e761fbe4ecfaf9cf"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-27-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "1d1bcbec7dace84a323d84bd751093a556661fb9088eb4e76b1cc560ad0c604f",
+      "public_sha256": "a50f7222192d50af7491b76c0b44876677e5faaa169055e9ce00ac1cf9449fd9"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-27-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "8cb157ea3461f9879a247ab3dd6d8af5196392fa2cab98c9af3779fba8094ca2",
+      "public_sha256": "cd1d7b7f15968f4db3f7acb4d082fb13f10297b8109d49574fd30b22112f3b14"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-28-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "ee34bfd8ae6bdc3c5a36a2bb25cd6c838a9dc4a72b122997b4f62dff55b52de4",
+      "public_sha256": "64a432f75398909441661dcfdce0f3702f98434a3a14fef91fdf47cc277debd9"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-28-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "ea6c35828d544c4a3c8630262216ec88542c30c38529c707464f4b11999be1ae",
+      "public_sha256": "fa8b174e3b327fb7fc2ddc2bb1422c35148577370cb1309021fa0c9a359cc8c2"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-29-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "10348820e8b2f271d78b8f39121090d16c05e15f50a860b29cd9ddbf99f8c420",
+      "public_sha256": "b9429213bb91814f5d31583eba981d3539ef02cfe65f35b6cc95273da5bc2ab9"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-29-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "7e97a3dffb399aab8e03affb9f00fe56243ed116ae62c2d636371f3af924f976",
+      "public_sha256": "50804a4e396d501283179d0030cd7ccc929344df3115a99614d792bd118e1035"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-3-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "5d4f92597a9b4c7a81f11ef06565868283b02833ab61c15e58292ad422958454",
+      "public_sha256": "796da740508bc7daed434266bffad9a52e58255f68f8f19c9bc4aeec0ea2b89d"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-3-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "a938916eb78d38a0d7dee8c574f37b1f9c8cebafa07e46fb25a430eab1f9033b",
+      "public_sha256": "01041bddd479c05f18f468ec11b988e9c1f6032b9df947763360e8192a47dce2"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-4-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "a9f91a7996055cbddaa7229ef2f79404b23ef05b1da294b875d5c9101c6ce2e5",
+      "public_sha256": "bb0e1441d1671eaab5c94eb0378bb9001c6201171a636b3da7ef7ed206fe1965"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-4-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "f2cc14b355accb0e094f4f0c667ef5fc691d61220e1b330147362abdcdb37666",
+      "public_sha256": "8471d8a50046785023b1744ea3976770caa4f3aba367f0b8f6835a80197990c7"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-5-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "221e83d9cd00702459c945871c134f380acbda2fdba9fb839d9cfac68749ae91",
+      "public_sha256": "200dae79b9a18b9c553584a7df49e8bdf53da0823908ee2d3d46eb5d9dd4ce2c"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-5-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "c285f47f0cd7660c1f02a11792fa61f05f0c380b2b4adf9fd7f0b74c8ca3fe9b",
+      "public_sha256": "e3fc7a705767d602a4372946366b0a23c732bd3de63dc380500489f6484b8793"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-6-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "d056ac95a660d2f00a119fc3eb50db4345098f0f01a821b185b11f57eb9c1727",
+      "public_sha256": "25bcff846a2b206ee0f5d5db562c6fde59c05d54b17232613772fe0c9b034081"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-6-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "6a8631e75975caed02b357fa673d50feefc0c698172a773cd6b86b5ba6b7efd9",
+      "public_sha256": "fc948f9404d10eed52605dd3a1974b72cd1d8cbd7a80cf29ce9ac203fcd273e1"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-7-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "62bd576c3907b29bf3ec54f3e62157031b0fdb68125d1ee2417214a3b465e27c",
+      "public_sha256": "e5f553e8c2aeb9d156d035a89376d6e95a26707dd6c662bdd3a83368b97dcecf"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-7-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "4225bb138b582704c2456a332ac2e191c9e4c23f21da5cf413fc69c289655bc3",
+      "public_sha256": "99f3242cc64b937ed481ea261f848394d267c72adc3b1f466cd02b4862cbbf89"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-8-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "1a860f2bf17c3fc6378f784f19ebcde52387074f3aa2b08f74180194d9d6ce20",
+      "public_sha256": "859e39c645616ec9b95ebfb8c815268f2aaec4190177e7c2baa587fe8aa45e11"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-8-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "5bf5abea1c1af80aa7db58fe9e49b6159efc3abcb0762d54ad9f89348ac11813",
+      "public_sha256": "9ca6e92e59d8b40a201d780ef855422d623349eb918f5ec73eb76ff06dcbabbc"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-9-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "eabc0d7f78f7e02e95981f6b48092fd8fafdd70ae122cf0ae23b7fcace12782e",
+      "public_sha256": "4bdef4d7094a14ff43e00c671f35f98568a37b42dbc9e30b846d46892b3e4cae"
+    },
+    {
+      "file": "data/paired-30-socket-vs-py4cl2/round-9-socket.jsonl",
+      "rows": 5,
+      "original_sha256": "79d5f1e2813476af32a16355ba7e733407fbf71cea70faaccedfc44bfdced914",
+      "public_sha256": "20cd99f6e7a50c5d4ca5f17d0b7fe33722eafeaedc7cf7d7c4cdcc8bbd8588b8"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-0-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "0914439424fd835cee7fec3a3292ad4f53281a3370857442da22f21b19ec0e9b",
+      "public_sha256": "264bb6e1ccd08f1ac70c28a057b9be7cf9e6a64563f2cd3230e98cbd1850f96a"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-0-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "f12451bbad0912b604d2292775e758d3f4d2ce67b46be47350660d9356a36ded",
+      "public_sha256": "c6e776362ffaf2e7dee940f555871c57f3eaacab978d95ac5898804420bdc981"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-1-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "9a2df75659d40d79ddeb7fc18547fdefc9b6f29d98b1417d74a6e1ad04835278",
+      "public_sha256": "29c9110904dcdc857b88e3f10448febef0a879e623be4a26c09d285b94459349"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-1-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "82ca79edcd55f76a81643c7c3c6937b1907c0151dc43e570b962782796dc6a06",
+      "public_sha256": "3cedbe40f582b1c8fc82284a245f072ddae4213e0d5d3be846a774ba270b471f"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-10-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "042151cb6e9cdddd635967383a92fb8b36cf300e624761d5b8f4b11dc1bb4652",
+      "public_sha256": "ebbd2a68e875725b72e06a1915190968446d246857f520da38f00248beae1a6c"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-10-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "52c47442be23af4e4bb9c58e979e3b41170fe10ba8e57ea76fa7ed34e98dc887",
+      "public_sha256": "a6c517859a93c22320473c599b9f1f4599d2cc9fa54aae0e32d5f2801f070670"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-11-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "2dca7e6aec83ccb8361bd3785eefa8294e2afddf5252a11f63d9026bf140162e",
+      "public_sha256": "07c1d88cbc0c8fc5c5e2955569d257bfafbeafcb840401c97f7acbace5e5597c"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-11-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "605e9495c48f320099d4e14a0cb13891c2938fdb26f8ba781af2eb0f4f220acc",
+      "public_sha256": "0602113a5ea70d0bebb96011434fe872c2f72265043d349528cfecaaefe349d9"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-12-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "a35096bb04d4e1b9fde5dc1732c9f28701b1f58f77d00ba562421154fedb7403",
+      "public_sha256": "373cb7bd95d346de04ec9b7f909b521b1ddc632e73a6a61a0b38a7fd0b10b819"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-12-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "eb908d852a0b7867ea57e811fd0b6595da7ed3ab919bf31f205a7ecff848de56",
+      "public_sha256": "e042cb0ec575d4bb3387cf44ac0da0de91d5f32609c331837aee46ed7ac50789"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-13-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "fa96744e5e39b1edeb332cb0d573070cf313b71f4994334499b301eae24b9a62",
+      "public_sha256": "f0e6afb4429ed257ba05d41f2f0925cdece09aba2ba440973d51e3538b2d923c"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-13-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "f1788bc9c149ee0e374df86426072ae5db6181307fe7defd281faffc3cfca5bf",
+      "public_sha256": "33c296292c3c755ed8e5b05659ce66fc56705058f5e102f9645ea83c74a54e32"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-14-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "dd73367fd421ada7a87b064e68c1851a19dd26554c2c1731adbf70cf5cd6274e",
+      "public_sha256": "45867ee6d2ac100cf2a0222869b598a82a84ccd87ddf5ce303791bbb0c5e9dae"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-14-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "08709d3abdbcb43e6083e9277ce6a6e935beb313b85fca4b2fb150800d674e82",
+      "public_sha256": "a8c8cfed971c458f9cc6b122427c403e732d5efbb0be2cab4849119ee41cd9a3"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-15-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "7ef25b8dd18bd799f30d2dd7bf3f8e60452ebb682d8ab636836ebbb53c9bc92d",
+      "public_sha256": "65be495b3a4de219ae9016265f6d3c00a06ade080834bf8f18c11e62c0a2236e"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-15-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "9d25e5d0f49961e505911d7efd401f21d4076ea78a465196b0426f05f7c7d9d3",
+      "public_sha256": "7b6f4dc551ea7dec701d55679d83a63ea1f9e1336e91123cc28f5554aa1f0cca"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-16-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "62bdfa843fb150c09f137d8dbe8e7c5938507a2bbe0a4811645b2a7f8e53fb57",
+      "public_sha256": "eb630a278671c74266123811033be7acce2843792595d10b4f1852f3fd3ee619"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-16-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "06a149300a08c8c7a44a8fb74170321ca4e156741ce0f16fad5fdd6a55afcb1c",
+      "public_sha256": "bd216937c017960c04b5cc10a40bac8c8f3949c4a19ac3e5fb03a5c5f0b8f634"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-17-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "eee4753c79357d7b2d58749c3296108b4fe7f466ec798271e7b00ec4ed450168",
+      "public_sha256": "c2aebb76223fc4f04419450239052daadc0a430819033a760ada51caa2bfb917"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-17-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "87b68f5547e388f2339d7a6edc50759fa953fb5bf3fbbb5b230aabb23558af52",
+      "public_sha256": "af643d04c368d40fd8d9661ad808f4c74b6f4986745e3c25aebde27b97af4ed2"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-18-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "af2e6ecee78830d90ae7bc5054604a5938f07cc57b9a9551cdeded7b300c6583",
+      "public_sha256": "b6decb04ca14624be3cb98bb45f2461d661d5ba027f8d0674fecbe91a03190fa"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-18-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "3957217c645a42a5eda571bfef6478eea52b13889b2f8207856d8c16388fd459",
+      "public_sha256": "f80ce316a6b83f69733ba7c11a473d22fd8b49c08bc5bab2a6d9a9b943921976"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-19-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "7ab7d04fd48acb1a70a58df3a5ee1177620f72fd18fd66e12a594998c441709d",
+      "public_sha256": "358542f6dfae669ce4894d196fc2a86d4ef9144f7cc1b50e45a5ab81d9dd2acf"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-19-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "7b1de2d1112f74f11407ac81e844f1941519072afc04a4ff58b9efb3f140956c",
+      "public_sha256": "6ba6b52291802168bf0305c408d7dce9a7ce2b50af80dfaf88ae9c0177b1b866"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-2-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "97d4e1a911a7acc557093089f2e707477acca3cd933d9839f09e8d2e31f4491b",
+      "public_sha256": "c753d187ef35a9462c4a95a0725e58067fda6a6a6799980cd75ef533ac2b91bd"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-2-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "d1e3082c9e749e38a9c90d70cd86029684760796c1cdcbde1e2789b072ebc11c",
+      "public_sha256": "5d846b4c60a426264c63357b649322197672265fc0284e0c8475ad5533bca31a"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-20-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "bac4cc56590debe9d09c990faeaaa88a95618eaf97621752fd6e7b5d1dde7c03",
+      "public_sha256": "335ef4f6dab22dd3a4298fb797345545782d705aa40ee3d633520cf34549b211"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-20-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "2278ab769753061d68ce172f2bd45822a456ab885e884df61a5128595798acf4",
+      "public_sha256": "04d5c2b48fa824a05118fa49aa0336972b01994f4475eb60fa90c9f75ba1c122"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-21-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "adf6766961d89bc61639d204e1a2d96c2336fc7864c8e460c112abf789139c91",
+      "public_sha256": "ea34f9536cefd7a34785dd71f5f7949f4cce3d59e99251c3c75b5e5337954555"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-21-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "896bff09421affcb44f1d5b4a0fba9c2f02704597c4a4523ead99d5ad9bfddd5",
+      "public_sha256": "c8438d393561e93a69af817384d141654840445d98106eed9729811537482d82"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-22-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "3a13ae3e2d32d5388dd7743f45e7073c00e2aa53af7b766573f925067930226c",
+      "public_sha256": "60a629c6d400ddc16fc51b8ff0a2789a315486a264a526d77a179920c5e4ebad"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-22-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "da7784bc8aa20d7700cf1eaac99ce05204905782185ec6dcde906c9f6b9ddb51",
+      "public_sha256": "9f80e75daee222a9f5495450136d111b6c030df628d4e1b396c98cf25927d981"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-23-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "ea83daa32ea3b942fb13d5ffe41f03d26134a3c8e142de8c84d9a578f821ec3a",
+      "public_sha256": "b325c4982015f4cf3193ba5a8bf80c9866da539e7f9beb1844d1b4eb364f7888"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-23-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "deb7092c3c5856e0fd48b73736a2a48eddf066b019a27ead301a95f5af81e5be",
+      "public_sha256": "6c93cddd37b576395c258118e15456c43f41766c3f5c90c129fd89b319853caf"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-24-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "503e5457dd46f6c7821f20550efcbc5075c583788cf2c0b539f33c124662922d",
+      "public_sha256": "fc42ee5aceb9e142128b28e909b269bd7d9b2bd9356d88d1f19091cc540a66a7"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-24-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "f1fec0395507adfa3c98c0cf1f562de6a80995a0c9918b8a1032dd9d0b729d87",
+      "public_sha256": "1c4a5d219bb02871ecc10575a115b59c3032cdffc2b2e0297fd8de77a48c2ac1"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-25-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "dc15198ec0fb2b11e857b5c3ac2bc0134531361e529f7b265edc9855dafbd672",
+      "public_sha256": "06a9923c016e5c7ba8fc53878434fbbcaa184b659a5e30ccaafd82eaf35c7b8f"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-25-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "5d92bc1abf7d1fbc2cb136a6770627c3de3d93e867b7649a96a26383bf8a5993",
+      "public_sha256": "8699fb042d0d328d978434906bb24a321aaa5ef9f46f9e7829eacc2a6a8669a1"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-26-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "4f388e25751aa39695865f0b40e7a96eb11468f6cb10cd1f4d3dbf0db07e5fb8",
+      "public_sha256": "473bf989d4eb5dbb631eac290e0da5521b800cccbba9e699e808c0f6b12a725e"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-26-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "0b2768ba860509f3ac16c22435abd761058ae891119a148e12584fc6eb5f4718",
+      "public_sha256": "26dece33a6932099170f3a6e6aab6f71d640b44a3d30129e1e5551ca96e17663"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-27-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "b2729edeb6f111396cb4a90519c6a1a87608ff967270e3ff92099f55d2fb47da",
+      "public_sha256": "c8be26a8e021798043d8a288b09c40345b070dedefe20f2961799ef8f8386ed5"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-27-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "9ac787b900d04ab0dd314ebd23079f7bdb46dacf40c01bce53a5912606e802b9",
+      "public_sha256": "04822ef9e719177bf1af7693536d621ecc4b69e2d17177a2a928d797b5dcabeb"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-28-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "1f5b8bb53fee5c08559688ca389507c7e4c86d606ac67e7f6a7a8abe12642b12",
+      "public_sha256": "6b4fec760aed78f5efee53b9229a45190ee00387c9ab592accb2bf6caebbb865"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-28-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "d8d1a435a9d052e41fa1957e1ed8b17e22e6c1d9f456db1a56afa6b35dba4a35",
+      "public_sha256": "5df2a45a7dd0f0619f4cf001af6f274e6ba33a2292e4c5ce76de13f10add67b2"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-29-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "3f65e92be67e607cb83d3c57819d5ee7f5bcb60e49605701c9371f5220c87a91",
+      "public_sha256": "59e7a8f6f787d172aba020cf92740a33dacde484eeca8978ea5e75fef5f39e8c"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-29-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "5cda3ac27ecdefd4de04874ac4760002e72ad7a64b9f9c6cd7dff8d108db8bbe",
+      "public_sha256": "499d2f722bfdab916ce7708baad3ad378040c6d8e1573a4df2f98be4cf93f3fd"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-3-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "dcaf3fa1b3474bdc288a40d68dfb654ba5ccd437a8e39022e242aaa6fda9d7ca",
+      "public_sha256": "d291ab3ff47fc5c6caaacbf9a2a67b4d5bf506a9d918669eb97983d960985dcb"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-3-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "5e2b09c3145bf93cea77d26c7dbac5a31788527b44bd3ae935086c0c494fdc99",
+      "public_sha256": "9e2c02b49c00d58a8b8217154501aa048b474439df60fb882fd46337d985d1db"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-4-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "78cf1fdae0f86f47f28efb1b68332d45da70512383cd611d2a09551114b0cbf3",
+      "public_sha256": "d8eb0e0fa1e8b5e9a06e968ee41d2ab3743409ab0a9068b57dd90c1ad1fcc06f"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-4-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "cec67b687e83d3254ddc37c7ce686aa8b11f7d1b9f10d8dd63ef138416f47a4c",
+      "public_sha256": "456f96ad1223493199e2431e48da71b2728f2c533ea408cf754116b8a262a130"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-5-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "d3bc400d269d1649c2f6682b791c0cb5f9ad5c67096eb7c0d514aaf47f0e88b0",
+      "public_sha256": "93814c6a47088298c79aaaf42d5171f8f2eca0364f1a85bc58509ac35ee58a52"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-5-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "8f68e1ac569f200d066919e61c01d47fa1ea305580e9a211c6a9ca129b0d1544",
+      "public_sha256": "eab52be6964dcfccc6214db449eb7b33548bce090e8b6acea7d3d288000e8192"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-6-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "98e84a2cace968be061fb889096c4e46b642d27454d8f1703f8b4308d5136a58",
+      "public_sha256": "e4268f726fa338488fae613fb3de890c1635597478f0d7b9f1bebffe96ae71f3"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-6-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "31edf7ab99753a5e65434cdbda47fc4033a6c7a307375034d9b9cdbce4a2706d",
+      "public_sha256": "ee88e0757b3a35968d816548c4091696f8113fd753d17c5a89e8ac3381126a51"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-7-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "873e934a2948a97b5131365c2b983871746d47e562e4f54e00f2f9e72b12c6b7",
+      "public_sha256": "c8ba9ae04556409708096c08f410e000e82d230e913ab534921b05332b2e23bc"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-7-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "952bbe3af8135a36139fa23939d380544e231c99971003d7675e8544e2c79904",
+      "public_sha256": "b0822edd010063a657ab0a3f6b4bf78f1d4a51ace294dc35557d7f9aeeb22dc7"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-8-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "ed08cbaea7ced06c244c72b0dae83daf246fd15471142d86c50c91d582eca898",
+      "public_sha256": "107ac149b60cba033ce7c47316f75384573438d4d86b0ccf810111525ca5cf8b"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-8-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "313e9a1a249c86bc45b21dd35c9da6c6fe17df3721cc9b1c99480a090d56c37a",
+      "public_sha256": "3445ba4d2133bb953963658b1d4953d25a3127a340e4096f0213205f3b84a7c9"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-9-py4cl2.jsonl",
+      "rows": 5,
+      "original_sha256": "ee4830eeb12930dbe6655524db8c64b0897972b3a979d1f0a734ecfe668e9640",
+      "public_sha256": "d5a9476c2374a08d513525a3d5b4407b9a1e8145ccc24cf2afca485e48253440"
+    },
+    {
+      "file": "data/paired-30-shm-spin-vs-py4cl2/round-9-shm-spin.jsonl",
+      "rows": 5,
+      "original_sha256": "62d72e22e5d554d35d371bd8f5d6772df3f6cd05427d5d15bb18872cfedb97c1",
+      "public_sha256": "ca02fc410844b5bf5b65dcd1f4ba891281e4c028e019b2aa18185b9b6aa2a6bc"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-0-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "031075ec02d33182cc0c75d3d47e4651b0015ecab24a66a1eaf6c89b69b9a8f9",
+      "public_sha256": "f3a0066645fabddc92a531445bf6e0b1b9ace2d3cbc08df90c00415197457cce"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-0-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "a47d9b19e95919416021d820bd02b7d18581a97f20efbc698b1f2968f95a255f",
+      "public_sha256": "067286fc936f269930e9d1dedab9ae1e248fc61e75ab75870fd6a344980335f4"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-1-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "7c60ed8da008666e2e9e9e80b6612c4ba7d27291f588ca12087f7d55acb40c87",
+      "public_sha256": "4c656bc18423ba71f1dc2855fe5e9b056393e6e3b9b1972a01023354a255ee15"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-1-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "34be947be2e64d3ffda04753ec8cc83bca4bbb336fbdef50022bead31e8f032f",
+      "public_sha256": "685393d1febdf7d354d4a8119c0274bad7c65724e0d987e4de1809e492a5a098"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-10-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "a0ac45460ef8107bba350d2a345dc708dd8007cfa407241ef06a3d15b6fe3ba3",
+      "public_sha256": "9f1cdb91613fbe9a4531a4dac40105ee694beb1404571a56d85f16fff54367fe"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-10-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "b890fd19b946a1c89a5bfe73b1724ec0335b30b8fe0301b0a32ba7b0cd5361c8",
+      "public_sha256": "7d7606ff4366827d90b796ef7fb46fc5afcc46bca62fd39091f3bdd0c6efa2f1"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-11-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "a446c04dab84cb3ec65b56bb78a64a2c5a1144b2d6854ffb38cab46a4394419d",
+      "public_sha256": "5e8bd605c61b51c95f059414349691386c099e0d4ee5e130f62961d352a858ab"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-11-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "38a96be9f3ff29503ed0eb17e38a1a61408ef18c362cf1608657da49df4abeab",
+      "public_sha256": "01a0973ea6e1d7af3823478a72cf91c0f7393ee3f3055ce21ba06d4183ccb7a9"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-12-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "4f32feb9b5aadf1b8f207959b30e7d289fe9a2ad6c9a85cc5b10845211b1751d",
+      "public_sha256": "d7b02c1fb4047b7a47bd42ec810ff78b515793a7d0e0fa31d7c7ba4e3e54cabc"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-12-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "8f015d2f7f488a06e06e48c1f193c6f3d900e656ba966c4efaf80aecfea2137e",
+      "public_sha256": "95ba4cd32472195d2c4789cedf7a267a6732a07ce7f3953fd18b5119098d956b"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-13-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "ea818199a6db36222e3f6b10a5d17c45fecf749a7006b8b25c6c1d4360622f08",
+      "public_sha256": "8c0260e2251b1de6e7b5da733da68c86980a5598d06119ecdfbcd0f6d5cd8402"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-13-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "f8c2ffa3536beb16aa3f46a4f9ccfcb13c8b42d89784e5857c55674ea8d65b52",
+      "public_sha256": "3acf132f863e68e83936e3efa627e6c83829c93f23710a45938d728a769775c4"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-14-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "5a163aa92d12de49629bc90fea8fd6f0b3ddd7e6fa635a5e55c16d8e20ad2d42",
+      "public_sha256": "1ea26c6d78dbf68cdc6609adb9c49a1356a243b505a38d009488abe5d0e5fd8c"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-14-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "38581c7c390210715162c4b8d2f1526cb470e5ff0fdd95bc9333cf6e434e72b5",
+      "public_sha256": "a71c2b01903306a25f791da5e112c5e28cbfd960c66cdaa2fa451e7b784b95a8"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-15-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "cc44581bd317d09bab776d6f2e76a27502d7fdc320b8fb8c6b4cd83d0ccc9149",
+      "public_sha256": "124bcdca3703be218802455e826beee817c75b725bcb19c773eff0763a349e2a"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-15-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "69d1a4601456788237643f639753230ee65e4d2aca3ab191fb3fb44cde58f40a",
+      "public_sha256": "8c4a904ea42915579b5d6f7635b216642b4a6aa0ebe98ab6138ec4d4dda3e2a2"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-16-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "c99cd77d62d285d949ed900733fdd7b03e7ad5819748ef9d8151386c54aa1bb2",
+      "public_sha256": "926ec620cac71a259e80177c552ddf35da623bebd98146d75e2a1c964babdf60"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-16-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "e6bd192e2da03a683a8b3570b92850124cfcd190a52d881497f53c3b2d255535",
+      "public_sha256": "4267e6211a414ac20f05fea7ecddcf6ee80f24d01ebc00d9baa4343888b7eec5"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-17-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "637217f95218280b26549436e30b75b64afac19818659c4aa001bd25f8659598",
+      "public_sha256": "fbccececd2747d435636d2535395dd496dad230d1a0bb1de53813132b1e90599"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-17-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "6db166e14aa223050975e7d974c0e7912643021e2e48c83be695fd884f951f34",
+      "public_sha256": "d6a2be8753e0d3b0a6cb516cc173a934fa205ed765d7876b1c05b4e2cb6499c5"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-18-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "d639f0ecbe8e0bae8652acaf36ca7757a79c288297684d87a9376ab71ad5d820",
+      "public_sha256": "3ecbc55829c45dbdcebea729bba091a407bb5023b75ebba9079149da2a952a22"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-18-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "6990e4e904a2433676b22e2efb8be684ca3b0671e2596f7682ec6c18169d08ff",
+      "public_sha256": "db8902b1f66db78940ce6b7d28f57b1c3b8e6358243653e1c470ad74fd424609"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-19-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "d66752e0b3d53256b22d650c472bdea11f6bed50d7b383efbe31a3543a19a12d",
+      "public_sha256": "ac582d4daed809f22423f6c8d0865593c32338feb92354c55d0049567e46aa82"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-19-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "877b93d197641a9c56ffcaaa151f60a15ccae609647b3c12353194bbcae4c45d",
+      "public_sha256": "00c9ac22870fc2f850cfc2de8df644f62f7dbb8b6be45967863393e1d469e784"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-2-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "b15207db7dd00b8db862409484e885fc1836090ce19ea28e6f28ed3ec99e66dd",
+      "public_sha256": "0451b1ea6c3ca41e930d5a6d17aec860eb6c7f91ca72984f01390b5480cfff07"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-2-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "a269a84fe3682589660aa3e7464c64f893f04b80b652b5651f79692974a711af",
+      "public_sha256": "6b6556811d9005cdd48db68a070a382a954a63c0e60c2c5270c3dfc69d194f8d"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-20-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "0b2bec4fc0be680fba2afbe78b1675f9a64b2b6008d3d014b1ae4da5620e4c09",
+      "public_sha256": "4cab0ea99588ae4e4b35d22d091c085c1814719c825c183ed16a5635ae552f2c"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-20-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "0bcc667bda47c4eac28b19deb79a8160d02da4f7e6189b6a6dd377f2065b46a3",
+      "public_sha256": "53189c9a978583eb863821ee71d8d53772899823fd55d12d6fe7e5d66226fac4"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-21-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "776474a6bb5b21c0cfcd7d9140c634b989152cbd5c612437158493f1deebfdef",
+      "public_sha256": "d604e9b3360f9d8d4345db94b9021717165927e068763ca011c06074963cf70d"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-21-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "875244e5f130f07d5d3219baf21022e4c07bada1150f176f15c579125143b804",
+      "public_sha256": "7d57b2e0c9f7bcc5b3b64413c7083487ebe962909f9409d06376ca796b012ff1"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-22-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "2074f56c253340a91742db9323a5bddd6fbaa6944a191bf1255e95e1efc6c039",
+      "public_sha256": "a497477613e1dca86971806d9f6045b407847bdc85e91beeded90e02cc07d077"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-22-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "b6dc3969a7d6bdd2ccd52b2e8828bad9bf9659efd18e55a04bcb7aa488e56eb3",
+      "public_sha256": "068d01839bdbe987581d82b1383533dd88ea865991549ed59b4b08dfd64206b2"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-23-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "509510be7fce4ffbbf6de9bb9fb9fee8d3846319c2704f3f5a2c5e146c12c633",
+      "public_sha256": "30b7314c19ea051634733646ab5a9fe5b407d4d3019f3f0883e26ebca9015193"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-23-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "019f2d7ec8dde33701f78000284a251c168294f9ebb0e13fd1f39dede81a7b12",
+      "public_sha256": "0c9a664b7fbdca48007bf5a2aeadf3e0eeef1ef68010139d4ec656dff23a05c8"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-24-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "8fb33a4622e9fcf8768db470d1a3f3d9d1a650e889a628a6141900a640cf8ee4",
+      "public_sha256": "e42489ad484ef3d5ed71c29d6f9a04564af6f21c08d7be0d4bffeaee01f080bc"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-24-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "de4887aa24f75ac96a75183c5493a7490a3ac39e9be6c154a04d71f5b06be320",
+      "public_sha256": "0d7b5f3285a353bc8076ec50c9cc4fb477e741ab9f3267f2a51ab89034db8a42"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-25-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "cf3ed18fc433c9e55901fad33ee1dd6c66c7684ff3ef3bf253cf5076999a4dc1",
+      "public_sha256": "3b9b0a55e8ce357780555b2e02698e69d845cf5287a69b76a5d4a5eeeb38ca33"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-25-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "81e1e0dd7f214810df2d6ae22e3abac06c0c5c80cd00d4517c6b2d56eddef967",
+      "public_sha256": "5dd97a2fe9f1e72d34bbdbb815e6161852f9289379c6ef468d9e7f2751bed980"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-26-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "267fdec340c088772e0a52c818118e1022c6ca2e2848813273e93dd555497a3a",
+      "public_sha256": "fe3d8600d5cb2fe55de19083d76ffa205764938e3b3393cb222a600d35cda187"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-26-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "b8b3d5023801c704debbc492a48708a6ca971549fef3e80b189dd0ea963c7f91",
+      "public_sha256": "706f12d82bc35e658fce139652ecdfac3301f382195f34fbf25170affe1ca6ae"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-27-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "2da777bea95276a38f79ac25f2d4ee53b5f7fee6bf4fdbe5664c93a17e41bad6",
+      "public_sha256": "2d04c08d6c5eae123de35912cda3c8dafeeac512d248c9da3d40a1e3459cde17"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-27-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "e26be6d31f17f1b33ce886b3464468e2ccf8bff635cce8640b0b55b8ed11e429",
+      "public_sha256": "72a73b06c1649ac6f40c8af551a783dabb160fec1ce5b96351342ef223dec5be"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-28-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "61ac1c32ca42843801ac275a168a6011ff13b2e75b31cfff64dba007c5500065",
+      "public_sha256": "4b611bb6523d6255e232bd0d3ecc6257678cd2cc192428c68ef591a6f8503ce3"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-28-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "4aca9d595cc30075232596acaf2867e25f0dca43e7da2435952a9e3c82ec7a7f",
+      "public_sha256": "a99fb99069910bf1e3a96798afc17ac0ec928317c005b2e22496a04d85667fc3"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-29-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "4ecce376b233eff6022ac00d106bfadf0faea35e96d32b1009355a2d32374264",
+      "public_sha256": "59b413d0155ae7872243e26f53505adf83c51e59e495f91117d4d627617f4efa"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-29-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "80cb9745b524b45401effa0feff25becc9921f796c437ab876f1e3f3f543cb47",
+      "public_sha256": "6a28754a4af80ea5df13baa41c1558d61a1cc1b32287e62aed044d0e67fd9fdf"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-3-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "8df6784ced56a66a717e6c1648ca85279129384407a1a8ca83df94646eeb7255",
+      "public_sha256": "cf0e31d5b35a1449b47f15e2b23492c9db095d1939ca2d632dbf59ae723aec25"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-3-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "80568457a8ffefa1bcb5cc26061f3057d906cc2bad7e110e3316db2abfc90e16",
+      "public_sha256": "f67158506721072c33b675a53e1b98284389d291a04a710c216c0a5f6bd38837"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-4-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "f40c6c172143b1ae4e1ffae91bbcfb04bd807b1e12e7e1306d0e89050e57a080",
+      "public_sha256": "fddb796961333e0b1066e0d8a2705522e0cd3caecbb85d5c42b0c9ee561fd865"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-4-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "d91851b0219f3c985378bdc9e0ae11d322e5cf070a4dd5b5d54ef27015c092b9",
+      "public_sha256": "85a07bab37dcdffec55ca99eac478cd1a9ca20a806f320f93ab3e3f94abc0e01"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-5-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "3034271e9e4500ebc794d52e35d618821432698d24fa7f58ec43fb97c462ba4f",
+      "public_sha256": "8b9515f4d62d4d080def8e5de3e318076eb10e3e6ebb0276ac937e1a0f7f41aa"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-5-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "7f28361d0ad60dd8250437d609faeb8f6cd91ab587739fce363fc41840453a43",
+      "public_sha256": "c3e174308b5dac0fd338b8c4befa543a643f11a8ff5ab4ee22caf3bd2203c890"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-6-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "dcd699a06537949ad248bab1d643cb673d44cfe1b3b6c7beb16355aa2b1e5382",
+      "public_sha256": "204dece284ddf3fda37c67bdff215d0753240272fd960fe4fb97debb995af6bf"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-6-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "aa7b3b976747b67cf980868e67f5aac1b58755fb13713583787f1a1cc9b5bb81",
+      "public_sha256": "64002b59c28d5572827ca3752e7b8b8f4e23871a772ad6dfa705d059c5c12cdc"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-7-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "197275ca0c4c551c2786ea3e7e32138545021ae05e126587ea97772ae8c354cb",
+      "public_sha256": "bdffc519bb343d6dcadb2a0bfe1e9e3d41d7de2804473a3f783dba3461f48bac"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-7-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "ed3426d9a283c8351145b39945d61c3bf57130f79b180f26b63f02fe04f1d0aa",
+      "public_sha256": "eba6262367abfb3def75eecd7842b614c7e8f82b93e2bf0f4c9e51499bfaf543"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-8-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "87f25b94dd6516665cb6dc4476b3d497e5fa5fb99a907e8665389414c13d2f8a",
+      "public_sha256": "0b8b763f68b5173a9fed567c36f16968e8adc3f12512db2fff8b87a89b2e877a"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-8-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "114af4f4a3b79c4ced8720ba484220ff046b0bf8c9f9b0b265ed9f597a430aa6",
+      "public_sha256": "c9399aca3aae15b194ce9184bbf7f98c603327c3a78e330dadb2530fea21827c"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-9-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "3523e99c7e93563b414ec9ac42e2b7b9fc1c9563558ec43cdd1dffe382274354",
+      "public_sha256": "5ee2699588d9242aaf54d0cb277737d210f95bf9afad2fffa3b3c70621123062"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi/round-9-py4cl2-cffi.jsonl",
+      "rows": 5,
+      "original_sha256": "b053f6de3d295078e5a71d05dd1fc9c11935f2726eaaffd147e70378b228a704",
+      "public_sha256": "60288f4bcd0805387df0af13b8aacb75f19ba1fb08e25d2b10ef4039d06dd447"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-0-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "f70f4722bcd455382e0a285e1a3195c3e9722a9b70e05474656ee4002d44fd0d",
+      "public_sha256": "0ebaf4b3b50758a4e5f7efe6dcc9787ce5313872cde604e132e830b94b72ed32"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-0-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "0fc0a774eb7930ca7990bef23539ec693ff5ccfe12906094fc89b7fc33ee78cc",
+      "public_sha256": "d9c115aaa1508456ef6e2b1a22d469b7c2d0980aa3faad2905ec8c6878de19a5"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-1-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "da1c826c8947d440530d173769a32419f9bee88662a0b53b641ed50d0eda6e06",
+      "public_sha256": "9daab16e44ede47c0de59f82c3f11f382bd19e9da1ded279c1d65a1ed83afdf4"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-1-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "8b4a19cbfb3634e818dca9c55212846c4f2bc4a6e783793edc677eabe4553679",
+      "public_sha256": "dbacf8208eefbda4de73c7507241d0d525c49c7cef4836c51e7c34526dc2babc"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-10-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "5f81b8a5a07d1c779d6d4219340eec8e0a2671a16dda1e2b2b438b5d13cf1a24",
+      "public_sha256": "6e64e69e6a54a78eda79a0dec5698dc043c358a063c2d27c256a17a558319f29"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-10-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "4dcebca546199dc058389d6db6589c38558858fafaec1a3c322488726b9cd7c7",
+      "public_sha256": "3da6017eec1dc1a93fb65e887e87ce676c639db8957853e1aec6e13f1440cda6"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-11-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "3d70d6722fbc680ef1f500ec5ec043575dce459a36d6514a84af0f0f2b10369d",
+      "public_sha256": "5e708f7cb1a41c74dea08bfafb703f45f8b4da0b70a5d6f3412122cb85d3d340"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-11-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "a0e5b4991fe1a47417122056a8369aba371b318e9c953b60009bcd514939ce5c",
+      "public_sha256": "b029bab1137bf4866885eb337b338ab4c29c6d95aa3f266fd72ba1f801d57ff0"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-12-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "5219e78a795567a80578a9d3950693c8ad82e8fd0e8ecdbd89785e3af984090b",
+      "public_sha256": "08237221e485bdb48da458d5a3abd7623d349200bbdc23361a3f7252d4b2594b"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-12-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "c3b20a13f6ae672a835b1c542dd53c7d4f326eeb2ec023b1b676882f1293ce3c",
+      "public_sha256": "2ec3ae5d838ab5d40fb385f5e118fbab2ab2da2536506cc2d32e2dd82467dad9"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-13-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "db9e3711a8bf00dbac7ba0112679ed95822bfe1753bbf866560e2b381262efa6",
+      "public_sha256": "656710b3689d2c3b5e67e0cedfb5d1efd7cb0f1d90cdd6e134f4473d2d1dc3a3"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-13-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "09d4ece4695cce1111eae2dc04dcbc1d5299677c58ff8666431e4ae05e2f92fa",
+      "public_sha256": "828690607be5fbf5b6e430ec16452ab452751e5056a9648aeca4f6eb45a25649"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-14-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "d197db6ae8b1a26054d2678a010c9a24fd22eebb50791d4c4561350a0d929da3",
+      "public_sha256": "567be80a6c2a68f8712e69ad64eb10e1c1b8a7695ae1faa07b7e24e941ba3806"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-14-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "df7bc1679f77924a84f9bbde953edc2c6238abc652dfc6e70a2e674b60f641fc",
+      "public_sha256": "a56b9e47e77322bc0e5f6b8fa6844ab893e141d48059980e2afe73538824aa2f"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-15-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "9a724fa6c23a5a384f15c1edb9218ac6d7a5fa8b1016a32819722007d5d04a0e",
+      "public_sha256": "2411ccd383c7d2e3962f498a984474a0ba819ce417220b79fd3c3f975195e017"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-15-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "2fa30eb0a4432738a791628aca832b9f9a45793728cb5c6bc26cd599895d98b5",
+      "public_sha256": "ce5770aecf88d94758b02975a27dfe5c96f7b4ec4a7d7fc2e6ed8dbebefd5531"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-16-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "48985a06364e87546938bd2a222f651abe78b00384ee3a6d7734302001771abd",
+      "public_sha256": "85f4b98a77bc46b4174e716ebe20adbf66989c7603799137d5e9c6534b904672"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-16-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "56ba21789f72c1327f575c8ee1ce279368829ca473a2d39f8891f055fc460a84",
+      "public_sha256": "efed7cadc058222c104a88d071262e929538a755d5e63ac83e2660387db07167"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-17-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "dbd8d680d44e16430a6146de34b1db3c7edf05ba0400ac45226da56eea9c83e4",
+      "public_sha256": "4721ff6380e6084eb828863f078e67b8a558cefcc852c1e2361ef8c2cfcbb08a"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-17-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "09cbc28f59594009c5abf08d7f9865b53bb2ca2eb4efd62633f5a3d4939dec2d",
+      "public_sha256": "b82067239e0852f85bc0599d8a2dd746dcedf45cd8f0cb89e3e3043619f287ea"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-18-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "c6c705f120f5c77cdae3456d5bb7157b4ce1b75e8090fee9434c6f1ce69f6a2c",
+      "public_sha256": "711e085cc157737ff9b76ad9c8d79e165cc2c8678852ac232ee3247ac8dbb75e"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-18-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "a3114694d84551bbb24b055571e1da28f133edc3eea2531e995ff45f65233892",
+      "public_sha256": "65104916ca4544f044b0675d40c4e20ad0c4932574c0cae60a464589fcef18dc"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-19-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "233135874c29a20eae0145ac9fe0df65d7892e0a6d1b8fda39b4dce4e059bfba",
+      "public_sha256": "965544d3526a124d2f75c1314f9e6cc79a882c4ca114ed277fbfe9062d406fb5"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-19-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "2cc6a839022b3c4180c4038a0bfb71ea119bb00625b70b5fc92a1c271c58d74f",
+      "public_sha256": "f83b0dff54cf8e76ff22f18f342ce1243c8bb89becbb83478406a955056989cc"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-2-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "84d72498173c8206bea1ef5592347ab72b2f101af405dac93715c2ecd843e3d2",
+      "public_sha256": "10be0309a877b80fc4a7cab09fc73f1eaaa7b999e816850fb8b1c1c778bb04f6"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-2-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "10eec43f46102351a70e7731cc6412c5af17f3b9ee2a448bc517e39580dbc2a7",
+      "public_sha256": "b3b0115fff7ee0d07f4291ca1f476d6403f71dda50334e325641a857de0b9d60"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-20-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "5b359d2d8a7da8b8ae8758275f573336ae153cbe17468b5cef934fc7d85fbcad",
+      "public_sha256": "7d99ca3a214bc3cc9379fe86fd83407b07da732ca7a2354845bbfd4877c9a2a1"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-20-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "6f0147b1970018f39eec8a897b525d5f2197f5df0ba4e1292a109d0dd20d7a2e",
+      "public_sha256": "035c9822e4eece0568ef43bb49614a2924800e1188ba0aa8b095b033a959cef9"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-21-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "cc6a33c80b70525da00faacda84c46b52086e2a104f1f2ab09620e91d7b06513",
+      "public_sha256": "0ab9d676863a97c5aa574174c4b9117a50ccf67f8b640adbe6f84ecdaf9bbfac"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-21-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "1a33293a261b0f3a9d0f2d0a19975d03a14e2c9e61f91914f53e810174c33f06",
+      "public_sha256": "ff1ddf4804ffb041bdde9e179156ebb664e1cc853f25d9225c7ccc5ade0ef2b9"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-22-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "80003fbe606418e8863997d786579c198c7e45046d1fefcdeea5db19abde187e",
+      "public_sha256": "e01606d67daf8ae98f9d568a455d503695eb7da2736097b3e8684cd3234c2c91"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-22-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "8987dec53fc19dc0c741ec1299c5e699c7153fc18b29457575f1a9a016dbfa36",
+      "public_sha256": "14dce941f4a32989b124d4f5dcff920631a3beafa171f26642a0a3e30544489c"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-23-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "e53ec9fe783347d920d54aeecf17a52446160bf23d22ea7c721ea33304513055",
+      "public_sha256": "fbca063c58df42293a3043d360090d186595c5bed826702d465d9c55abc47a14"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-23-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "45c2d5339c0f9dcce510b7334e80ffe4e8941b6d241b17973319ca1b6dbf952b",
+      "public_sha256": "abe6819e9b0e86e8c3117ae88c51cc7702e3c9297e8eee25f602535383d6a6a5"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-24-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "ba98b4c620cbb1a153df64a09883337acc6fc4722b3883cfbda5d18a1775508e",
+      "public_sha256": "c1b6087a81f3bc25bfe7f4cdb9a664ff4eee318deec7aaf6915c4d6405bde893"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-24-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "c8d0e3e288682cb51649e84012e8310c890c4c46521c1358a4c7e949cae5802e",
+      "public_sha256": "96ec0dc4e2d03e184e9617cec648b6a6bf4260afde62c00337f12001d55ac588"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-25-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "62b17aa03f232494fb72282578b0088ed39a7ce777ec239a9b4ed385129d79a3",
+      "public_sha256": "f098d6ce7f807b597e25d58fae335b86c0a0d92e6d9188ebb10b85b9199957f9"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-25-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "619de108869f3d205f2b900957cca7d6196fc3706e88fa728c216ea144acf0f0",
+      "public_sha256": "828afb089d116b6081dac9edd528c2b7259c10fa4cae56ba4c6889d3e6d45291"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-26-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "ca90f79655cd41d42d69e1110b375c8c7d114d30724d8ce50f9c3189bd2fe66f",
+      "public_sha256": "12c0d24a3d4162c833e73279607c275bf2fc39bdf648840a0df341dbce80f205"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-26-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "51cee7c0fff647009866f9f813f737ff28716eb16fa62daae309bc1339492322",
+      "public_sha256": "a8c3058dc21870f1217e0a06a2f5f0f20952957a274fd7f9af42a5b8bd291650"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-27-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "008a40b319deffa34b66d4dfbf9112165ecb80f86900817a47d1d402461eb2c9",
+      "public_sha256": "1f6f93f6e40123290b599924c261ce62b008aa65902482c2764d06346f419b76"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-27-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "cfcdc75035f276e90ad7cf8a89a9f4bb29fc5399d4112a9a76c8b12bc97f0bf7",
+      "public_sha256": "25bca047ec081ec426c4355c75e350795b3206a4d9c8407f31202e57cb8e4eea"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-28-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "e5b9b9c81d073726c4d3d97577be0044a94f58fa3fb116b3b116a54137668ce5",
+      "public_sha256": "2efe2b4c158693bda4847f31a5e776e77e12a2df1f05bce72134e993a10bbc9b"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-28-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "6ec027e233f0e899108be454ea4fc5378fa5c467da24d7a513693a5e486d9feb",
+      "public_sha256": "bef3ee3da1d9dc2b031671fe378bab33e428d8d1db500a735935581b68f9e827"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-29-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "f3f5a7b207aacfe77ce79fcfe7f16c29431663839e346b583ee1d593f4a2248d",
+      "public_sha256": "dc835d5d019735074dfacaadf540edd514206852c0d36eeef220308680d2a477"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-29-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "baaec56eae8918610c3dbe3039a99daceebbcbff76fd0eeb2fd8dbb2b8b04d76",
+      "public_sha256": "da2326a0f028545521e9880389987d6fb1e220b8a9a058f1607bdff545024c68"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-3-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "19848b73d8b3d32ae52a99d23d3c0191471b625588acecb9efbb1d345e0b8539",
+      "public_sha256": "21b70f9822a3262d8d6af8cdc803e841a9bfec3407cc657ff8bc7493c38f5940"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-3-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "c30f5be72cd31ed40e0aad510ae0a8f34ce9e2aa7d3d02960c51d52621ff5f80",
+      "public_sha256": "74a871d3052d6beeb4a37957c4216a7fdfbb08f854997b08543730c1a282c823"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-4-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "a92c511c032c91df8bce03827b9b9135bb8c4d5d259021e9d3e48eca018be2ba",
+      "public_sha256": "dcc97071297123f35125c97e13cf6cc5c76040440d0d7faea4fb39c9715f0691"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-4-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "238a9a979ca28d0e46c00c743ce79568294d798e0ffedc982cef5332ad4a23c4",
+      "public_sha256": "a15cd14105128107ac26834fe0714315999981872c7c31059aa1c69ed542249c"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-5-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "ef086009e917385a0cd23bb52b211fe743975ec4e745bd8b995a77595048ceb0",
+      "public_sha256": "750a43fefa593e8feab0657e68a362bf4b76929141aa0c64088ecca259937a56"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-5-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "a64584525193ff8696be4442ef05d3015c1e21cd7398df1adbc00568f49aa1dd",
+      "public_sha256": "ca79adba7f350234923e4a5a545f26669ee39c237c11d2b191c4e92584418a57"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-6-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "a708fb126b117171ec55f0b694752affe2ea72249fe6bfd5c738c70ecd646dd0",
+      "public_sha256": "e9f4485149e2098b43c9e48d76f686dc9091e0093964444cd004106d32296753"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-6-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "d26e5e186fa3e5d7abbae7c3755c5d37616c6ff9f2a103f973f56c164df711aa",
+      "public_sha256": "bfabf4e62d7e22b6438481bc70c922cccb0e26ccbda381c53623b1842410f656"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-7-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "ce1395b6974f34c4e574753410f45199ce60d620525781657de8a4730a88428e",
+      "public_sha256": "c699f4d286aaf9b1c975a5a7e933b18983b39e389b4e7eb1dce9fb0ceb3a16f8"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-7-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "832a4feddd37f6cab56818c06eb4b3d70a976b8eac9a021ae4396d46dabe54db",
+      "public_sha256": "44195bfff7f88b1ee641d09361bbdc5b0f33fcf234e024cae6561fef8ae353bb"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-8-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "67a79d5949c05452f3affecc98c3541cf9b8bbca775286ef1d1839420a99b215",
+      "public_sha256": "89b723d9cf0cbbe9caedf89cbdd186446f3ba6a3334bc4c7920c3f0df58ddaa6"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-8-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "5f7b1c9cbcca4d45419832640c376f3163949e829540d31d08c134f24bfb4d8e",
+      "public_sha256": "eec36de31fa0ea6db2bfd8adc934afeeaa396ffeb57703dd7337db8b1680c4b7"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-9-embedded.jsonl",
+      "rows": 5,
+      "original_sha256": "2652904e771c5b589e91f4ad70c0fb469f584727519bac295b8fe958201df348",
+      "public_sha256": "044b84c7a74b7ad79ab41063a5fcc861ec6a76a03940743c883b0c31715e6867"
+    },
+    {
+      "file": "data/paired-30-embedded-vs-py4cl2-cffi-gil/round-9-py4cl2-cffi-gil.jsonl",
+      "rows": 5,
+      "original_sha256": "e74eca5601c66d20eb816f3f16ad53676170877f5ccfbf659b024d85bf4d148e",
+      "public_sha256": "584610f0087628589b9656038195e016bb7ba9e14fb6493f60d884ac546ce0e8"
+    },
+    {
+      "file": "data/upstream-authorized-1/embedded/results.jsonl",
+      "rows": 1,
+      "original_sha256": "05370d5010f5ace05267dadc3acafe00bb5b8a6478057047b278238980495404",
+      "public_sha256": "2c22285a0275f5b8539a1111a647aae159054f4e60165b681547a69c047daec3"
+    },
+    {
+      "file": "data/upstream-authorized-1/py4cl2/results.jsonl",
+      "rows": 3,
+      "original_sha256": "80ebf163cf3a4a69c26eba12568af290827321fdbef3f02c019f0c8eb8883ad2",
+      "public_sha256": "5aa2e0144c0d8a45644037ec1c3ce9ce9a1c7963276e1b9e185473880de92926"
+    },
+    {
+      "file": "data/upstream-authorized-1/py4cl2-cffi/results.jsonl",
+      "rows": 5,
+      "original_sha256": "f02f94f4809aa09beff9abc9c078827828a60fbf9d667bea60b5183acbb12908",
+      "public_sha256": "713193eb2b878773a6e1c8e1dfb1fb8553344ad016f6a3702ac8c81c3276794a"
+    },
+    {
+      "file": "data/upstream-authorized-1/py4cl2-cffi-gil/results.jsonl",
+      "rows": 5,
+      "original_sha256": "efc477933530cf71ee2175bab6fefa497445d86c8aea7d75448e7acc87b6d614",
+      "public_sha256": "efe6b00923f34557465abc69f80e8a7ff18599369e7500d153fc523f1fb565b5"
+    },
+    {
+      "file": "data/upstream-authorized-1/shm-hybrid/results.jsonl",
+      "rows": 1,
+      "original_sha256": "225bd5876e204ff798ff29302420952d400f52d2a6c2a23548549a96cff561bc",
+      "public_sha256": "0c52314c11e81388c09a6681c1d4e7cc01b3e785a3a50364d08ea48be19e2848"
+    },
+    {
+      "file": "data/upstream-authorized-1/shm-sem/results.jsonl",
+      "rows": 1,
+      "original_sha256": "c47946a547f2aafea0dbcbc7ca6672ce79945ea1203318dee54b143ec6d55a20",
+      "public_sha256": "22de3d0f42a36df97aff575d1ae9459bb1907903323dc5c0fa7d85f25afe1c84"
+    },
+    {
+      "file": "data/upstream-authorized-1/shm-spin/results.jsonl",
+      "rows": 1,
+      "original_sha256": "b2b490c8125fb1f886ddfa94d9a93f2c1fe5b6722fb98c02ade65d5c174b4359",
+      "public_sha256": "a153f618168e3cd515720a80648a2e00129beb8c090c501ad785ae0fdba335a0"
+    },
+    {
+      "file": "data/upstream-authorized-1/socket/results.jsonl",
+      "rows": 1,
+      "original_sha256": "d55c0b447698450c22ed5a63c1ca092f93380a08304b153919a2ab1262784c3c",
+      "public_sha256": "90cfedc6c6cc667e96fdb1b0fb5f95140b83a46964195819cef229fef98d516a"
+    },
+    {
+      "file": "data/upstream-million-authorized-1/py4cl2-cffi/results.jsonl",
+      "rows": 5,
+      "original_sha256": "ceb885bcda28d14f78284549c0a8b0d68c02b4071767ec7ea572006b85f6f8b0",
+      "public_sha256": "115584b21486773cca36686d98806ee5fa7926beeac4b1ba1ee9312e850317bf"
+    },
+    {
+      "file": "data/upstream-million-authorized-1/py4cl2-cffi-gil/results.jsonl",
+      "rows": 5,
+      "original_sha256": "66ac1a2ee4a4dd2b9ec6404b6543b72bb0d4bd9542303ff3486883332dc22fba",
+      "public_sha256": "58c487e0d174d5df33899b43d6b3b262caafb49239b76e626fd15766e33d28b3"
+    },
+    {
+      "file": "data/baseline-exact-str-authorized-1/py4cl2/results.jsonl",
+      "rows": 1,
+      "original_sha256": "b91668a75432c954a4da9344159a8e0de2b9acbe79d54f76db5e048f30ac31bf",
+      "public_sha256": "74dfcd1987e6a92a1bf7f710f60f1958340fd126b2b8eb83a20c179f95258f71"
+    },
+    {
+      "file": "data/baseline-exact-str-authorized-1/py4cl2-cffi/results.jsonl",
+      "rows": 2,
+      "original_sha256": "63392bde1b0dec550878dfa6b4ea03de180613b08384ac7ddfc64c25f1ce99ec",
+      "public_sha256": "a92cf5c1ba08ca6d8a133ff2a0d96975673800eed2221f1e7ca2110e170b4565"
+    },
+    {
+      "file": "data/baseline-exact-str-authorized-1/py4cl2-cffi-gil/results.jsonl",
+      "rows": 2,
+      "original_sha256": "db13a7237b0021ed69ba5c91242785d4ab98b412939c6125cca8269b5cde5e6b",
+      "public_sha256": "2ef374b1218f6104a929d396d16cbe1800746817e2b0a39155d52dc23b166125"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "scope": "Fresh preparation from all 20 verified source archives, then cold compilation/loading and two balanced pairs per comparison. Small validation only; not replacement performance evidence.",
+  "all_passed": true,
+  "processes": 8,
+  "measurements": 24,
+  "checks": [
+    {
+      "comparison": "spin",
+      "pairs": 2,
+      "operations_per_workload": 100,
+      "cpus": [
+        0,
+        1
+      ],
+      "supervisor_exit_code": 0,
+      "measurements": 12,
+      "all_results_correct": true,
+      "source_commit": "c6194d51682cd951a5533207eb0648a3756ac286",
+      "manifest_sha256": "633366ccf04dc4a288f5c555371e368cbc70fd0ff93d0360546d84725c94d2d1",
+      "raw_files": [
+        {
+          "file": "data/reproduction-check/spin/round-0-py4cl2.jsonl",
+          "original_sha256": "5b519b649def1a0c68a6cb8b90e1af5f061c77f6ff94643ea38dcd72791b4d8d",
+          "public_sha256": "30a456f19b6e2f7f039bd66ce7d464b2312fed509d4dd7765a779b1fb106ccea"
+        },
+        {
+          "file": "data/reproduction-check/spin/round-0-shm-spin.jsonl",
+          "original_sha256": "466dbbb231fbd087f9293fe42aa41aafa18507bf81accfcae615cdf1db5d1172",
+          "public_sha256": "e263270f79200fcca606da00530cef4aeda067d8384590cb7d65299a672bb72a"
+        },
+        {
+          "file": "data/reproduction-check/spin/round-1-shm-spin.jsonl",
+          "original_sha256": "4dc27615e2a63755fb35cac33631e4d38e91bb66eaf8db345ed4b2b44d893465",
+          "public_sha256": "8de464f671c2f9084d594e9b9fa9d366b0c1ce2be0d99596b9f979fbbab7f3ee"
+        },
+        {
+          "file": "data/reproduction-check/spin/round-1-py4cl2.jsonl",
+          "original_sha256": "2261ebf3f760074209d44cc45a827c222f741a93af7346793e550cc4489bde71",
+          "public_sha256": "55c0160cf8c8b3bd5470b35a21336de3d3f533245f3f2119a533bb61b20dc246"
+        }
+      ],
+      "public_manifest": "data/reproduction-check/spin/manifest.json"
+    },
+    {
+      "comparison": "embedded",
+      "pairs": 2,
+      "operations_per_workload": 100,
+      "cpus": [
+        0,
+        1
+      ],
+      "supervisor_exit_code": 0,
+      "measurements": 12,
+      "all_results_correct": true,
+      "source_commit": "c6194d51682cd951a5533207eb0648a3756ac286",
+      "manifest_sha256": "cef9308003f208e3209d8136a13a3269dae0a0fad4aee6b7eed936879b47ddcc",
+      "raw_files": [
+        {
+          "file": "data/reproduction-check/embedded/round-0-py4cl2-cffi.jsonl",
+          "original_sha256": "c000a99f6c3f632df9c6d0be608931b3db88836ddc0653874e5c35478c9e9810",
+          "public_sha256": "3176bd9560d9771c57e3ad7a9e69ebc553a217103b4f5a8c23cb7ec619f8e5fa"
+        },
+        {
+          "file": "data/reproduction-check/embedded/round-0-embedded.jsonl",
+          "original_sha256": "7e089188d19ebe45420aa488add9861c181d046eadd8fb6f6e3ecdca25dd1515",
+          "public_sha256": "5b811fa3f86adc822ec16746eb209dc28598925e5ce1a73804ba3523eaafbe39"
+        },
+        {
+          "file": "data/reproduction-check/embedded/round-1-embedded.jsonl",
+          "original_sha256": "61a02b7e4a13d6e8f3609b56ab2e6075d30c9acb669fe50b26e1c0903ca6b23f",
+          "public_sha256": "1b0ca35f8969a5837fc646423c3a7a580522fb0c7df70dba57dd285a14c6d166"
+        },
+        {
+          "file": "data/reproduction-check/embedded/round-1-py4cl2-cffi.jsonl",
+          "original_sha256": "9f7d5f7a3e1e8fa2e5104ec196dfd07b618a0e3117d07af56fefa6bbeeeb265e",
+          "public_sha256": "f3fe9f5b9e4d5c2824364f61868f200b4aec2904073bbe04eb596b726a2f8c95"
+        }
+      ],
+      "public_manifest": "data/reproduction-check/embedded/manifest.json"
+    }
+  ],
+  "preparation_guard": "Missing approval digest rejected before effects; new destination required.",
+  "original_attempts": "Earlier unsuccessful preparation/execution receipts retained separately; no UNKNOWN request replay."
+}

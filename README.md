@@ -43,3 +43,5 @@ You can also test individual modules:
 ```
 
 Tests write reports to `test-results/` and never install packages or download assets.
+
+[Reproducible performance experiments](experiments/2026-12-26-performance/README.md)

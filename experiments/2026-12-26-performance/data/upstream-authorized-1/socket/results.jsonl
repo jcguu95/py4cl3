@@ -1,0 +1,1 @@
+{"backend":"socket","workload":"upstream/builtin-str","status":"PASS","operations":10000,"wall_s":4.997131736,"self_cpu_s":0.342761,"worker_cpu_s":4.73,"cpu_s":5.072761,"rss_bytes":120680448,"throughput":2001.147964132839,"result":"9999"}

@@ -1,0 +1,34 @@
+{
+  "source_sha256": "ccc5e16b3aaa7208f8fb6bafdeea3bc64782120a1b6e7905984288be10e0764b",
+  "verification": "Recomputed all metrics and intervals from sanitized committed raw JSONL. Exact numerical equality to original reports; no backend execution.",
+  "comparisons": [
+    {
+      "candidate": "socket",
+      "baseline": "py4cl2",
+      "bootstrap_resamples": 10000,
+      "recomputed_comparison_metrics_identical": true,
+      "independent_pairs": 30
+    },
+    {
+      "candidate": "shm-spin",
+      "baseline": "py4cl2",
+      "bootstrap_resamples": 10000,
+      "recomputed_comparison_metrics_identical": true,
+      "independent_pairs": 30
+    },
+    {
+      "candidate": "embedded",
+      "baseline": "py4cl2-cffi",
+      "bootstrap_resamples": 10000,
+      "recomputed_comparison_metrics_identical": true,
+      "independent_pairs": 30
+    },
+    {
+      "candidate": "embedded",
+      "baseline": "py4cl2-cffi-gil",
+      "bootstrap_resamples": 10000,
+      "recomputed_comparison_metrics_identical": true,
+      "independent_pairs": 30
+    }
+  ]
+}

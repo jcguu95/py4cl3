@@ -1,0 +1,246 @@
+{
+  "order": [
+    [
+      "shm-spin",
+      "shm-sem",
+      "shm-hybrid",
+      "embedded",
+      "socket"
+    ],
+    [
+      "socket",
+      "shm-sem",
+      "embedded",
+      "shm-spin",
+      "shm-hybrid"
+    ],
+    [
+      "socket",
+      "shm-hybrid",
+      "shm-sem",
+      "shm-spin",
+      "embedded"
+    ]
+  ],
+  "source_sha256": {
+    "common-lisp/frontends.lisp": "0ec7fd235ff348a640c53d282b1b5e3d0fb1da8ea3dc0f5cd5f8eb65089e2cb1",
+    "common-lisp/py4c.lisp": "46f27824823aca51cbb8c31e7f24f6a57311b85faa1c3565f3505cd2352f9fd6",
+    "common-lisp/py4cl3.lisp": "1986c8a918cf5a632ab67c2fed84b190970490daad1553d60467eeda2595ef54",
+    "common-lisp/run-tests.lisp": "113c56da6b6c495eb83e276e248e6d69de413b04ce0ee0191fc5c4399ceeb7e6",
+    "common-lisp/scenario-driver.lisp": "2e79c2732a6f304f3b9f2a287b04cdb9b8018546204426d57ca81055c6439ca3",
+    "common-lisp/timeout-probe.lisp": "3de581e03544315642bf5dbbd6ef9f33d63f4aee4159a41f6901db7cbe353472",
+    "common-lisp/worker.lisp": "c18fc191558f8480a971567f0af0f904157195850fd5645c1c333a04ffd4c02f",
+    "conformance/__init__.py": "f13effdf163d0f4532fe197da99ac6433f7a60bbf87c02c02dc8db5e57b9d9d9",
+    "conformance/benchmark_contract.py": "0e07e509b87435a22710edab1124349a6339da33e259db1e78ff181086d4dc88",
+    "conformance/catalog.py": "0b2adeff704dd08d452a32f587c08e1d3ead6682c9ec436b7aeedf01130f12f7",
+    "conformance/component_catalog.py": "a9908f5062cac932ba8dee499b40d009fa95c9618945127a30923ca190b0f27e",
+    "conformance/component_plans.py": "d7705bbe33abd8a763d12fcce6264d73b928a5e4a6ad6face85cccbe43fef763",
+    "conformance/component_subject.py": "4b73bb68dfa44651147e7b93a7044fb3d6a5e628ab9f26624aebbec78daf7575",
+    "conformance/components.py": "70d3bb6e491bf61f2d77b3bb539e35e77c5c927145e0f7e0933d8f5ab8bd0442",
+    "conformance/export_manifest.py": "e5deef7c1b1bca5f0659a6e818e911bc07968e49bf72a7f3cb698da1f47c8607",
+    "conformance/hostile_catalog.py": "9824c0e941344d68e7469d5c9d115a150a0e4e9de8e107d538fd310ef66dc84e",
+    "conformance/integration_fixtures.py": "5873bdd309f1c929e36fc578542f1626f36ad7f400149e79218f20ca84d1d253",
+    "conformance/integration_runner.py": "965b6549b95c40c7c3450ff8d832666a1342cfd2305159c5e382bf466a03846a",
+    "conformance/integration_subject.py": "5c7c7cf6d91fba54787391210fd09fe61167873ae928068cf149f858a4221956",
+    "conformance/integration_worker.py": "71f517e35a7a103f6ae8d9aede24a78986ac662561719ed0017c0b41cdda24ea",
+    "conformance/interface_catalog.py": "911e984b44300cf8272d0221b77d4e76ab0da4846703fc9341ae1d2f3e599cf9",
+    "conformance/interface_contract.py": "b5f8902a05cd448fc3b2471846a4fe463329f3219f6c6269badfa66f0ee465fd",
+    "conformance/interface_python_fixture.py": "8a96682de460c6f395a155c090057ad5041765bf8a9386bbf32fa002832d39bc",
+    "conformance/interface_reader.lisp": "195af900d989e8dce11f31669acea2af3659af965311181ba639449e96f51d11",
+    "conformance/interface_runner.py": "c1b59b47a9718965b45517af5bc0efc4a3b03a4584dcc2e8063c25881f9d9864",
+    "conformance/next_catalog.py": "c92c8d194077930ee89d2ab611561d8ff791320a2713251b4a533c367f35699c",
+    "conformance/next_fixtures.py": "8dfda82532f5a15db77ee687060cafdc2f1d7413edb7b8058b7ca9458bb30652",
+    "conformance/next_runner.py": "d3d2eb9a4ce7793640a4b89d6fb6984612f155fd2cad179e4dab84cdef290410",
+    "conformance/plan_all.py": "282b0cec269ccb6d0632326dc0a883e4d134294a08e931c6493184c8d13d1956",
+    "conformance/run_components.py": "15593151042fabbd25ca886d3fd023444df9573a09c8c82e935de07ac14b59c5",
+    "conformance/run_integration.py": "c3e88fa41baa1bcead10202ed52be3ab83c94ac4611a27c062fc325bd080f68e",
+    "conformance/run_legacy.py": "3c4c32b474e14a5b081be4909de92a4027e188817beadd46cb442458c5a12446",
+    "conformance/run_shm_stress.py": "5466d40f2272e5af0b0b946b7acc851f683d909246baf6f2fc1ff65b031c4d57",
+    "conformance/runner.py": "d94d71e1bd5f2b845b3511359d22fbf36160c8256cda367091f31db562b601a5",
+    "conformance/scenario_reader.lisp": "a508e11f4e3e3369918374149782c2135910934d9a059463cda26259996cacc0",
+    "conformance/scenario_subject.py": "a659b45d692b377c215e83c9e792684b235c34051d67816c1116bbfc4757f432",
+    "conformance/scenarios.py": "a92fe13deaecae1160ae5be3eacb73ad8abfd8b01658188936cd2b33af26570e",
+    "conformance/test_application_runtime.py": "43c511b5be3b08c1afa9c9364d06d94b745d5a2b7e5acdae7bf94d7dd0b2f5ae",
+    "conformance/test_benchmark_contract.py": "e43600bea063c5808c10757e06d0c5d51e78cda45cdb6ea14f2d0099b55c7b9e",
+    "conformance/test_common_lisp.py": "fa6e91571a5c0b2aeeb5b740d112930b6ce03cdc192931af692596891eee6aa2",
+    "conformance/test_components.py": "5f9c0b89889615a79e37b7fa04f75e2575a56e762fc9673264409cd938d7d439",
+    "conformance/test_harness.py": "26d9c06c031583eaf56a8a2bffbbe8ec31c72e77f8e9b3489c513731d5c79f10",
+    "conformance/test_hostile.py": "4beae58b265c0a05730a8e45d66a6d4f125d09b64c4ca7bc974c8d059536381a",
+    "conformance/test_implementation.py": "81ee916fcaac701311e4a5e0f40de52b8394eb632a41e3ff2c625c50fa05196a",
+    "conformance/test_integration.py": "904055403de13505cfdb86e5731fb5b13accdf4521085901de2801455a4d93ad",
+    "conformance/test_interface.py": "7d215ae3abe506b7d6743d401f0cbe03ebda8011330efcb350387a4401cb2e11",
+    "conformance/test_next.py": "bd97181a303528a283feb7abf159f056ed02d21cb76cdfe643cdc0a359a0748a",
+    "conformance/test_prerequisites.py": "1349880f398d91622325a90179061fff1484d34e840aa9cd5cca53fd4ec5218d",
+    "conformance/test_scenarios.py": "2360f9cf695b68d89513bef368c2c5cdac0901df4514ad8b5b4337e211686f16",
+    "conformance/test_setup.py": "322c8f0f5bb86a620b0f30a451ae22d42e76870d88dc5479695c9f973e224235",
+    "performance/run.py": "f24c4bf2dd2bf4d47f5c6a91870cb704f3e1650e4d52dc36b661e7dc39272571",
+    "performance/subject.lisp": "5887631d1cddab5eafe77f16c3a635b3c452b552553a8336c9d11c1d5de1bb7f",
+    "performance/workloads.py": "72d20b15b0f47906a178629e9641dd7bbd2b0d026c73085e05f8c4b2d0666d77",
+    "py4c_components/__init__.py": "a064134726040351070b7d16229866c4b9db3d4881b2c91c3d16f11673b9aa14",
+    "py4c_components/allocator.py": "19024ff7dcaae0522d25e7b847faa19c3e6f4f91c7289296f666908f5b2f740b",
+    "py4c_components/buffers.py": "244c4a30903c1df56f44d7a0787520131e588668e3f1a70409446be5d811e65a",
+    "py4c_components/codec.py": "b0163e63a34eebde0954035984292a312d96f0bb074baedc5af2013961a6ac4b",
+    "py4c_components/composition.py": "774f87fb15810f0b28104a7523df68abed2c3c2e211e4ae6bfbdf0cafe04773e",
+    "py4c_components/contract.py": "9fa0a109e5c340c6cf3457356d4dca3dc71dde8fca950f7dd0db7e0169ebc92f",
+    "py4c_components/endpoint.py": "28f23733f23a235ae3b8ab860c369898397684478fa9d922f62abaf0b91e3115",
+    "py4c_components/gc_policy.py": "cd0a9732559cbc078b74c0e1daf240f7fe053f6d011eab26834def604025952f",
+    "py4c_components/ownership.py": "4bc328ea7b0e99ad28ebdedff50afab958900325f98dc4a277902cef36a64928",
+    "py4c_components/runtime_python.py": "e19dc4c8dec00c8bc673024381bb208666d473a5d1780783e60ef0e5fa6736cc",
+    "py4c_components/transport.py": "89c6df9e599eda9e9db87a199aadf908be2077b349db7650e6570b89b96ed587",
+    "py4cl3/__init__.py": "2a8ace801fe225e1ec61eddf3ff26c9bd6faacdfa5d84adcfd808a829094bbf3",
+    "py4cl3/fixtures.py": "82f6f44cb1f247cd56980fc5d690c123debf1746e518191f343f6583208749ea",
+    "py4cl3/libraries.py": "82bb80782dfc4d418216442f05a9dd01a4d1002eab34405969fe2d06ad68de2a",
+    "py4cl3/owner.py": "b1f4e5c1761aa5bc2e2ea689396ca5fa39be5c4e1560c130347cf66a0759397c",
+    "py4cl3/owner_worker.py": "42ddf4374579987377b15e443a118a3aa357a87bf81b8c7820ed70c07f35f133",
+    "py4cl3/prerequisites.py": "8e869e83f5d8bf747ff3bd71b782e96970d3ca97bc348ae4710040cd3a7920e7",
+    "py4cl3/setup.py": "031842704f07d38f6f8fc2ef6a3cc430a3f853c6e42a8494e99237f7ff3d0bbf",
+    "scenarios/duckdb-parquet-query.lisp": "7f8e21e24976af1e1e86fc0fa5f6b7b071839e17f27cb3293453fb2cdb3eac9b",
+    "scenarios/katago-position-analysis.lisp": "40a6b0a7fa4c2a887fabc75c1f62ce5794fd1e5e7046c603896ff8dd1a92ee8a",
+    "scenarios/matrix-room-history.lisp": "092adac8190a46b5ec57217732e7bd222d6c231b2df1446329a7b48215714c0d",
+    "scenarios/ml-experiment-spec.lisp": "bd0bfe191add0a0c719328745fb970085eda23b7a2d1c135452577a3d2b57e9d",
+    "scenarios/ml-fit-predict.lisp": "24fabf9dfb47a4a4fafbec5da0677e62afeaf099c1f78814685b8e954fe5817b",
+    "scenarios/numpy-linear-solve.lisp": "ae3ac3583b6aee6d79d7058614ca4b053a78478f3fa06240a0ef7f17f4533643",
+    "scenarios/pandas-query.lisp": "7c7d8d6dbebc73907024b991dca38d917944e083b1d60f5d1e3abd4cd51ada7c",
+    "scenarios/pdf-page-text.lisp": "a8894faa0994f548eddb07b36092fa3cf79fb7c4492b1a6c4fce4e4ac3da6fa7",
+    "scenarios/qt-cl-state.lisp": "75307ed4093b7c401d625cbc03665dedbd750872ff8df76c0d6b891b1cbb09ac",
+    "scenarios/seaborn-summary-chart.lisp": "6d65b952a0ff9a464e63fafb6bc36999763d5725e99234a9897355d5b785b0f8",
+    "scenarios/text-embedding-nearest.lisp": "e726a9b1c905668a03246adf869cccb1cc7974eff596fb0a576ba7235d0f87a6"
+  },
+  "arguments": {
+    "backends": [
+      "embedded",
+      "socket",
+      "shm-sem",
+      "shm-spin",
+      "shm-hybrid"
+    ],
+    "rounds": 3,
+    "samples": 10,
+    "small_n": 1000,
+    "sizes": "1024,16384,131072",
+    "timeout": 1200
+  },
+  "attempts": [
+    {
+      "round": 0,
+      "backend": "shm-spin",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 67.21100854873657,
+      "jsonl": "round-0-shm-spin.jsonl"
+    },
+    {
+      "round": 0,
+      "backend": "shm-sem",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 111.19893193244934,
+      "jsonl": "round-0-shm-sem.jsonl"
+    },
+    {
+      "round": 0,
+      "backend": "shm-hybrid",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 110.63486671447754,
+      "jsonl": "round-0-shm-hybrid.jsonl"
+    },
+    {
+      "round": 0,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 67.1053683757782,
+      "jsonl": "round-0-embedded.jsonl"
+    },
+    {
+      "round": 0,
+      "backend": "socket",
+      "exit_code": 1,
+      "status": "completed",
+      "elapsed_s": 48.46507906913757,
+      "jsonl": "round-0-socket.jsonl"
+    },
+    {
+      "round": 1,
+      "backend": "socket",
+      "exit_code": 1,
+      "status": "completed",
+      "elapsed_s": 49.72733736038208,
+      "jsonl": "round-1-socket.jsonl"
+    },
+    {
+      "round": 1,
+      "backend": "shm-sem",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 111.50994110107422,
+      "jsonl": "round-1-shm-sem.jsonl"
+    },
+    {
+      "round": 1,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 68.14376997947693,
+      "jsonl": "round-1-embedded.jsonl"
+    },
+    {
+      "round": 1,
+      "backend": "shm-spin",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 64.28586912155151,
+      "jsonl": "round-1-shm-spin.jsonl"
+    },
+    {
+      "round": 1,
+      "backend": "shm-hybrid",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 111.4306218624115,
+      "jsonl": "round-1-shm-hybrid.jsonl"
+    },
+    {
+      "round": 2,
+      "backend": "socket",
+      "exit_code": 1,
+      "status": "completed",
+      "elapsed_s": 48.809300661087036,
+      "jsonl": "round-2-socket.jsonl"
+    },
+    {
+      "round": 2,
+      "backend": "shm-hybrid",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 110.94907236099243,
+      "jsonl": "round-2-shm-hybrid.jsonl"
+    },
+    {
+      "round": 2,
+      "backend": "shm-sem",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 116.66138982772827,
+      "jsonl": "round-2-shm-sem.jsonl"
+    },
+    {
+      "round": 2,
+      "backend": "shm-spin",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 74.33281779289246,
+      "jsonl": "round-2-shm-spin.jsonl"
+    },
+    {
+      "round": 2,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "completed",
+      "elapsed_s": 78.2824923992157,
+      "jsonl": "round-2-embedded.jsonl"
+    }
+  ],
+  "started_at_utc_minus_6": "2026-12-26T19:31:27.185132-06:00"
+}

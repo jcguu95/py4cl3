@@ -1,0 +1,7 @@
+{
+  "backend": "shm-hybrid",
+  "exit_code": 1,
+  "heap_exhausted": true,
+  "numeric_array_timing_available": false,
+  "private_log_sha256": "6012fda80b4a4ecda466c9738913f29d424dee8c54bce09289aae7f7fd8b1082"
+}

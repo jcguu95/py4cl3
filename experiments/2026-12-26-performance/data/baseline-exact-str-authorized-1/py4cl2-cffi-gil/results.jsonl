@@ -1,0 +1,2 @@
+{"backend":"py4cl2-cffi-gil","workload":"upstream-exact/builtin-str","status":"PASS","operations":1000000,"wall_s":0.974412963,"self_cpu_s":0.974746,"worker_cpu_s":0.0,"cpu_s":0.974746,"throughput":1026258.9250878018,"timed_body":"dotimes: funcall only; verification outside timing"}
+{"backend":"py4cl2-cffi-gil","workload":"upstream-exact/pystr-corrected","status":"PASS","operations":1000000,"wall_s":0.474104023,"self_cpu_s":0.474242,"worker_cpu_s":0.0,"cpu_s":0.474242,"throughput":2109241.751783237,"timed_body":"dotimes: funcall only; verification outside timing"}

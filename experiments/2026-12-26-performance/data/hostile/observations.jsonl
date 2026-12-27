@@ -1,0 +1,114 @@
+{"case":"array","dtype":"float64","elements":2727,"status":"PASS","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2727,"status":"PASS","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":2727,"status":"PASS","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":2727,"status":"PASS","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":2727,"status":"PASS","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":2727,"status":"PASS","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2727,"status":"PASS","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2727,"status":"PASS","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":2727,"status":"PASS","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":2727,"status":"PASS","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":2727,"status":"PASS","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":2727,"status":"PASS","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2727,"status":"PASS","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2727,"status":"PASS","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":2727,"status":"PASS","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":2727,"status":"PASS","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":2727,"status":"PASS","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":2727,"status":"PASS","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2727,"status":"PASS","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2727,"status":"PASS","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":2727,"status":"PASS","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":2727,"status":"PASS","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float32","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":2727,"status":"PASS","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":2727,"status":"PASS","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"int64","elements":131072,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2727,"status":"PASS","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2727,"status":"PASS","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":2728,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":16384,"error":"ProtocolError: invalid protocol","status":"ERROR","strided":true,"observation_phase":"hostile-first"}
+{"case":"array","dtype":"float64","elements":131072,"error":"Unknown outcome for request <redacted>; no replay (Timeout occurred after 25 seconds.)","request":31,"status":"UNKNOWN","strided":false,"observation_phase":"hostile-first"}
+{"case":"array","error":"Unknown outcome for request <redacted>; no replay (Timeout occurred after 25 seconds.)","profile":"socket","status":"FATAL","observation_phase":"hostile-first"}
+{"after":65,"before":1,"case":"registry","closed-sessions":64,"status":"PASS","observation_phase":"hostile-first"}
+{"case":"trace","entries":1003,"reachable-handle-result":42,"requests":1000,"status":"PASS","observation_phase":"hostile-first"}
+{"case":"trace","entries":1003,"reachable-handle-result":42,"requests":1000,"status":"PASS","observation_phase":"hostile-first"}
+{"case":"trace","entries":1003,"reachable-handle-result":42,"requests":1000,"status":"PASS","observation_phase":"hostile-first"}
+{"case":"trace","entries":1003,"reachable-handle-result":42,"requests":1000,"status":"PASS","observation_phase":"hostile-first"}
+{"case":"trace","entries":1003,"reachable-handle-result":42,"requests":1000,"status":"PASS","observation_phase":"hostile-first"}
+{"case":"wait","status":"PASS","observation_phase":"hostile-first"}
+{"case":"wait","status":"PASS","observation_phase":"hostile-first"}
+{"case":"wait","status":"PASS","observation_phase":"hostile-harness-check"}
+{"case":"wait","status":"PASS","observation_phase":"hostile-harness-check"}

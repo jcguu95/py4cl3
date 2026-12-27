@@ -1,0 +1,7 @@
+{
+  "backend": "shm-spin",
+  "exit_code": 1,
+  "heap_exhausted": true,
+  "numeric_array_timing_available": false,
+  "private_log_sha256": "9f06159e0a2737fe302de8772df701941a50ebda6689d11d2780e36604b504cd"
+}
