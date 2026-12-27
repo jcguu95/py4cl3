@@ -17,5 +17,7 @@
     "conformance/embedded_native_fixtures.py": "8194e07025d21b1a8ee5b60fddbd02c432c041b5bc89056fcdca7bf50abe4edb"
   },
   "upstream_supervisor_sha256": "59611805a46915b22320f53dbe2538a8f0401e87ff5ad08f86ebfab82928b443",
-  "upstream_supervisor_note": "Preserved unchanged supervisor source; archived in the result commit after execution. Timed upstream.lisp and bridge files were already committed and hash-checked before each process."
+  "upstream_supervisor_note": "Preserved unchanged supervisor source; archived in the result commit after execution. Timed upstream.lisp and bridge files were already committed and hash-checked before each process.",
+  "post_measurement_compatibility_commit": "820e3d56201c541fe2c10adb83eaad686bfc9442",
+  "post_measurement_compatibility_note": "Functional dtype fix checked separately; primary performance source remains measurement_commit."
 }

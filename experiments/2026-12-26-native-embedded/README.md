@@ -25,7 +25,7 @@ The original million-element float32 add → sum case now returns the correct 4,
 
 The embedded backend uses CPython APIs for argument/result conversion, cached callable invocation, attributes, indexing and Python exceptions. Session-owned references keep proxies alive; release and close decref them. Diagnostic traces store bounded metadata. Typed float32/float64/int64/complex buffers copy into Python-owned storage, and explicit array returns copy through the buffer protocol with shape/dtype/stride handling. Typed CL arrays are NumPy arrays in native dispatch; ordinary sequences remain lists/tuples. This is an explicit-copy path, not CL-heap zero-copy.
 
-All source files were fixed at `d9a19517a653b7514bd4b5e3213fc06d2a578e92` before these performance measurements. [Source hashes](source-revisions.json) and [raw observations](raw-data-manifest.json) identify what ran. The old result folder is unchanged.
+All source files were fixed at `d9a19517a653b7514bd4b5e3213fc06d2a578e92` before these performance measurements. [Source hashes](source-revisions.json) and [raw observations](raw-data-manifest.json) identify what ran. The old result folder is unchanged. A later [compatibility patch](compatibility.json) at `820e3d56201c541fe2c10adb83eaad686bfc9442` preserves float16/non-native-endian numeric copies, empty/scalar arrays and safe precision errors. Its native contracts were verified separately; the performance table still measures d9a1951.
 
 ## Reproduce
 

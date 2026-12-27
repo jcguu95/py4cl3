@@ -173,3 +173,13 @@ Only private paths, process IDs and logs were removed; metrics, checked outputs,
 source hashes and order are retained. Preserve this folder and the older JSON
 baseline unchanged. Future optimizations should have a new source commit and
 new results.
+
+## Later dtype compatibility patch
+
+The performance measurements above remain at d9a1951. For the later functional
+patch only, checkout `820e3d56201c541fe2c10adb83eaad686bfc9442` after finishing
+any measurements. Run the native CL entrypoint again in a new attempt, and run
+`conformance/native_no_wire_contract.lisp` in a fresh SBCL process. The supplemental
+guards also cover float16, endian conversion, complex, empty and scalar arrays.
+[compatibility.json](compatibility.json) identifies the accepted source bytes.
+No performance measurements are claimed for that later patch.
