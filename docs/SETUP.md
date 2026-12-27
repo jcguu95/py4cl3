@@ -70,4 +70,16 @@ For a different trusted Python/SBCL installation, configure them explicitly:
 assets with `PY4CL3_ASSET_TEXT_EMBEDDING_MODEL`, `PY4CL3_ASSET_KATAGO`,
 `PY4CL3_ASSET_KATAGO_MODEL` and `PY4CL3_ASSET_KATAGO_ANALYSIS_CFG`.
 
+## ASDF loading
+
+With the repository in ASDF's source registry, load the library with
+`(asdf:load-system "py4cl3")`. This currently requires SBCL on Linux.
+Loading the library starts no Python session and installs no dependencies.
+Python and application dependencies are needed when you use those facilities;
+the setup instructions above describe them.
+
+Load the test entrypoints with `(asdf:load-system "py4cl3/tests")`, then use
+`(py4cl3.tests:run-all)` or `(asdf:test-system "py4cl3")` to run the tests
+explicitly. Missing prerequisites produce an error; tests do not install them.
+
 Contribution aided by Muse Spark, Codex, and Claude.
