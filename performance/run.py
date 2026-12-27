@@ -59,12 +59,17 @@ def main():
             (out/'manifest.json').write_text(json.dumps(manifest,indent=2))
             print('END', stem, code, status, attempt['elapsed_s'], flush=True)
     summarize(out)
+    report=json.loads((out/'summary.json').read_text())
+    if report['failures'] or report['attempt_failures']: sys.exit(1)
 
 def summarize(out):
     rows=[]
     for f in sorted(out.glob('round-*.jsonl')):
+        sample_index=None
         for line in f.read_text().splitlines():
             row=json.loads(line); row['attempt']=f.stem
+            if row.get('workload') == 'sample': sample_index=row['index']
+            row['sample_index']=sample_index
             rows.append(row)
     groups={}
     for row in rows:
@@ -75,11 +80,17 @@ def summarize(out):
         result.append({'backend':backend,'workload':workload,'samples':len(rs),
             'independent_sessions':len({r['attempt'] for r in rs}),
             'median_us_per_op':statistics.median(r['wall_s']/r['operations']*1e6 for r in rs),
+            'mean_us_per_op':statistics.mean(r['wall_s']/r['operations']*1e6 for r in rs),
+            'median_p50_us':statistics.median(r['p50_s']*1e6 for r in rs),
+            'median_p95_us':statistics.median(r['p95_s']*1e6 for r in rs),
             'median_cpu_us_per_op':statistics.median(r['cpu_s']/r['operations']*1e6 for r in rs),
             'median_p99_us':statistics.median(r['p99_s']*1e6 for r in rs),
             'max_rss_bytes':max(r['rss_bytes'] for r in rs)})
     failures=[r for r in rows if r.get('status') in ('ERROR','UNKNOWN')]
-    (out/'summary.json').write_text(json.dumps({'measurements':result,'failures':failures},indent=2))
+    manifest=json.loads((out/'manifest.json').read_text())
+    attempts=manifest['attempts']
+    attempt_failures=[a for a in attempts if a.get('exit_code') != 0 or a.get('status') != 'completed' or not (out/a['jsonl']).exists()]
+    (out/'summary.json').write_text(json.dumps({'measurements':result,'failures':failures,'attempt_failures':attempt_failures},indent=2))
     print('SUMMARY',len(result),'groups',len(failures),'failures',flush=True)
 
 if __name__=='__main__': main()

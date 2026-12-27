@@ -48,7 +48,9 @@
  (let ((fn (lookup name)))
   (cond
    #+bench-py4cl2 ((equal *backend* "py4cl2") (apply #'py4cl2:pycall fn args))
-   #+bench-cffi ((search "py4cl2-cffi" *backend*) (apply #'py4cl2-cffi:pycall fn args))
+   #+bench-cffi ((search "py4cl2-cffi" *backend*)
+    (sb-int:with-float-traps-masked (:invalid :divide-by-zero :overflow)
+      (apply #'py4cl2-cffi:pycall fn args)))
    (t (apply #'py:call fn args)))))
 (defun remote (name &rest args)
  (cond
