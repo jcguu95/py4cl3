@@ -35,3 +35,11 @@ Use `SBCL`, `PY4CL3_PYTHON`, and `PY4CL3_LIBPYTHON` to select existing tools.
 `PY4CL3_NATIVE_RECEIPTS` chooses a new receipt directory. Its source hashes,
 command, process ID, raw log and per-contract observations make each attempt
 reviewable. The test refuses to reuse an existing observations file.
+
+The supplemental `conformance/native_no_wire_contract.lisp` also forbids both
+CL/Python JSON and source eval while checking complex buffers, circular CL lists,
+empty/scalar arrays, float16 and non-native-endian numeric arrays. Numeric formats
+without a native CL storage representation preserve values through a direct
+Python-object copy into a general CL array; there is no JSON fallback. Extended
+precision formats that cannot be converted safely signal an error instead of
+recursing or silently reducing precision.
