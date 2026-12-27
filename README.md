@@ -42,6 +42,4 @@ You can also test individual modules:
 (py4cl3.tests:run-application :matrix :mode :shm :waiting :hybrid)
 ```
 
-Tests write reports to `test-results/` and never install packages or download assets.
-
 **Performance** On the tested Linux x86-64 host, py4cl3 embedded was faster than py4cl2-cffi, including its GIL-held mode, across all 44 reported timing metrics. Each comparison used 30 fresh-process pairs; all individual, unadjusted 95% bootstrap intervals favored py4cl3. [Methods, environment and reproduction](performance.md).
