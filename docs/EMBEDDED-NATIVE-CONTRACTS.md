@@ -43,3 +43,37 @@ without a native CL storage representation preserve values through a direct
 Python-object copy into a general CL array; there is no JSON fallback. Extended
 precision formats that cannot be converted safely signal an error instead of
 recursing or silently reducing precision.
+
+Embedded deadlines use one periodic monitor per session; ordinary calls do not
+create, schedule, or cancel timers. Expiry marks the current request token; at a safe boundary the request becomes
+UNKNOWN, and the
+session refuses further requests or automatic replay. Completed requests disarm
+the deadline; Python exceptions remain recoverable.
+
+A deadline does not safely preempt arbitrary Python or extension code. The monitor
+can record expiry while a native call runs, but the caller reports UNKNOWN after
+CPython returns to a safe boundary. Lisp interrupts are deferred while native
+references and GIL ownership are active: unwinding through a Python function that
+has temporarily released the GIL can corrupt CPython. A permanently blocked native
+call can therefore keep its calling thread blocked. Use a process backend when
+process isolation and termination are required.
+
+`conformance/embedded_deadline_contract.lisp` verifies timer-free normal requests,
+expiry without replay, isolation between sessions, and disarming after success or
+Python exceptions. It runs through the default regression suite.
+
+Direct calls share the request sequence, deadline, bounded trace and exception
+handling of other native operations. Keyword caches retain at most 256 entries.
+Primitive results avoid cycle-table allocation. Unicode uses a direct wide-character
+copy when CPython reports four-byte wchar_t; the UTF-8 path remains available.
+
+Within one call, repeated references to the same CL numeric array share one
+Python-owned input array. Across calls, retained Python arrays keep their original
+storage. A session reuses an owned buffer only when CPython's reference count shows
+that the pool is its sole owner. The pool retains at most four buffers, each at
+most 16 MiB; closing a session releases its pool references. Retained Python objects
+still own their buffers. The alias and buffer-pool contracts run in the default suite.
+
+The internal diagnostic trace is a 256-entry metadata ring. Entries are overwritten
+and reused; copy metadata when retaining a diagnostic snapshot. Request deadline
+tokens remain distinct objects so a late monitor cannot expire a later request.

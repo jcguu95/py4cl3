@@ -4,14 +4,8 @@
 (defvar *backend* (sb-ext:posix-getenv "PY4CL3_BENCH_BACKEND"))
 (defvar *output* (sb-ext:posix-getenv "PY4CL3_BENCH_OUTPUT"))
 
-(sb-alien:define-alien-routine ("clock_gettime" bench-clock) sb-alien:int
- (clock sb-alien:int)
- (value (* (sb-alien:struct bench-timespec (seconds sb-alien:long) (nanos sb-alien:long)))))
-(defun now-ns ()
- (sb-alien:with-alien ((value (sb-alien:struct bench-timespec (seconds sb-alien:long) (nanos sb-alien:long))))
-  (unless (zerop (bench-clock 1 (sb-alien:addr value))) (error "clock_gettime failed"))
-  (+ (* (sb-alien:slot value 'seconds) 1000000000) (sb-alien:slot value 'nanos))))
-
+(load (merge-pathnames "clock.lisp" *load-truename*))
+(defun now-ns () (benchmark-time 1))
 
 (sb-alien:define-alien-routine ("clock_getcpuclockid" bench-process-clock-id) sb-alien:int
  (pid sb-alien:int) (clock (* sb-alien:int)))
@@ -22,9 +16,7 @@
     (sb-alien:with-alien ((value sb-alien:int))
      (unless (zerop (bench-process-clock-id pid (sb-alien:addr value))) (error "Cannot inspect participant CPU"))
      value)))))
-  (sb-alien:with-alien ((value (sb-alien:struct bench-timespec (seconds sb-alien:long) (nanos sb-alien:long))))
-   (unless (zerop (bench-clock clock (sb-alien:addr value))) (error "Cannot read participant CPU"))
-   (+ (sb-alien:slot value 'seconds) (/ (sb-alien:slot value 'nanos) 1000000000d0)))))
+  (/ (benchmark-time clock) 1000000000d0)))
 
 (defvar *session* nil)
 (defvar *worker-pid* nil)

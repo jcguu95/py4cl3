@@ -1,0 +1,13 @@
+(load "common-lisp/py4cl3.lisp")
+(let* ((s (py:start-session :mode :embedded)) (py::*session* s))
+ (py::with-native-gil
+  (py::with-native-ref (pointer (py::native-new-string "1234"))
+   (dotimes (i 100) (assert (string= "1234" (py::native-text pointer))))
+   (sb-ext:gc :full t)
+   (let ((before (sb-ext:get-bytes-consed)))
+    (dotimes (i 10000) (assert (string= "1234" (py::native-text pointer))))
+    (let ((bytes (- (sb-ext:get-bytes-consed) before)))
+     (format t "ASCII bytes/operation: ~F~%" (/ bytes 10000d0))
+     (assert (< bytes (* 48 10000)))))))
+ (py:close-session s))
+(format t "PASS allocation-bounded-exact-ascii-result~%")
