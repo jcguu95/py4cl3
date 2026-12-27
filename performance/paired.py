@@ -33,7 +33,7 @@ def main():
                PYTHONHASHSEED='0', OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1', MKL_NUM_THREADS='1',
                NUMEXPR_NUM_THREADS='1', TOKENIZERS_PARALLELISM='false', HF_HUB_OFFLINE='1', TRANSFORMERS_OFFLINE='1')
     sources = ['performance/subject.lisp','performance/workloads.py','performance/paired.py','performance/analyze.py',
-               'common-lisp/py4cl3.lisp','common-lisp/py4c.lisp','py4cl3/owner.py','py4cl3/owner_worker.py']
+               'common-lisp/py4cl3.lisp','common-lisp/embedded-native.lisp','common-lisp/py4c.lisp','py4cl3/owner.py','py4cl3/owner_worker.py']
     hashes = {f:hashlib.sha256((repo/f).read_bytes()).hexdigest() for f in sources}
     orders = [[a.candidate,a.baseline] for _ in range(a.pairs//2)] + [[a.baseline,a.candidate] for _ in range(a.pairs//2)]
     random.Random(20261226).shuffle(orders)

@@ -21,7 +21,7 @@
         (when (sb-ext:process-alive-p process) (sb-ext:process-kill process 15))
         (sb-ext:process-wait process) (sb-ext:process-close process)))))
 (defparameter *regression-tests*
-  '("conformance.test_prerequisites" "conformance.test_setup" "conformance.test_application_runtime" "conformance.test_scenarios" "conformance.test_interface" "conformance.test_next"
+  '("conformance.test_embedded_native" "conformance.test_prerequisites" "conformance.test_setup" "conformance.test_application_runtime" "conformance.test_scenarios" "conformance.test_interface" "conformance.test_next"
     "conformance.test_benchmark_contract" "conformance.test_components" "conformance.test_harness"
     "conformance.test_hostile" "conformance.test_implementation"
     "conformance.test_integration.DirectFlowTests" "conformance.test_integration.ProcessFlowTests"

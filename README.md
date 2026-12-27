@@ -34,6 +34,7 @@ You can also test individual modules:
 - Core: Contract, Endpoint, Ownership, Buffers, Codec, Transport, Runtime Adapter and GC Policy.
 - Applications: NumPy, PDF, pandas, Seaborn, KataGo, Qt WebEngine, DuckDB, Matrix, Text embedding and ML.
 - Modes: socket, embedded CPython, and SHM with semaphore, spin or hybrid waiting.
+- [Native embedded contracts](docs/EMBEDDED-NATIVE-CONTRACTS.md): direct objects, arrays, exceptions and lifetime.
 
 ```lisp
 (py4cl3.tests:run-component :codec)

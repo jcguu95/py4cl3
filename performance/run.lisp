@@ -1,5 +1,5 @@
 (require :asdf)
-(defpackage :py4cl3.benchmarks (:use :cl) (:export :run-all :run-candidates :run-hostile))
+(defpackage :py4cl3.benchmarks (:use :cl) (:export :run-all :run-candidates :run-hostile :run-embedded-native))
 (in-package :py4cl3.benchmarks)
 (defparameter *root* (truename (merge-pathnames "../" (make-pathname :name nil :type nil :defaults *load-truename*))))
 (defun run-all (&key output (python (or (uiop:getenv "PY4CL3_PYTHON") "python3"))
@@ -27,3 +27,7 @@
  (uiop:run-program (list python "-m" "unittest" "-v" "conformance.test_performance_regressions")
   :directory *root* :output *standard-output* :error-output *error-output*))
 
+
+(defun run-embedded-native (&key (python (or (uiop:getenv "PY4CL3_PYTHON") "python3")))
+ (uiop:run-program (list python "-m" "unittest" "-v" "conformance.test_embedded_native")
+  :directory *root* :output *standard-output* :error-output *error-output*))
