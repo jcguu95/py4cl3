@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "python_version": "3.9.25",
+  "platform": "Linux x86_64",
+  "quicklisp_distribution": "2026-12-26",
+  "artifacts": [
+    {
+      "name": "alexandria",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/alexandria/2026-11-29/alexandria-20261129-git.tgz",
+      "size": 57314,
+      "sha256": "e909ca857b196db3348d1d86f3ea26b108123dba110af6bc65935a592760a2a7"
+    },
+    {
+      "name": "babel",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/babel/2026-01-01/babel-20260101-git.tgz",
+      "size": 327844,
+      "sha256": "e30d399fdcdf6f540ba28185fb6d9e3ebb4219c1df314d861ef3ed26be38d08d"
+    },
+    {
+      "name": "bordeaux-threads",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/bordeaux-threads/2024-10-12/bordeaux-threads-v0.9.4.tgz",
+      "size": 3063105,
+      "sha256": "7646fe243a5f12274e7d3296b03b178c12c21d03f8eab4805147d6f1ecac3024"
+    },
+    {
+      "name": "cffi",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/cffi/2026-12-26/cffi-20261226-git.tgz",
+      "size": 305702,
+      "sha256": "1c24fc86f592ed17a43c9fc562cabe2496cf50ad7ad3e7861b304aa1f1243734"
+    },
+    {
+      "name": "cl-json",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/cl-json/2022-07-07/cl-json-20220707-git.tgz",
+      "size": 65728,
+      "sha256": "2b6fa6cf583868a3cb511a12c6e9eb0b9a5fdf97df12a7c147805818456b33ee"
+    },
+    {
+      "name": "cl-ppcre",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/cl-ppcre/2025-06-22/cl-ppcre-20250622-git.tgz",
+      "size": 157615,
+      "sha256": "a9d6a9ca9eb862283f6079856629c8b19254f108fcde065d61f280e7c2c6ec39"
+    },
+    {
+      "name": "closer-mop",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/closer-mop/2026-12-26/closer-mop-20261226-git.tgz",
+      "size": 23866,
+      "sha256": "43d16134ed528e6eb1108e2fe2773d33614202e8f50b9f6a5c3839b0f0b78e44"
+    },
+    {
+      "name": "documentation-utils",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/documentation-utils/2026-12-26/documentation-utils-20261226-git.tgz",
+      "size": 10641,
+      "sha256": "84b283851cac877c76cd84984b7867ca699e7f1e5b7186a234a7e6033f187cc0"
+    },
+    {
+      "name": "float-features",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/float-features/2026-12-26/float-features-20261226-git.tgz",
+      "size": 13198,
+      "sha256": "7e082bca1f27428cabc716b46f661bf6e346d70d9dadf3fcb952a0e1973bf7cf"
+    },
+    {
+      "name": "global-vars",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/global-vars/2026-11-29/global-vars-20261129-git.tgz",
+      "size": 3399,
+      "sha256": "bd45f881a87cfdb174a0941843cfd7e659439020c161dca52838eaef2915c5b7"
+    },
+    {
+      "name": "ieee-floats",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/ieee-floats/2022-02-20/ieee-floats-20220220-git.tgz",
+      "size": 5274,
+      "sha256": "6dd5d358fd1ea800f96a9a4b59895aa7b438a17e1c12e834e49605938c7b5145"
+    },
+    {
+      "name": "iterate",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/iterate/2026-01-01/iterate-release-d27d7ff4-git.tgz",
+      "size": 441541,
+      "sha256": "f3215e4bcfe6156bfe565b2a15ff432dd5257cb2fd90549cbe385fe425a0a669"
+    },
+    {
+      "name": "numpy-file-format",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/numpy-file-format/2023-10-21/numpy-file-format-20231021-git.tgz",
+      "size": 5147,
+      "sha256": "7f0ece038724ffa556f42177fede3caf593973db5c24f0a9b21f6a6424437c6e"
+    },
+    {
+      "name": "optima",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/optima/2015-07-09/optima-20150709-git.tgz",
+      "size": 20345,
+      "sha256": "acc12418bedcf6de1ff8da0785a4cad3e76d2c17343d2a85e21835d16dc61e6f"
+    },
+    {
+      "name": "parse-number",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/parse-number/2024-10-12/parse-number-v1.8.tgz",
+      "size": 6214,
+      "sha256": "447ce4e78ed1a368a7eabad0caa2e70f08e4d5606f2554b4edbd86934a873dfb"
+    },
+    {
+      "name": "trivial-features",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/trivial-features/2026-12-26/trivial-features-20261226-git.tgz",
+      "size": 11744,
+      "sha256": "795fafb4d8ad0cb8da4a4e6524fdb29ad46cf6cd3372d88b865bbf8922b4b239"
+    },
+    {
+      "name": "trivial-garbage",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/trivial-garbage/2026-12-26/trivial-garbage-20261226-git.tgz",
+      "size": 11398,
+      "sha256": "063e28b9181d73d71d05671a08efd68294e869b05c9db3e71f3faa3f221c3c14"
+    },
+    {
+      "name": "trivial-indent",
+      "kind": "dependency",
+      "url": "https://beta.quicklisp.org/archive/trivial-indent/2026-12-26/trivial-indent-20261226-git.tgz",
+      "size": 6828,
+      "sha256": "22cbcfe7a335792e14c4ca3e72a4b607f26310513a96a89794d1a38b40f7e971"
+    },
+    {
+      "name": "py4cl2",
+      "kind": "baseline",
+      "url": "https://api.github.com/repos/digikar99/py4cl2/tarball/bc495041b490163537df7c8112dbad20cfc40fbe",
+      "size": 880888,
+      "sha256": "64b295526ba542122a6627b8522f9a57a206a227268c2cbe4a212c8a0f26e57e",
+      "commit": "bc495041b490163537df7c8112dbad20cfc40fbe"
+    },
+    {
+      "name": "py4cl2-cffi",
+      "kind": "baseline",
+      "url": "https://api.github.com/repos/digikar99/py4cl2-cffi/tarball/f5c1f0c0792c5fe127a8b58cfa6632540e3d9416",
+      "size": 83384,
+      "sha256": "929cb4c21c9b1fd4d1ec0a23c829a7ce6ddaa4fb51339f7c450b814ea924667f",
+      "commit": "f5c1f0c0792c5fe127a8b58cfa6632540e3d9416"
+    }
+  ],
+  "manual_headers": {
+    "publisher": "Python Software Foundation / Python/cpython",
+    "url": "https://api.github.com/repos/Python/cpython/tarball/v3.9.25",
+    "tag": "v3.9.25",
+    "sha256": "750c5da6ab703912fa6558f011cecf681422177daf0cfc1909978974bf7d9237",
+    "downloaded_by_helper": false
+  }
+}
