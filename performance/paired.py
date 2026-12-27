@@ -26,7 +26,7 @@ def main():
         if not cpus <= os.sched_getaffinity(0): p.error('Requested CPU affinity is unavailable')
         os.sched_setaffinity(0, cpus)
     env = dict(os.environ, PY4CL3_PYTHON=os.path.abspath(a.python), PYTHONPATH=str(repo),
-               PY4CL3_BENCH_SCOPE='small', PY4CL3_BENCH_SAMPLES='1',
+               PY4CL3_BENCH_SCOPE='small', PY4CL3_BENCH_RECORD_LATENCIES='1', PY4CL3_BENCH_SAMPLES='1',
                PY4CL3_BENCH_SMALL_N=str(a.operations), PY4CL3_BENCH_SIZES='(1024)',
                PY4CL3_BENCH_BASELINES=str(pathlib.Path(a.baseline_root).resolve())+'/',
                PY4CL3_BENCH_DEPENDENCIES=str(pathlib.Path(a.dependency_root).resolve())+'/',

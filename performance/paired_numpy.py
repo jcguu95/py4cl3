@@ -39,7 +39,7 @@ def main():
    (out/'manifest.json').write_text(json.dumps(m,indent=2));print(stem,[(r['workload'],r['wall_s']/30*1000) for r in arrays],flush=True)
  (derived/'manifest.json').write_text(json.dumps(m,indent=2))
  import analyze
- analyze.METRICS={k:v for k,v in analyze.METRICS.items() if k!='p99_s'}
+ analyze.METRICS={k:v for k,v in analyze.METRICS.items() if k in ('wall_s_per_op','cpu_s_per_op')}
  report=analyze.analyze([derived],a.baseline,'embedded',10000)
  report['method']='30 verified timed operations per variant after3verified warmups; balanced randomized fresh-process pairs. p99 not measured. Raw float-result formatting preserved; numeric4M equivalence validated before canonical analysis formatting.'
  (out/'comparison.json').write_text(json.dumps(report,indent=2))

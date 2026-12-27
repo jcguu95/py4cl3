@@ -5,6 +5,9 @@ METRICS = {
     'wall_s_per_op': lambda r: r['wall_s'] / r['operations'],
     'cpu_s_per_op': lambda r: r['cpu_s'] / r['operations'],
     'p99_s': lambda r: r['p99_s'],
+    'p1_s': lambda r: r['p1_s'],
+    'p50_s': lambda r: r['p50_s'],
+    'mean_call_s': lambda r: r['mean_call_s'],
 }
 
 

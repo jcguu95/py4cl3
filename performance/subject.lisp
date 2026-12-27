@@ -82,6 +82,14 @@
 (defun percentile (v p)
  (let ((a (sort (copy-seq v) #'<)))
   (aref a (min (1- (length a)) (max 0 (1- (ceiling (* (length a) p))))))))
+(defun record-latencies (label latencies)
+ ;; Persist raw integer nanoseconds only after wall and CPU clocks are stopped.
+ ;; Paired small-call workloads use filenames without directory separators.
+ (when (equal (sb-ext:posix-getenv "PY4CL3_BENCH_RECORD_LATENCIES") "1")
+  (with-open-file (s (concatenate 'string *output* "."
+                      (substitute #\_ #\/ label) ".latencies-ns")
+                    :direction :output :if-exists :error :if-does-not-exist :create)
+   (loop for value across latencies do (format s "~D~%" (round (* value 1000000000d0)))))))
 (defun measure-body (label n fn expected)
  (let* ((latencies (make-array n :element-type 'double-float))
         (worker-before (cpu-rss *worker-pid*)) (cpu-start (get-internal-run-time))
@@ -96,10 +104,12 @@
          (worker-cpu (- (cpu-rss *worker-pid*) worker-before)))
    (emit "backend" *backend* "workload" label "status" "PASS" "operations" n
     "wall_s" wall "cpu_s" (+ self-cpu worker-cpu) "self_cpu_s" self-cpu "worker_cpu_s" worker-cpu
-    "p50_s" (percentile latencies .5d0) "p95_s" (percentile latencies .95d0)
+    "mean_call_s" (/ (reduce #'+ latencies) n)
+    "p1_s" (percentile latencies .01d0) "p50_s" (percentile latencies .5d0) "p95_s" (percentile latencies .95d0)
     "p99_s" (percentile latencies .99d0) "throughput" (/ n wall)
     "rss_bytes" (+ (nth-value 1 (cpu-rss (sb-posix:getpid))) (nth-value 1 (cpu-rss *worker-pid*)))
-    "result" (princ-to-string last)))))
+    "result" (princ-to-string last))
+   (record-latencies label latencies))))
 (defun measure (label n fn expected &optional keep-trace)
  (when (and *session* (not keep-trace)) (setf (py::session-trace *session*) nil))
  (cond
