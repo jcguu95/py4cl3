@@ -75,3 +75,5 @@ Run the benchmarks from the repository root in Common Lisp:
 Each output directory is a new attempt. Preserve failed or UNKNOWN attempts;
 never overwrite or retry their requests. See the performance README for the
 workloads, current limitations, source snapshots, and interpretation of results.
+
+The generated GCC shim selects an existing native compiler. It bypasses compiler-cache wrappers such as ccache to avoid recursion through the generated PATH. Pass `--gcc /path/to/native/gcc` to select a specific compiler.

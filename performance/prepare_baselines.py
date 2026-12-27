@@ -74,6 +74,27 @@ def tool(value, name):
     result=shutil.which(value)
     if result is None: raise ValueError('Install '+name+' and put it in PATH, or pass its existing path')
     return Path(os.path.abspath(result))
+def native_compiler(value):
+    chosen = tool(value, 'GCC')
+    def native(path):
+        target = path.resolve()
+        if target.name in ('ccache', 'sccache'):
+            return False
+        try:
+            with target.open('rb') as stream:
+                return stream.read(4) == b'\x7fELF'
+        except OSError:
+            return False
+    if native(chosen):
+        return chosen
+    # Upstream invokes the name gcc. Wrapping ccache under that same name can
+    # recurse through our generated PATH; select an existing native compiler.
+    for directory in os.environ.get('PATH', '').split(os.pathsep):
+        candidate = Path(directory or '.') / 'gcc'
+        if candidate.is_file() and os.access(candidate, os.X_OK) and native(candidate):
+            return Path(os.path.abspath(candidate))
+    raise ValueError('Pass --gcc with an existing native GCC executable; compiler-cache wrappers are not supported')
+
 def safe_path(path):
     # Pinned upstream uses whitespace-splitting configuration and unquoted executable names.
     # Quote all generated shell code, and reject names upstream cannot safely represent.
@@ -103,7 +124,7 @@ def main():
     dest=Path(os.path.abspath(a.dest))
     if dest.exists(): p.error('Destination exists; refusing to modify existing preparation')
     safe_path(dest)
-    python=tool(a.python,'Python');sbcl=tool(a.sbcl,'SBCL');gcc=tool(a.gcc,'GCC');safe_path(python)
+    python=tool(a.python,'Python');sbcl=tool(a.sbcl,'SBCL');gcc=native_compiler(a.gcc);safe_path(python)
     c=config(python)
     if c['version'] != lock['python_version']: p.error('Locked reproduction requires Python '+lock['python_version'])
     if platform.system()!='Linux' or platform.machine() not in ('x86_64','AMD64'):
