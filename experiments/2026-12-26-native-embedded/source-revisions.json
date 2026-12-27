@@ -1,0 +1,21 @@
+{
+  "measurement_commit": "d9a19517a653b7514bd4b5e3213fc06d2a578e92",
+  "measurement_commit_existed_before_benchmarks": true,
+  "baseline_commits": {
+    "py4cl2-cffi": "f5c1f0c0792c5fe127a8b58cfa6632540e3d9416"
+  },
+  "source_sha256": {
+    "common-lisp/embedded-native.lisp": "999e617c60f9903fa352650c84150c76bfde1daa60999904f88f6a5fdd2ee4d7",
+    "common-lisp/py4cl3.lisp": "eb3388c942ec616d39f36adb583abd0c33a25438867bd2f48ec275071aa7f1cf",
+    "common-lisp/run-tests.lisp": "9a91917c09c57a3aa76d2aafaa7597617748730446f8da60af1b4f2d5dc322a6",
+    "performance/paired.py": "d64b3f6988e1c20eebcf2a07efe1d73b8db2626da524467c2cb79f71205029d0",
+    "performance/subject.lisp": "8fb86c1871061bf2cd9efa7c58aa51a9614faeb5efb0d4dfe7a6ac8f50ece393",
+    "performance/analyze.py": "ccc5e16b3aaa7208f8fb6bafdeea3bc64782120a1b6e7905984288be10e0764b",
+    "performance/upstream.lisp": "75b90cf54dcda06f6a6c2a0888ee88f26e01180942e96bd4e9ebc3e3bef262c3",
+    "conformance/test_embedded_native.py": "698bc4f5c883cd8550d0e92b87fac121af14094cd6fef5bb886b347f639eaaad",
+    "conformance/embedded_native_driver.lisp": "eb288a080a296cd9062fb099f438deae1f9c23bd37f98315640f84941a83d398",
+    "conformance/embedded_native_fixtures.py": "8194e07025d21b1a8ee5b60fddbd02c432c041b5bc89056fcdca7bf50abe4edb"
+  },
+  "upstream_supervisor_sha256": "59611805a46915b22320f53dbe2538a8f0401e87ff5ad08f86ebfab82928b443",
+  "upstream_supervisor_note": "Preserved unchanged supervisor source; archived in the result commit after execution. Timed upstream.lisp and bridge files were already committed and hash-checked before each process."
+}

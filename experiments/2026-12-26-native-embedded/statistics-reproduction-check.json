@@ -1,0 +1,16 @@
+{
+  "all_equal": true,
+  "backend_runs_required": false,
+  "checks": [
+    {
+      "baseline": "py4cl2-cffi",
+      "resamples": 10000,
+      "all_metric_values_and_intervals_equal": true
+    },
+    {
+      "baseline": "py4cl2-cffi-gil",
+      "resamples": 10000,
+      "all_metric_values_and_intervals_equal": true
+    }
+  ]
+}

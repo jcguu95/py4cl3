@@ -1,0 +1,5 @@
+{"backend":"py4cl2-cffi","workload":"startup","status":"PASS","wall_s":0.084071804}
+{"backend":"py4cl2-cffi","workload":"participants","cpu_accounting":"unique-process-clock-gettime"}
+{"backend":"py4cl2-cffi","workload":"small-call","status":"PASS","operations":5000,"wall_s":0.017336781,"cpu_s":0.017342,"self_cpu_s":0.017342,"worker_cpu_s":0.0,"p50_s":1.923e-06,"p95_s":2.353e-06,"p99_s":1.9579e-05,"throughput":288404.1737621304,"rss_bytes":145276928,"result":"5000"}
+{"backend":"py4cl2-cffi","workload":"keyword-call","status":"PASS","operations":5000,"wall_s":0.027159668,"cpu_s":0.027147,"self_cpu_s":0.027147,"worker_cpu_s":0.0,"p50_s":4.497e-06,"p95_s":6.56e-06,"p99_s":9.695e-06,"throughput":184096.50662887335,"rss_bytes":145276928,"result":"10001"}
+{"backend":"py4cl2-cffi","workload":"upstream-str","status":"PASS","operations":5000,"wall_s":0.015989988,"cpu_s":0.015993,"self_cpu_s":0.015993,"worker_cpu_s":0.0,"p50_s":2.294e-06,"p95_s":2.534e-06,"p99_s":4.487e-06,"throughput":312695.66931507393,"rss_bytes":153927680,"result":"4999"}

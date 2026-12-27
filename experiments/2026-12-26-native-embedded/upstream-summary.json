@@ -1,0 +1,74 @@
+{
+  "embedded": {
+    "normal": {
+      "independent_processes": 3,
+      "operations_per_process": 3,
+      "median_ms_per_operation": 17.453692999999998,
+      "process_means_ms": [
+        17.453692999999998,
+        17.874159666666667,
+        17.376769666666668
+      ],
+      "all_correct": true
+    },
+    "resident": {
+      "independent_processes": 3,
+      "operations_per_process": 3,
+      "median_ms_per_operation": 7.879825666666666,
+      "process_means_ms": [
+        7.9081616666666665,
+        7.879825666666666,
+        7.864235333333334
+      ],
+      "all_correct": true
+    }
+  },
+  "py4cl2-cffi": {
+    "normal": {
+      "independent_processes": 3,
+      "operations_per_process": 3,
+      "median_ms_per_operation": 8.266564333333333,
+      "process_means_ms": [
+        10.810049333333334,
+        8.142757,
+        8.266564333333333
+      ],
+      "all_correct": true
+    },
+    "resident": {
+      "independent_processes": 3,
+      "operations_per_process": 3,
+      "median_ms_per_operation": 2.1188219999999998,
+      "process_means_ms": [
+        2.5010006666666666,
+        2.083635,
+        2.1188219999999998
+      ],
+      "all_correct": true
+    }
+  },
+  "py4cl2-cffi-gil": {
+    "normal": {
+      "independent_processes": 3,
+      "operations_per_process": 3,
+      "median_ms_per_operation": 9.249389333333333,
+      "process_means_ms": [
+        9.583388333333334,
+        9.047961,
+        9.249389333333333
+      ],
+      "all_correct": true
+    },
+    "resident": {
+      "independent_processes": 3,
+      "operations_per_process": 3,
+      "median_ms_per_operation": 2.338073666666667,
+      "process_means_ms": [
+        2.373113666666667,
+        2.3115769999999998,
+        2.338073666666667
+      ],
+      "all_correct": true
+    }
+  }
+}

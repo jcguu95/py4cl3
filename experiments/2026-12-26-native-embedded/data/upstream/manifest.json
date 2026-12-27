@@ -1,0 +1,104 @@
+{
+  "source_commit": "d9a19517a653b7514bd4b5e3213fc06d2a578e92",
+  "source_sha256": {
+    "common-lisp/py4cl3.lisp": "eb3388c942ec616d39f36adb583abd0c33a25438867bd2f48ec275071aa7f1cf",
+    "common-lisp/embedded-native.lisp": "999e617c60f9903fa352650c84150c76bfde1daa60999904f88f6a5fdd2ee4d7",
+    "common-lisp/py4c.lisp": "46f27824823aca51cbb8c31e7f24f6a57311b85faa1c3565f3505cd2352f9fd6",
+    "performance/upstream.lisp": "75b90cf54dcda06f6a6c2a0888ee88f26e01180942e96bd4e9ebc3e3bef262c3"
+  },
+  "rounds": 3,
+  "samples_per_array_variant": 3,
+  "array_n": 1000000,
+  "string_calls": 10000,
+  "attempts": [
+    {
+      "round": 0,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "EXITED",
+      "elapsed_s": 0.9158033279236406,
+      "data": "round-0-embedded.jsonl"
+    },
+    {
+      "round": 0,
+      "backend": "py4cl2-cffi",
+      "exit_code": 0,
+      "status": "EXITED",
+      "elapsed_s": 1.5670410029124469,
+      "data": "round-0-py4cl2-cffi.jsonl"
+    },
+    {
+      "round": 0,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "EXITED",
+      "elapsed_s": 1.5168242219369859,
+      "data": "round-0-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 1,
+      "backend": "py4cl2-cffi",
+      "exit_code": 0,
+      "status": "EXITED",
+      "elapsed_s": 1.4168778660241514,
+      "data": "round-1-py4cl2-cffi.jsonl"
+    },
+    {
+      "round": 1,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "EXITED",
+      "elapsed_s": 1.4669108190573752,
+      "data": "round-1-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 1,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "EXITED",
+      "elapsed_s": 0.8657564830500633,
+      "data": "round-1-embedded.jsonl"
+    },
+    {
+      "round": 2,
+      "backend": "py4cl2-cffi-gil",
+      "exit_code": 0,
+      "status": "EXITED",
+      "elapsed_s": 1.467251456109807,
+      "data": "round-2-py4cl2-cffi-gil.jsonl"
+    },
+    {
+      "round": 2,
+      "backend": "embedded",
+      "exit_code": 0,
+      "status": "EXITED",
+      "elapsed_s": 0.8157572720665485,
+      "data": "round-2-embedded.jsonl"
+    },
+    {
+      "round": 2,
+      "backend": "py4cl2-cffi",
+      "exit_code": 0,
+      "status": "EXITED",
+      "elapsed_s": 1.5175965710077435,
+      "data": "round-2-py4cl2-cffi.jsonl"
+    }
+  ],
+  "order": [
+    [
+      "embedded",
+      "py4cl2-cffi",
+      "py4cl2-cffi-gil"
+    ],
+    [
+      "py4cl2-cffi",
+      "py4cl2-cffi-gil",
+      "embedded"
+    ],
+    [
+      "py4cl2-cffi-gil",
+      "embedded",
+      "py4cl2-cffi"
+    ]
+  ]
+}

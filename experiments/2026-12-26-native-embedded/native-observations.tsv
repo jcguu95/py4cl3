@@ -1,0 +1,10 @@
+python-json-guard-activation	PASS
+scalars	PASS
+interface	PASS
+exception-recovery	PASS
+explicit-copy	PASS
+lifetime	PASS
+closed-sessions	PASS
+arrays	PASS
+python-json-guard-restoration	PASS
+close-with-wire-guards	PASS
